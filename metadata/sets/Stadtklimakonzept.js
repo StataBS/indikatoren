@@ -312,7 +312,7 @@ var indikatorensetData = [
 		"children": [],
 		"title": "Bodenversiegelung",
 		"subtitle": "Stadt Basel",
-		"lesehilfe": "Bei der letzten Datenerhebung 2014 waren in der Stadt Basel gemäss Arealstatistik 1 428 ha versiegelt.",
+		"lesehilfe": "2024 waren in der Stadt Basel gemäss Arealstatistik 1 439 ha versiegelt. Das entspricht 77,2 ha pro Einwohnerin und Einwohner.",
 		"erlaeuterungen": "Fläche an versiegelten Böden (absolut und pro Einwohner). Von Bodenversiegelung spricht man, wenn die Bodenoberfläche mit praktisch undurchlässigen Materialien abgedeckt oder überdeckt wird. Der Austausch von Wasser, Luft und Energie zwischen Atmosphäre und Boden wird nahezu verhindert. Von Bedeutung sind dabei vor allem Gebäude, Verkehrsflächen, Energieversorgungsanlagen und Deponien.<br><br>Zu den versiegelten Böden werden in der Arealstatistik (Nomenklatur der Bodenbedeckung NOLC04) folgende Kategorien gezählt:<br>- Befestigte Flächen (z. B. Verkehrsflächen)<br>- Gebäude<br>- Treibhäuser<br><br>Die Arealstatistik erhebt im Turnus von zwölf bzw. neun Jahren Informationen zur Bodennutzung und -bedeckung der Schweiz auf der Grundlage von Luftbildern des Bundesamtes für Landestopographie (Stichpunktprobenerhebung im Abstand von 100 x 100 m).",
 		"quellenangabe": [
 			"Bundesamt für Statistik (BFS), Arealstatistik"
@@ -337,7 +337,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-12-19T11:16:36",
+		"aktualisierungsdatum": "2026-11-30T08:43:10",
 		"id": 22417
 	},
 	{
