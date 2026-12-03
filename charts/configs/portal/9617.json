@@ -10,27 +10,31 @@
         ],
         [
           "2012",
-          443.12365626
+          443.123656
         ],
         [
           "2014",
-          353.12950264
+          353.129502
         ],
         [
           "2016",
-          258.23841724
+          258.238417
         ],
         [
           "2018",
-          215.70116311
+          215.701163
         ],
         [
           "2020",
-          198.34706706
+          198.347067
         ],
         [
           "2022",
           175.072661
+        ],
+        [
+          "2024",
+          144.680719
         ]
       ],
       "pointStart": 0,
@@ -43,31 +47,35 @@
       "data": [
         [
           "2010",
-          1262.5363303
+          1262.92771
         ],
         [
           "2012",
-          1157.3573972
+          1157.784357
         ],
         [
           "2014",
-          983.33047066
+          983.79301
         ],
         [
           "2016",
-          932.13405667
+          932.608456
         ],
         [
           "2018",
-          692.60280622
+          692.602806
         ],
         [
           "2020",
-          694.91957457
+          694.919574
         ],
         [
           "2022",
-          558.40238675
+          558.402386
+        ],
+        [
+          "2024",
+          510.589642
         ]
       ],
       "pointStart": 0,
@@ -80,31 +88,35 @@
       "data": [
         [
           "2010",
-          416.166948
+          415.966608
         ],
         [
           "2012",
-          405.048215
+          404.573335
         ],
         [
           "2014",
-          393.917677
+          393.168257
         ],
         [
           "2016",
-          378.591486
+          377.819806
         ],
         [
           "2018",
-          359.370153
+          358.504373
         ],
         [
           "2020",
-          224.836548
+          222.448363
         ],
         [
           "2022",
-          208.251292
+          207.123582
+        ],
+        [
+          "2024",
+          190.551826
         ]
       ],
       "pointStart": 0,
@@ -121,11 +133,11 @@
       "data": [
         [
           "2010",
-          397.66955678
+          397.669556
         ],
         [
           "2012",
-          351.14480156
+          351.144801
         ],
         [
           "2014",
@@ -141,11 +153,15 @@
         ],
         [
           "2020",
-          359.453233
+          346.419228
         ],
         [
           "2022",
-          349.634329
+          390.852957
+        ],
+        [
+          "2024",
+          353.906072
         ]
       ],
       "pointStart": 0,
@@ -165,31 +181,35 @@
       "data": [
         [
           "2010",
-          46.292625233
+          46.296053703
         ],
         [
           "2012",
-          45.111771073
+          45.110853769
         ],
         [
           "2014",
-          44.644041077
+          44.637954926
         ],
         [
           "2016",
-          41.6127322
+          41.606414985
         ],
         [
           "2018",
-          38.993030106
+          38.972767823
         ],
         [
           "2020",
-          35.647108886
+          35.450067835
         ],
         [
           "2022",
-          33.411892317
+          34.073916344
+        ],
+        [
+          "2024",
+          31.959555419
         ]
       ],
       "pointStart": 0,
@@ -240,7 +260,15 @@
       if (originalLoad) originalLoad.call(this);
       var chart = this;
       var shift = chart.chartWidth - 485;
-      if (shift === 0) return;
+      // Mobile: chart is taller than the template height (see responsive rule
+      // for mappie templates above); move the drawn legend down by the same amount
+      // so it stays aligned with the bottom-anchored Highcharts legend.
+      var mobileCustom = chart.options.chart.custom;
+      var shiftY =
+        mobileCustom && mobileCustom.mobilePieLegendDesktopHeight
+          ? chart.chartHeight - mobileCustom.mobilePieLegendDesktopHeight
+          : 0;
+      if (shift === 0 && shiftY === 0) return;
       var svg = chart.container.querySelector("svg");
       if (!svg) return;
       var sel = [
@@ -255,21 +283,107 @@
       svg.querySelectorAll('[class="undefined"]').forEach(function (el) {
         el.setAttribute("fill", "transparent");
       });
-      svg.querySelectorAll(sel).forEach(function (el) {
-        var tag = el.tagName.toLowerCase();
-        if (tag === "rect") {
-          el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + shift);
-        } else if (tag === "circle") {
-          el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + shift);
-        } else if (tag === "g") {
+      var drawnLegendElements = Array.from(svg.querySelectorAll(sel));
+      var moveDrawnLegend = function (dx, dy) {
+        drawnLegendElements.forEach(function (el) {
+          var tag = el.tagName.toLowerCase();
+          if (tag === "rect") {
+            el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + dx);
+            el.setAttribute("y", parseFloat(el.getAttribute("y") || 0) + dy);
+          } else if (tag === "circle") {
+            el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + dx);
+            el.setAttribute("cy", parseFloat(el.getAttribute("cy") || 0) + dy);
+          } else if (tag === "g") {
+            var t = el.getAttribute("transform") || "";
+            el.setAttribute(
+              "transform",
+              t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+                return (
+                  "translate(" +
+                  (parseFloat(x) + dx) +
+                  "," +
+                  ((parseFloat(y) || 0) + dy) +
+                  ")"
+                );
+              }),
+            );
+          }
+        });
+      };
+      moveDrawnLegend(shift, shiftY);
+      if (!drawnLegendElements.length || !chart.legend.group) return;
+
+      var legendUpdate = {};
+      // The drawn legend is shifted as if right-aligned. A Highcharts legend
+      // anchored left (x designed for the 485px template width) must follow it,
+      // otherwise both legends drift apart (e.g. 8281, 8285).
+      var legendDx = 0;
+      if (chart.legend.options.align === "left" && shift !== 0) {
+        legendDx = shift;
+        legendUpdate.x = chart.legend.options.x + shift;
+      }
+
+      // Drawn legend titles use fixed y positions; with the current fonts their
+      // second line can run into the first Highcharts legend item (e.g. 8281,
+      // 8285). Move all drawn titles up together until they clear the legend.
+      var legendRect = chart.legend.group.element.getBoundingClientRect();
+      var legendLeft = legendRect.left + legendDx;
+      var legendRight = legendRect.right + legendDx;
+      var titleOverlap = 0;
+      var titleElements = drawnLegendElements.filter(function (el) {
+        return el.classList.contains("pieLegendTitle");
+      });
+      titleElements.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        var overlapsHorizontally = r.right > legendLeft && r.left < legendRight;
+        if (overlapsHorizontally && r.top < legendRect.top) {
+          titleOverlap = Math.max(titleOverlap, r.bottom - legendRect.top + 4);
+        }
+      });
+      if (titleOverlap > 0) {
+        titleElements.forEach(function (el) {
           var t = el.getAttribute("transform") || "";
           el.setAttribute(
             "transform",
-            t.replace(/translate\(([^,)]+)/, function (_, x) {
-              return "translate(" + (parseFloat(x) + shift);
+            t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+              return "translate(" + x + "," + ((parseFloat(y) || 0) - titleOverlap) + ")";
             }),
           );
-        }
+        });
+      }
+      if (shiftY === 0) {
+        if (legendUpdate.x !== undefined) chart.update({ legend: legendUpdate });
+        return;
+      }
+
+      // Mobile: keep the legend block above the credits (source lines), which
+      // may wrap into more lines on narrow screens.
+      var containerTop = chart.container.getBoundingClientRect().top;
+      var blockElements = [chart.legend.group.element].concat(drawnLegendElements);
+      var blockRects = blockElements.map(function (el) {
+        return el.getBoundingClientRect();
+      });
+      var blockBottom =
+        Math.max.apply(null, blockRects.map(function (r) { return r.bottom; })) -
+        containerTop;
+      var creditsTop =
+        chart.credits && chart.credits.element
+          ? chart.credits.element.getBoundingClientRect().top - containerTop
+          : chart.chartHeight;
+      var moveUp = Math.max(0, blockBottom - creditsTop + 5);
+      if (moveUp > 0) {
+        moveDrawnLegend(0, -moveUp);
+        legendUpdate.y = chart.legend.options.y - moveUp;
+      }
+      // Reserve space below the map for the legend block, so the map no longer
+      // extends underneath it.
+      var blockTop =
+        Math.min.apply(null, blockRects.map(function (r) { return r.top; })) -
+        containerTop -
+        moveUp;
+      chart.update({
+        legend: legendUpdate,
+        chart: { marginBottom: chart.chartHeight - blockTop + 10 },
       });
     },
       "loadBase": function () {
@@ -386,7 +500,7 @@
       "x": 10,
       "y": -25
     },
-    "text": "Quelle: Statistisches Amt Basel-Stadt, Energiestatistik.\u003Cbr\u002F\u003EZuletzt geändert: 9.10.2024"
+    "text": "Quelle: Statistisches Amt Basel-Stadt, Energiestatistik.\u003Cbr\u002F\u003EZuletzt geändert: 3.12.2026"
   },
   "tooltip": {
     "pointFormat": "\u003Cspan style=\"color:{series.color}\"\u003E●\u003C\u002Fspan\u003E {series.name}: \u003Cb\u003E{point.y:,.0f}\u003C\u002Fb\u003E GWh ({point.percentage:.1f}%)\u003Cbr\u002F\u003E",

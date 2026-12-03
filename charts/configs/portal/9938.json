@@ -6569,87 +6569,87 @@
       "data": [
         [
           1,
-          4.6035805627
+          4.3147208122
         ],
         [
           2,
-          4.5751633987
+          3.8961038961
         ],
         [
           3,
-          6.1782877317
+          5.0308914387
         ],
         [
           4,
-          10.773899848
+          8.6626139818
         ],
         [
           5,
-          17.183348096
+          15.066079295
         ],
         [
           6,
-          10.849393291
+          9.5441595442
         ],
         [
           7,
-          16.80229775
+          14.346793349
         ],
         [
           8,
-          15.325824618
+          13.360160966
         ],
         [
           9,
-          6.8930041152
+          6.3016528926
         ],
         [
           10,
-          4.6495489244
+          3.9310344828
         ],
         [
           11,
-          3.0625832224
+          2.5930851064
         ],
         [
           12,
-          5.1587301587
+          4.6875
         ],
         [
           13,
-          6.5789473684
+          5.2401746725
         ],
         [
           14,
-          9.649122807
+          8.1896551724
         ],
         [
           15,
-          9.2861655085
+          8.7231352718
         ],
         [
           16,
-          6.2295081967
+          5.4838709677
         ],
         [
           17,
-          3.7918871252
+          3.5118525022
         ],
         [
           18,
-          3.7470725995
+          3.2710280374
         ],
         [
           19,
-          9.4339622642
+          7.5471698113
         ],
         [
           20,
-          12.404761905
+          10.518867925
         ],
         [
           30,
-          24.367088608
+          21.451104101
         ]
       ],
       "pointStart": 1
@@ -6661,87 +6661,87 @@
       "data": [
         [
           "Altstadt Grossbasel",
-          18
+          17
         ],
         [
           "Vorstädte",
-          21
+          18
         ],
         [
           "Am Ring",
-          70
+          57
         ],
         [
           "Breite",
-          71
+          57
         ],
         [
           "St. Alban",
-          194
+          171
         ],
         [
           "Gundeldingen",
-          152
+          134
         ],
         [
           "Bruderholz",
-          351
+          302
         ],
         [
           "Bachletten",
-          381
+          332
         ],
         [
           "Gotthelf",
-          67
+          61
         ],
         [
           "Iselin",
-          67
+          57
         ],
         [
           "St. Johann",
-          46
+          39
         ],
         [
           "Altstadt Kleinbasel",
-          13
+          12
         ],
         [
           "Clara",
-          15
+          12
         ],
         [
           "Wettstein",
-          66
+          57
         ],
         [
           "Hirzbrunnen",
-          147
+          138
         ],
         [
           "Rosental",
-          19
+          17
         ],
         [
           "Matthäus",
-          43
+          40
         ],
         [
           "Klybeck",
-          16
+          14
         ],
         [
           "Kleinhüningen",
-          15
+          12
         ],
         [
           "Riehen",
-          521
+          446
         ],
         [
           "Bettingen",
-          77
+          68
         ]
       ],
       "pointStart": "Altstadt Grossbasel",
@@ -7149,7 +7149,15 @@
       if (originalLoad) originalLoad.call(this);
       var chart = this;
       var shift = chart.chartWidth - 485;
-      if (shift === 0) return;
+      // Mobile: chart is taller than the template height (see responsive rule
+      // for mappie templates above); move the drawn legend down by the same amount
+      // so it stays aligned with the bottom-anchored Highcharts legend.
+      var mobileCustom = chart.options.chart.custom;
+      var shiftY =
+        mobileCustom && mobileCustom.mobilePieLegendDesktopHeight
+          ? chart.chartHeight - mobileCustom.mobilePieLegendDesktopHeight
+          : 0;
+      if (shift === 0 && shiftY === 0) return;
       var svg = chart.container.querySelector("svg");
       if (!svg) return;
       var sel = [
@@ -7164,21 +7172,107 @@
       svg.querySelectorAll('[class="undefined"]').forEach(function (el) {
         el.setAttribute("fill", "transparent");
       });
-      svg.querySelectorAll(sel).forEach(function (el) {
-        var tag = el.tagName.toLowerCase();
-        if (tag === "rect") {
-          el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + shift);
-        } else if (tag === "circle") {
-          el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + shift);
-        } else if (tag === "g") {
+      var drawnLegendElements = Array.from(svg.querySelectorAll(sel));
+      var moveDrawnLegend = function (dx, dy) {
+        drawnLegendElements.forEach(function (el) {
+          var tag = el.tagName.toLowerCase();
+          if (tag === "rect") {
+            el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + dx);
+            el.setAttribute("y", parseFloat(el.getAttribute("y") || 0) + dy);
+          } else if (tag === "circle") {
+            el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + dx);
+            el.setAttribute("cy", parseFloat(el.getAttribute("cy") || 0) + dy);
+          } else if (tag === "g") {
+            var t = el.getAttribute("transform") || "";
+            el.setAttribute(
+              "transform",
+              t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+                return (
+                  "translate(" +
+                  (parseFloat(x) + dx) +
+                  "," +
+                  ((parseFloat(y) || 0) + dy) +
+                  ")"
+                );
+              }),
+            );
+          }
+        });
+      };
+      moveDrawnLegend(shift, shiftY);
+      if (!drawnLegendElements.length || !chart.legend.group) return;
+
+      var legendUpdate = {};
+      // The drawn legend is shifted as if right-aligned. A Highcharts legend
+      // anchored left (x designed for the 485px template width) must follow it,
+      // otherwise both legends drift apart (e.g. 8281, 8285).
+      var legendDx = 0;
+      if (chart.legend.options.align === "left" && shift !== 0) {
+        legendDx = shift;
+        legendUpdate.x = chart.legend.options.x + shift;
+      }
+
+      // Drawn legend titles use fixed y positions; with the current fonts their
+      // second line can run into the first Highcharts legend item (e.g. 8281,
+      // 8285). Move all drawn titles up together until they clear the legend.
+      var legendRect = chart.legend.group.element.getBoundingClientRect();
+      var legendLeft = legendRect.left + legendDx;
+      var legendRight = legendRect.right + legendDx;
+      var titleOverlap = 0;
+      var titleElements = drawnLegendElements.filter(function (el) {
+        return el.classList.contains("pieLegendTitle");
+      });
+      titleElements.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        var overlapsHorizontally = r.right > legendLeft && r.left < legendRight;
+        if (overlapsHorizontally && r.top < legendRect.top) {
+          titleOverlap = Math.max(titleOverlap, r.bottom - legendRect.top + 4);
+        }
+      });
+      if (titleOverlap > 0) {
+        titleElements.forEach(function (el) {
           var t = el.getAttribute("transform") || "";
           el.setAttribute(
             "transform",
-            t.replace(/translate\(([^,)]+)/, function (_, x) {
-              return "translate(" + (parseFloat(x) + shift);
+            t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+              return "translate(" + x + "," + ((parseFloat(y) || 0) - titleOverlap) + ")";
             }),
           );
-        }
+        });
+      }
+      if (shiftY === 0) {
+        if (legendUpdate.x !== undefined) chart.update({ legend: legendUpdate });
+        return;
+      }
+
+      // Mobile: keep the legend block above the credits (source lines), which
+      // may wrap into more lines on narrow screens.
+      var containerTop = chart.container.getBoundingClientRect().top;
+      var blockElements = [chart.legend.group.element].concat(drawnLegendElements);
+      var blockRects = blockElements.map(function (el) {
+        return el.getBoundingClientRect();
+      });
+      var blockBottom =
+        Math.max.apply(null, blockRects.map(function (r) { return r.bottom; })) -
+        containerTop;
+      var creditsTop =
+        chart.credits && chart.credits.element
+          ? chart.credits.element.getBoundingClientRect().top - containerTop
+          : chart.chartHeight;
+      var moveUp = Math.max(0, blockBottom - creditsTop + 5);
+      if (moveUp > 0) {
+        moveDrawnLegend(0, -moveUp);
+        legendUpdate.y = chart.legend.options.y - moveUp;
+      }
+      // Reserve space below the map for the legend block, so the map no longer
+      // extends underneath it.
+      var blockTop =
+        Math.min.apply(null, blockRects.map(function (r) { return r.top; })) -
+        containerTop -
+        moveUp;
+      chart.update({
+        legend: legendUpdate,
+        chart: { marginBottom: chart.chartHeight - blockTop + 10 },
       });
     },
       "loadBase": function (e) {
@@ -7286,6 +7380,8 @@
           : null;
       if (originalRender) originalRender.call(this);
       var chart = this;
+      var legendCustom = chart.legend && chart.legend.options.custom;
+      if (legendCustom && legendCustom.isMobileLegendBelowMap) return;
       var items = Array.from(
         chart.container.querySelectorAll(".highcharts-legend-item"),
       );
@@ -7360,7 +7456,7 @@
       "x": 10,
       "y": -25
     },
-    "text": "Quelle: Statistisches Amt Basel-Stadt, Energiestatistik.\u003Cbr\u002F\u003EZuletzt geändert: 9.10.2024"
+    "text": "Quelle: Statistisches Amt Basel-Stadt, Energiestatistik.\u003Cbr\u002F\u003EZuletzt geändert: 3.12.2026"
   },
   "colorAxis": {
     "min": 0,
@@ -7862,5 +7958,32 @@
 				chart.exportChart({ type: type || 'image/png' });
 				Highcharts.Chart.prototype.getSVG = origFn;
 			}
+  },
+  "responsive": {
+    "rules": [
+      {
+        "condition": {
+          "maxWidth": 500
+        },
+        "chartOptions": {
+          "chart": {
+            "height": "140%",
+            "custom": {
+              "mobilePieLegendDesktopHeight": 428
+            }
+          }
+        }
+      },
+      {
+        "condition": {
+          "maxWidth": 500
+        },
+        "chartOptions": {
+          "mapNavigation": {
+            "enableButtons": false
+          }
+        }
+      }
+    ]
   }
 }
