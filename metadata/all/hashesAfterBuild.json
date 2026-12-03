@@ -13075,13 +13075,6 @@
 		"configs/portal": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
 		"template": "02a1ee9ec73c638d8eea8fbcdecae9c2bbe9b221"
 	},
-	"9620": {
-		"metadata": "8ffc7d88e2aa0e06f90ea5da0e12fafe9ab23b71",
-		"chartConfig": "9a233b8796d66cb8007d4abd82f479c5400a04f1",
-		"data": "e907e08883a44b6f2dde094934dd44380034da30",
-		"configs/portal": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-		"template": "02a1ee9ec73c638d8eea8fbcdecae9c2bbe9b221"
-	},
 	"9622": {
 		"metadata": "b86860615eb3b2bf4520ff00637c50bb388c93df",
 		"chartConfig": "bbf6c07504ba56eac06e5048cb3a2e4f52d5e292",

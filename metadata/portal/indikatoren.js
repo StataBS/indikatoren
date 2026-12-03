@@ -41829,46 +41829,6 @@ var indikatoren = [
 		"id": 9619
 	},
 	{
-		"template": "template001",
-		"data-id": 9620,
-		"chart-id": 9620,
-		"filter": "",
-		"parentId": null,
-		"children": [
-			9651
-		],
-		"title": "CO₂-Emissionen nach Energieträger",
-		"subtitle": "in Tonnen, Basel-Stadt",
-		"lesehilfe": "Die CO₂-Emissionen pro Einwohner haben zwischen 2010 und 2022 von 4,7 Tonnen auf 2,9 Tonnen im Jahr abgenommen. Der Rückgang geht auf Heizöl (-58%),  Erdgas (-43%) sowie Treibstoffe (-31%) zurück. 2022 sind die Emissionen aus Erdgas mit 37% für den grössten Teil aller CO₂-Emissionen verantwortlich.",
-		"erlaeuterungen": "Es sind CO₂-Emissionen berücksichtigt, welche bei der Verbrennung von fossilen Energieträgern (Brenn- und Treibstoffe) innerhalb des Kantons entstehen (Territorialprinzip). Die Emissionen aus der energetischen Nutzung von Holz werden nicht ausgewiesen, da Holz ein erneuerbarer Energieträger ist. Da Kehricht zu rund 50% biogenes Material enthält, werden 50% der CO₂-Emissionen als klimaneutral betrachtet und nicht ausgewiesen. Klärschlamm wird als biogen taxiert und verursacht keine CO₂-Emissionen. Ebenso nicht berücksichtigt sind CO₂-Emissionen aus dem Verbrauch von Flugtreibstoffen (Kerosin). ). Der Treibstoffverbrauch für 2020 und 2022 wurde aufgrund des 2020 aktualisierten Gesamtverkehrsmodells Basel-Stadt berechnet. Der Rückgang ist insbesondere auf einen methodischen Bruch zurückzuführen, geringfügig auch auf einen leichten Rückgang der Fahrleistung und verbesserte Motorentechnik. COVID-19-bedingte Effekte sind in der Schätzung des Treibstoffverbrauches nicht berücksichtigt.",
-		"quellenangabe": [
-			"Statistisches Amt Basel-Stadt, Energiestatistik"
-		],
-		"externalLinks": [],
-		"renderLink": [],
-		"raeumlicheGliederung": [
-			"Kanton"
-		],
-		"description": "CO₂-Emissionen nach Energieträger",
-		"thema": "08 Energie",
-		"unterthema": "Verbrauch",
-		"kuerzel": "I.08.1.09620",
-		"kennzahlenset": "Energiestatistik",
-		"kuerzelKunde": "4.1",
-		"stufe1": "",
-		"stufe2": "",
-		"stufe3": "",
-		"stufe4": "",
-		"stufe5": "",
-		"orderKey": "_010",
-		"darstellungsart": "Diagramm",
-		"printformat": "",
-		"visibleInPortal": true,
-		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2024-10-09T07:21:36",
-		"id": 9620
-	},
-	{
 		"template": "line001",
 		"data-id": 9622,
 		"chart-id": 9622,
