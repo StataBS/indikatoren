@@ -5,11 +5,11 @@
       "data": [
         [
           "Wohnen",
-          123.631544
+          110.451197
         ],
         [
           "Nichtwohnen",
-          51.441117
+          34.229522
         ],
         [
           "Verkehr",
@@ -25,15 +25,15 @@
       "data": [
         [
           "Wohnen",
-          407.865658
+          359.59495
         ],
         [
           "Nichtwohnen",
-          155.711825
+          168.7830118
         ],
         [
           "Verkehr",
-          9.868333
+          9.31168118
         ]
       ],
       "pointStart": 0,
@@ -41,39 +41,19 @@
       "turboThreshold": 0
     },
     {
-      "color": "#B00000",
-      "data": [
-        [
-          "Wohnen",
-          null
-        ],
-        [
-          "Nichtwohnen",
-          99.95114
-        ],
-        [
-          "Verkehr",
-          null
-        ]
-      ],
-      "pointStart": 0,
-      "name": "Abfall",
-      "turboThreshold": 0
-    },
-    {
       "color": "#B375AB",
       "data": [
         [
           "Wohnen",
-          343.019258
+          360.941684
         ],
         [
           "Nichtwohnen",
-          809.454954
+          774.49356724
         ],
         [
           "Verkehr",
-          49.227444
+          58.09973076
         ]
       ],
       "pointStart": 0,
@@ -85,11 +65,11 @@
       "data": [
         [
           "Wohnen",
-          487.284169
+          506.026454
         ],
         [
           "Nichtwohnen",
-          491.55168
+          493.44189
         ],
         [
           "Verkehr",
@@ -105,11 +85,11 @@
       "data": [
         [
           "Wohnen",
-          11.357674
+          13.973105
         ],
         [
           "Nichtwohnen",
-          15.6449788
+          14.367703
         ],
         [
           "Verkehr",
@@ -125,11 +105,11 @@
       "data": [
         [
           "Wohnen",
-          19.4801989
+          12.999496
         ],
         [
           "Nichtwohnen",
-          1.3571545
+          1.395423
         ],
         [
           "Verkehr",
@@ -137,7 +117,7 @@
         ]
       ],
       "pointStart": 0,
-      "name": "Thermische Solarenergie",
+      "name": "Solarthermie",
       "turboThreshold": 0
     },
     {
@@ -145,11 +125,11 @@
       "data": [
         [
           "Wohnen",
-          27.415343
+          29.76831648
         ],
         [
           "Nichtwohnen",
-          8.184354
+          5.70937098
         ],
         [
           "Verkehr",
@@ -173,7 +153,7 @@
         ],
         [
           "Verkehr",
-          208.251292
+          190.55182628
         ]
       ],
       "pointStart": 0,
@@ -193,7 +173,7 @@
         ],
         [
           "Verkehr",
-          349.634329
+          353.90607269
         ]
       ],
       "pointStart": 0,
@@ -244,7 +224,15 @@
       if (originalLoad) originalLoad.call(this);
       var chart = this;
       var shift = chart.chartWidth - 485;
-      if (shift === 0) return;
+      // Mobile: chart is taller than the template height (see responsive rule
+      // for mappie templates above); move the drawn legend down by the same amount
+      // so it stays aligned with the bottom-anchored Highcharts legend.
+      var mobileCustom = chart.options.chart.custom;
+      var shiftY =
+        mobileCustom && mobileCustom.mobilePieLegendDesktopHeight
+          ? chart.chartHeight - mobileCustom.mobilePieLegendDesktopHeight
+          : 0;
+      if (shift === 0 && shiftY === 0) return;
       var svg = chart.container.querySelector("svg");
       if (!svg) return;
       var sel = [
@@ -259,21 +247,107 @@
       svg.querySelectorAll('[class="undefined"]').forEach(function (el) {
         el.setAttribute("fill", "transparent");
       });
-      svg.querySelectorAll(sel).forEach(function (el) {
-        var tag = el.tagName.toLowerCase();
-        if (tag === "rect") {
-          el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + shift);
-        } else if (tag === "circle") {
-          el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + shift);
-        } else if (tag === "g") {
+      var drawnLegendElements = Array.from(svg.querySelectorAll(sel));
+      var moveDrawnLegend = function (dx, dy) {
+        drawnLegendElements.forEach(function (el) {
+          var tag = el.tagName.toLowerCase();
+          if (tag === "rect") {
+            el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + dx);
+            el.setAttribute("y", parseFloat(el.getAttribute("y") || 0) + dy);
+          } else if (tag === "circle") {
+            el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + dx);
+            el.setAttribute("cy", parseFloat(el.getAttribute("cy") || 0) + dy);
+          } else if (tag === "g") {
+            var t = el.getAttribute("transform") || "";
+            el.setAttribute(
+              "transform",
+              t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+                return (
+                  "translate(" +
+                  (parseFloat(x) + dx) +
+                  "," +
+                  ((parseFloat(y) || 0) + dy) +
+                  ")"
+                );
+              }),
+            );
+          }
+        });
+      };
+      moveDrawnLegend(shift, shiftY);
+      if (!drawnLegendElements.length || !chart.legend.group) return;
+
+      var legendUpdate = {};
+      // The drawn legend is shifted as if right-aligned. A Highcharts legend
+      // anchored left (x designed for the 485px template width) must follow it,
+      // otherwise both legends drift apart (e.g. 8281, 8285).
+      var legendDx = 0;
+      if (chart.legend.options.align === "left" && shift !== 0) {
+        legendDx = shift;
+        legendUpdate.x = chart.legend.options.x + shift;
+      }
+
+      // Drawn legend titles use fixed y positions; with the current fonts their
+      // second line can run into the first Highcharts legend item (e.g. 8281,
+      // 8285). Move all drawn titles up together until they clear the legend.
+      var legendRect = chart.legend.group.element.getBoundingClientRect();
+      var legendLeft = legendRect.left + legendDx;
+      var legendRight = legendRect.right + legendDx;
+      var titleOverlap = 0;
+      var titleElements = drawnLegendElements.filter(function (el) {
+        return el.classList.contains("pieLegendTitle");
+      });
+      titleElements.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        var overlapsHorizontally = r.right > legendLeft && r.left < legendRight;
+        if (overlapsHorizontally && r.top < legendRect.top) {
+          titleOverlap = Math.max(titleOverlap, r.bottom - legendRect.top + 4);
+        }
+      });
+      if (titleOverlap > 0) {
+        titleElements.forEach(function (el) {
           var t = el.getAttribute("transform") || "";
           el.setAttribute(
             "transform",
-            t.replace(/translate\(([^,)]+)/, function (_, x) {
-              return "translate(" + (parseFloat(x) + shift);
+            t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+              return "translate(" + x + "," + ((parseFloat(y) || 0) - titleOverlap) + ")";
             }),
           );
-        }
+        });
+      }
+      if (shiftY === 0) {
+        if (legendUpdate.x !== undefined) chart.update({ legend: legendUpdate });
+        return;
+      }
+
+      // Mobile: keep the legend block above the credits (source lines), which
+      // may wrap into more lines on narrow screens.
+      var containerTop = chart.container.getBoundingClientRect().top;
+      var blockElements = [chart.legend.group.element].concat(drawnLegendElements);
+      var blockRects = blockElements.map(function (el) {
+        return el.getBoundingClientRect();
+      });
+      var blockBottom =
+        Math.max.apply(null, blockRects.map(function (r) { return r.bottom; })) -
+        containerTop;
+      var creditsTop =
+        chart.credits && chart.credits.element
+          ? chart.credits.element.getBoundingClientRect().top - containerTop
+          : chart.chartHeight;
+      var moveUp = Math.max(0, blockBottom - creditsTop + 5);
+      if (moveUp > 0) {
+        moveDrawnLegend(0, -moveUp);
+        legendUpdate.y = chart.legend.options.y - moveUp;
+      }
+      // Reserve space below the map for the legend block, so the map no longer
+      // extends underneath it.
+      var blockTop =
+        Math.min.apply(null, blockRects.map(function (r) { return r.top; })) -
+        containerTop -
+        moveUp;
+      chart.update({
+        legend: legendUpdate,
+        chart: { marginBottom: chart.chartHeight - blockTop + 10 },
       });
     },
       "loadBase": function () {
@@ -316,7 +390,7 @@
     "text": "Endenergieverbrauch nach Energieträger und Verbrauchergruppe"
   },
   "subtitle": {
-    "text": "in GWh, 2022, Basel-Stadt",
+    "text": "in GWh, 0, Basel-Stadt",
     "align": "left",
     "style": {
       "fontSize": "12px",
@@ -354,7 +428,7 @@
     "verticalAlign": "top",
     "align": "left",
     "width": 480,
-    "itemWidth": 160
+    "itemWidth": 130
   },
   "navigation": {
     "menuItemStyle": {
@@ -375,7 +449,7 @@
       "x": 10,
       "y": -25
     },
-    "text": "Quelle: Statistisches Amt Basel-Stadt, Energiestatistik.\u003Cbr\u002F\u003EZuletzt geändert: 9.10.2024"
+    "text": "Quelle: Statistisches Amt Basel-Stadt, Energiestatistik.\u003Cbr\u002F\u003EZuletzt geändert: 3.12.2026"
   },
   "tooltip": {
     "pointFormat": "\u003Cspan style=\"color:{series.color}\"\u003E●\u003C\u002Fspan\u003E {series.name}: \u003Cb\u003E{point.y:,.0f}\u003C\u002Fb\u003E GWh ({point.percentage:,.1f}%)\u003Cbr\u002F\u003E",

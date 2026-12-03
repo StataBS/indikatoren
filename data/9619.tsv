@@ -1,4 +1,4 @@
-﻿"Verbrauchergruppe"	"Heizöl"	"Erdgas"	"Abfall"	"Elektrizität"	"Fernwärme"	"Holz"	"Thermische Solarenergie"	"Umweltwärme"	"Benzin"	"Diesel"
-Wohnen	123.631544	407.865658		343.019258	487.284169	11.357674	19.4801989	27.415343		
-Nichtwohnen	51.441117	155.711825	99.95114	809.454954	491.55168	15.6449788	1.3571545	8.184354		
-Verkehr		9.868333		49.227444					208.251292	349.634329
+﻿"Verbrauchergruppe"	"Heizöl"	"Erdgas"	"Elektrizität"	"Fernwärme"	"Holz"	"Solarthermie"	"Umweltwärme"	"Benzin"	"Diesel"
+Wohnen	110.451197	359.59495	360.941684	506.026454	13.973105	12.999496	29.76831648		
+Nichtwohnen	34.229522	168.7830118	774.49356724	493.44189	14.367703	1.395423	5.70937098		
+Verkehr		9.31168118	58.09973076					190.55182628	353.90607269
