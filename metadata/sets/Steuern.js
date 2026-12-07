@@ -306,7 +306,7 @@ var indikatorensetData = [
 		],
 		"title": "Zusammensetzung der Gesamteinnahmen",
 		"subtitle": "in Franken, Basel-Stadt",
-		"lesehilfe": "Die Gesamteinnahmen des Kantons betragen 2022 rund 4,8  Mrd. Franken. Die Werte sind dem Jahresbericht des Kantons entnommen und nach dem Mittelfluss pro Kalenderjahr dargestellt. 2022 beträgt der Ertrag aus Einkommens- und Vermögenssteuern rund 2,0 Mrd. Franken (6,6% mehr als im Vorjahr), der Anteil dieses Steuerertrags am Gesamtertrag des Kantons beträgt rund 41%.",
+		"lesehilfe": "Die Gesamteinnahmen des Kantons betragen 2023 rund 5,0  Mrd. Franken. Die Werte sind dem Jahresbericht des Kantons entnommen und nach dem Mittelfluss pro Kalenderjahr dargestellt. 2023 beträgt der Ertrag aus Einkommens- und Vermögenssteuern rund 2,0 Mrd. Franken (1,7% mehr als im Vorjahr), der Anteil dieses Steuerertrags am Gesamtertrag des Kantons beträgt rund 41%.",
 		"erlaeuterungen": "Der Jahresbericht des Kantons Basel-Stadt weist Erträge aus, die während eines Kalenderjahres verbucht wurden. Dies unterscheidet sich somit von der Steuerstatistik Basel-Stadt, der Veranlagungsdaten zugrundeliegen, die auf ein bestimmtes Steuerjahr bezogen sind – unabhängig davon, in welchem Jahr die Steuer verbucht oder bezahlt worden ist. NP = Natürliche Personen; JP = Juristische Personen.",
 		"quellenangabe": [
 			"Jahresbericht des Kantons Basel-Stadt"
@@ -331,7 +331,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-10-10T09:02:16",
+		"aktualisierungsdatum": "2026-12-07T08:44:25",
 		"id": 6896
 	},
 	{
