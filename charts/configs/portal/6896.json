@@ -6,44 +6,44 @@
       "legendIndex": 5,
       "data": [
         [
-          "2013",
-          377611900
-        ],
-        [
           "2014",
-          408900000
+          1553200000
         ],
         [
           "2015",
-          372200000
+          1755300000
         ],
         [
           "2016",
-          418500000
+          1735300000
         ],
         [
           "2017",
-          418900000
+          1678200000
         ],
         [
           "2018",
-          435700000
+          1754600000
         ],
         [
           "2019",
-          553200000
+          1760100000
         ],
         [
           "2020",
-          525600000
+          1870400000
         ],
         [
           "2021",
-          560700000
+          1866300000
         ],
         [
           "2022",
-          563400000
+          1989200000
+        ],
+        [
+          "2023",
+          2024000000
         ]
       ],
       "pointStart": 0,
@@ -55,160 +55,6 @@
       "index": 1,
       "legendIndex": 4,
       "data": [
-        [
-          "2013",
-          384900000
-        ],
-        [
-          "2014",
-          395200000
-        ],
-        [
-          "2015",
-          452100000
-        ],
-        [
-          "2016",
-          482600000
-        ],
-        [
-          "2017",
-          376700000
-        ],
-        [
-          "2018",
-          370100000
-        ],
-        [
-          "2019",
-          474200000
-        ],
-        [
-          "2020",
-          1161900000
-        ],
-        [
-          "2021",
-          412800000
-        ],
-        [
-          "2022",
-          471700000
-        ]
-      ],
-      "pointStart": 0,
-      "name": "Finanzertrag",
-      "turboThreshold": 0
-    },
-    {
-      "color": "#923F8D",
-      "index": 2,
-      "legendIndex": 3,
-      "data": [
-        [
-          "2013",
-          530500000
-        ],
-        [
-          "2014",
-          561100000
-        ],
-        [
-          "2015",
-          599500000
-        ],
-        [
-          "2016",
-          624800000
-        ],
-        [
-          "2017",
-          556700000
-        ],
-        [
-          "2018",
-          591100000
-        ],
-        [
-          "2019",
-          626600000
-        ],
-        [
-          "2020",
-          740200000
-        ],
-        [
-          "2021",
-          897400000
-        ],
-        [
-          "2022",
-          866200000
-        ]
-      ],
-      "pointStart": 0,
-      "name": "Transferertrag",
-      "turboThreshold": 0
-    },
-    {
-      "color": "#FABD24",
-      "index": 3,
-      "legendIndex": 2,
-      "data": [
-        [
-          "2013",
-          419000000
-        ],
-        [
-          "2014",
-          502200000
-        ],
-        [
-          "2015",
-          401100000
-        ],
-        [
-          "2016",
-          366000000
-        ],
-        [
-          "2017",
-          373000000
-        ],
-        [
-          "2018",
-          359400000
-        ],
-        [
-          "2019",
-          360700000
-        ],
-        [
-          "2020",
-          352600000
-        ],
-        [
-          "2021",
-          333200000
-        ],
-        [
-          "2022",
-          334000000
-        ]
-      ],
-      "pointStart": 0,
-      "name": "Entgelte",
-      "turboThreshold": 0
-    },
-    {
-      "color": "#999999",
-      "index": 4,
-      "legendIndex": 1,
-      "data": [
-        [
-          "2013",
-          677819399
-        ],
         [
           "2014",
           696700000
@@ -244,6 +90,160 @@
         [
           "2022",
           602300000
+        ],
+        [
+          "2023",
+          935900000
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Finanzertrag",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#923F8D",
+      "index": 2,
+      "legendIndex": 3,
+      "data": [
+        [
+          "2014",
+          502200000
+        ],
+        [
+          "2015",
+          401100000
+        ],
+        [
+          "2016",
+          366000000
+        ],
+        [
+          "2017",
+          373000000
+        ],
+        [
+          "2018",
+          359400000
+        ],
+        [
+          "2019",
+          360700000
+        ],
+        [
+          "2020",
+          352600000
+        ],
+        [
+          "2021",
+          333200000
+        ],
+        [
+          "2022",
+          334000000
+        ],
+        [
+          "2023",
+          349900000
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Transferertrag",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#FABD24",
+      "index": 3,
+      "legendIndex": 2,
+      "data": [
+        [
+          "2014",
+          561100000
+        ],
+        [
+          "2015",
+          599500000
+        ],
+        [
+          "2016",
+          624800000
+        ],
+        [
+          "2017",
+          556700000
+        ],
+        [
+          "2018",
+          591100000
+        ],
+        [
+          "2019",
+          626600000
+        ],
+        [
+          "2020",
+          740200000
+        ],
+        [
+          "2021",
+          897400000
+        ],
+        [
+          "2022",
+          866200000
+        ],
+        [
+          "2023",
+          853500000
+        ]
+      ],
+      "pointStart": 0,
+      "name": "Entgelte",
+      "turboThreshold": 0
+    },
+    {
+      "color": "#999999",
+      "index": 4,
+      "legendIndex": 1,
+      "data": [
+        [
+          "2014",
+          395200000
+        ],
+        [
+          "2015",
+          452100000
+        ],
+        [
+          "2016",
+          482600000
+        ],
+        [
+          "2017",
+          376700000
+        ],
+        [
+          "2018",
+          370100000
+        ],
+        [
+          "2019",
+          474200000
+        ],
+        [
+          "2020",
+          1161900000
+        ],
+        [
+          "2021",
+          412800000
+        ],
+        [
+          "2022",
+          471700000
+        ],
+        [
+          "2023",
+          413700000
         ]
       ],
       "pointStart": 0,
@@ -256,44 +256,44 @@
       "legendIndex": 0,
       "data": [
         [
-          "2013",
-          1474568701
-        ],
-        [
           "2014",
-          1553200000
+          408900000
         ],
         [
           "2015",
-          1755300000
+          372200000
         ],
         [
           "2016",
-          1735300000
+          418500000
         ],
         [
           "2017",
-          1678200000
+          418900000
         ],
         [
           "2018",
-          1754600000
+          435700000
         ],
         [
           "2019",
-          1760100000
+          553200000
         ],
         [
           "2020",
-          1870400000
+          525600000
         ],
         [
           "2021",
-          1866300000
+          560700000
         ],
         [
           "2022",
-          1989200000
+          563400000
+        ],
+        [
+          "2023",
+          424400000
         ]
       ],
       "pointStart": 0,
@@ -312,10 +312,6 @@
       },
       "yAxis": 1,
       "data": [
-        [
-          "2013",
-          38.2
-        ],
         [
           "2014",
           37.7
@@ -351,6 +347,10 @@
         [
           "2022",
           41.2
+        ],
+        [
+          "2023",
+          40.5
         ]
       ],
       "pointStart": 0,
@@ -370,10 +370,6 @@
       "stacking": false,
       "yAxis": 1,
       "data": [
-        [
-          "2013",
-          17.5
-        ],
         [
           "2014",
           16.9
@@ -409,6 +405,10 @@
         [
           "2022",
           12.5
+        ],
+        [
+          "2023",
+          18.7
         ]
       ],
       "pointStart": 0,
@@ -458,7 +458,15 @@
       if (originalLoad) originalLoad.call(this);
       var chart = this;
       var shift = chart.chartWidth - 485;
-      if (shift === 0) return;
+      // Mobile: chart is taller than the template height (see responsive rule
+      // for mappie templates above); move the drawn legend down by the same amount
+      // so it stays aligned with the bottom-anchored Highcharts legend.
+      var mobileCustom = chart.options.chart.custom;
+      var shiftY =
+        mobileCustom && mobileCustom.mobilePieLegendDesktopHeight
+          ? chart.chartHeight - mobileCustom.mobilePieLegendDesktopHeight
+          : 0;
+      if (shift === 0 && shiftY === 0) return;
       var svg = chart.container.querySelector("svg");
       if (!svg) return;
       var sel = [
@@ -473,21 +481,107 @@
       svg.querySelectorAll('[class="undefined"]').forEach(function (el) {
         el.setAttribute("fill", "transparent");
       });
-      svg.querySelectorAll(sel).forEach(function (el) {
-        var tag = el.tagName.toLowerCase();
-        if (tag === "rect") {
-          el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + shift);
-        } else if (tag === "circle") {
-          el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + shift);
-        } else if (tag === "g") {
+      var drawnLegendElements = Array.from(svg.querySelectorAll(sel));
+      var moveDrawnLegend = function (dx, dy) {
+        drawnLegendElements.forEach(function (el) {
+          var tag = el.tagName.toLowerCase();
+          if (tag === "rect") {
+            el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + dx);
+            el.setAttribute("y", parseFloat(el.getAttribute("y") || 0) + dy);
+          } else if (tag === "circle") {
+            el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + dx);
+            el.setAttribute("cy", parseFloat(el.getAttribute("cy") || 0) + dy);
+          } else if (tag === "g") {
+            var t = el.getAttribute("transform") || "";
+            el.setAttribute(
+              "transform",
+              t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+                return (
+                  "translate(" +
+                  (parseFloat(x) + dx) +
+                  "," +
+                  ((parseFloat(y) || 0) + dy) +
+                  ")"
+                );
+              }),
+            );
+          }
+        });
+      };
+      moveDrawnLegend(shift, shiftY);
+      if (!drawnLegendElements.length || !chart.legend.group) return;
+
+      var legendUpdate = {};
+      // The drawn legend is shifted as if right-aligned. A Highcharts legend
+      // anchored left (x designed for the 485px template width) must follow it,
+      // otherwise both legends drift apart (e.g. 8281, 8285).
+      var legendDx = 0;
+      if (chart.legend.options.align === "left" && shift !== 0) {
+        legendDx = shift;
+        legendUpdate.x = chart.legend.options.x + shift;
+      }
+
+      // Drawn legend titles use fixed y positions; with the current fonts their
+      // second line can run into the first Highcharts legend item (e.g. 8281,
+      // 8285). Move all drawn titles up together until they clear the legend.
+      var legendRect = chart.legend.group.element.getBoundingClientRect();
+      var legendLeft = legendRect.left + legendDx;
+      var legendRight = legendRect.right + legendDx;
+      var titleOverlap = 0;
+      var titleElements = drawnLegendElements.filter(function (el) {
+        return el.classList.contains("pieLegendTitle");
+      });
+      titleElements.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        var overlapsHorizontally = r.right > legendLeft && r.left < legendRight;
+        if (overlapsHorizontally && r.top < legendRect.top) {
+          titleOverlap = Math.max(titleOverlap, r.bottom - legendRect.top + 4);
+        }
+      });
+      if (titleOverlap > 0) {
+        titleElements.forEach(function (el) {
           var t = el.getAttribute("transform") || "";
           el.setAttribute(
             "transform",
-            t.replace(/translate\(([^,)]+)/, function (_, x) {
-              return "translate(" + (parseFloat(x) + shift);
+            t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+              return "translate(" + x + "," + ((parseFloat(y) || 0) - titleOverlap) + ")";
             }),
           );
-        }
+        });
+      }
+      if (shiftY === 0) {
+        if (legendUpdate.x !== undefined) chart.update({ legend: legendUpdate });
+        return;
+      }
+
+      // Mobile: keep the legend block above the credits (source lines), which
+      // may wrap into more lines on narrow screens.
+      var containerTop = chart.container.getBoundingClientRect().top;
+      var blockElements = [chart.legend.group.element].concat(drawnLegendElements);
+      var blockRects = blockElements.map(function (el) {
+        return el.getBoundingClientRect();
+      });
+      var blockBottom =
+        Math.max.apply(null, blockRects.map(function (r) { return r.bottom; })) -
+        containerTop;
+      var creditsTop =
+        chart.credits && chart.credits.element
+          ? chart.credits.element.getBoundingClientRect().top - containerTop
+          : chart.chartHeight;
+      var moveUp = Math.max(0, blockBottom - creditsTop + 5);
+      if (moveUp > 0) {
+        moveDrawnLegend(0, -moveUp);
+        legendUpdate.y = chart.legend.options.y - moveUp;
+      }
+      // Reserve space below the map for the legend block, so the map no longer
+      // extends underneath it.
+      var blockTop =
+        Math.min.apply(null, blockRects.map(function (r) { return r.top; })) -
+        containerTop -
+        moveUp;
+      chart.update({
+        legend: legendUpdate,
+        chart: { marginBottom: chart.chartHeight - blockTop + 10 },
       });
     },
       "loadBase": function () {
@@ -624,7 +718,7 @@
       "x": 10,
       "y": -25
     },
-    "text": "Quelle: Jahresbericht des Kantons Basel-Stadt.\u003Cbr\u002F\u003EZuletzt geändert: 10.10.2025"
+    "text": "Quelle: Jahresbericht des Kantons Basel-Stadt.\u003Cbr\u002F\u003EZuletzt geändert: 7.12.2026"
   },
   "customFunctions": {
     "optimalAxisLabelDecimals": function (axis, formatString) {

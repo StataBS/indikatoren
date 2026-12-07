@@ -5017,15 +5017,15 @@
         ],
         [
           43,
-          -19
-        ],
-        [
-          44,
           -18
         ],
         [
+          44,
+          -17
+        ],
+        [
           45,
-          null
+          -15
         ],
         [
           46,
@@ -5238,7 +5238,7 @@
         ],
         [
           43,
-          -4
+          -3
         ],
         [
           44,
@@ -5246,7 +5246,7 @@
         ],
         [
           45,
-          null
+          1
         ],
         [
           46,
@@ -5596,7 +5596,7 @@
       "x": 10,
       "y": -25
     },
-    "text": "Quelle: Statistisches Amt Basel-Stadt, Bevölkerungsstatistik.\u003Cbr\u002F\u003EZuletzt geändert: 30.11.2026"
+    "text": "Quelle: Statistisches Amt Basel-Stadt, Bevölkerungsstatistik.\u003Cbr\u002F\u003EZuletzt geändert: 7.12.2026"
   },
   "customFunctions": {
     "optimalAxisLabelDecimals": function (axis, formatString) {

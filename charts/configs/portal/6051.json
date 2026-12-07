@@ -17,118 +17,122 @@
         ],
         [
           1996,
-          103.38
+          99.71
         ],
         [
           1997,
-          106.34
+          101.74
         ],
         [
           1998,
-          112.06
+          106.42
         ],
         [
           1999,
-          114.06
+          108.34
         ],
         [
           2000,
-          120.97
+          113.99
         ],
         [
           2001,
-          126.56
+          118.93
         ],
         [
           2002,
-          132.7
+          125.17
         ],
         [
           2003,
-          135.57
+          127.48
         ],
         [
           2004,
-          141.21
+          132.88
         ],
         [
           2005,
-          146.09
+          138.88
         ],
         [
           2006,
-          155.31
+          147.78
         ],
         [
           2007,
-          161.74
+          155.21
         ],
         [
           2008,
-          165.53
+          158.6
         ],
         [
           2009,
-          157.4
+          153.78
         ],
         [
           2010,
-          161
+          160.23
         ],
         [
           2011,
-          171.31
+          172.46
         ],
         [
           2012,
-          168.8
+          170.87
         ],
         [
           2013,
-          171.21
+          176.47
         ],
         [
           2014,
-          176.66
+          178.96
         ],
         [
           2015,
-          182.41
+          190.49
         ],
         [
           2016,
-          196.92
+          205.66
         ],
         [
           2017,
-          206.85
+          215.29
         ],
         [
           2018,
-          211.32
+          222.1
         ],
         [
           2019,
-          216.46
+          227.91
         ],
         [
           2020,
-          213.57
+          224.28
         ],
         [
           2021,
-          226.73
+          262.25
         ],
         [
           2022,
-          231.11
+          276.97
         ],
         [
           2023,
-          239.5
+          283.94
         ],
         [
           2024,
+          null
+        ],
+        [
+          2025,
           null
         ]
       ],
@@ -148,123 +152,127 @@
       "data": [
         [
           1995,
-          98.27
+          100
         ],
         [
           1996,
-          96.73
+          98.57
         ],
         [
           1997,
-          95.34
+          97.4
         ],
         [
           1998,
-          95.45
+          97.3
         ],
         [
           1999,
-          97.12
+          99.35
         ],
         [
           2000,
-          100.71
+          102.53
         ],
         [
           2001,
-          98.37
+          99.74
         ],
         [
           2002,
-          93.71
+          95.21
         ],
         [
           2003,
-          91.83
+          93.69
         ],
         [
           2004,
-          92.98
+          94.76
         ],
         [
           2005,
-          97.83
+          99.34
         ],
         [
           2006,
-          99.33
+          100.86
         ],
         [
           2007,
-          108.65
+          110.6
         ],
         [
           2008,
-          106.6
+          108.17
         ],
         [
           2009,
-          99.3
+          100.07
         ],
         [
           2010,
-          102.28
+          102.57
         ],
         [
           2011,
-          98.85
+          99.39
         ],
         [
           2012,
-          94.03
+          96.88
         ],
         [
           2013,
-          92.99
+          95.93
         ],
         [
           2014,
-          88.53
+          91.46
         ],
         [
           2015,
-          85.83
+          88.17
         ],
         [
           2016,
-          82.47
+          84.41
         ],
         [
           2017,
-          83.34
+          85.71
         ],
         [
           2018,
-          81.39
+          83.51
         ],
         [
           2019,
-          79.41
+          81.15
         ],
         [
           2020,
-          74.42
+          76.44
         ],
         [
           2021,
-          78.59
+          80.56
         ],
         [
           2022,
-          79.52
+          81.02
         ],
         [
           2023,
-          74.11
+          74.25
         ],
         [
           2024,
-          73.1
+          72.3
+        ],
+        [
+          2025,
+          71.51
         ]
       ],
       "pointStart": 1995,
@@ -311,7 +319,15 @@
       if (originalLoad) originalLoad.call(this);
       var chart = this;
       var shift = chart.chartWidth - 485;
-      if (shift === 0) return;
+      // Mobile: chart is taller than the template height (see responsive rule
+      // for mappie templates above); move the drawn legend down by the same amount
+      // so it stays aligned with the bottom-anchored Highcharts legend.
+      var mobileCustom = chart.options.chart.custom;
+      var shiftY =
+        mobileCustom && mobileCustom.mobilePieLegendDesktopHeight
+          ? chart.chartHeight - mobileCustom.mobilePieLegendDesktopHeight
+          : 0;
+      if (shift === 0 && shiftY === 0) return;
       var svg = chart.container.querySelector("svg");
       if (!svg) return;
       var sel = [
@@ -326,21 +342,107 @@
       svg.querySelectorAll('[class="undefined"]').forEach(function (el) {
         el.setAttribute("fill", "transparent");
       });
-      svg.querySelectorAll(sel).forEach(function (el) {
-        var tag = el.tagName.toLowerCase();
-        if (tag === "rect") {
-          el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + shift);
-        } else if (tag === "circle") {
-          el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + shift);
-        } else if (tag === "g") {
+      var drawnLegendElements = Array.from(svg.querySelectorAll(sel));
+      var moveDrawnLegend = function (dx, dy) {
+        drawnLegendElements.forEach(function (el) {
+          var tag = el.tagName.toLowerCase();
+          if (tag === "rect") {
+            el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + dx);
+            el.setAttribute("y", parseFloat(el.getAttribute("y") || 0) + dy);
+          } else if (tag === "circle") {
+            el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + dx);
+            el.setAttribute("cy", parseFloat(el.getAttribute("cy") || 0) + dy);
+          } else if (tag === "g") {
+            var t = el.getAttribute("transform") || "";
+            el.setAttribute(
+              "transform",
+              t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+                return (
+                  "translate(" +
+                  (parseFloat(x) + dx) +
+                  "," +
+                  ((parseFloat(y) || 0) + dy) +
+                  ")"
+                );
+              }),
+            );
+          }
+        });
+      };
+      moveDrawnLegend(shift, shiftY);
+      if (!drawnLegendElements.length || !chart.legend.group) return;
+
+      var legendUpdate = {};
+      // The drawn legend is shifted as if right-aligned. A Highcharts legend
+      // anchored left (x designed for the 485px template width) must follow it,
+      // otherwise both legends drift apart (e.g. 8281, 8285).
+      var legendDx = 0;
+      if (chart.legend.options.align === "left" && shift !== 0) {
+        legendDx = shift;
+        legendUpdate.x = chart.legend.options.x + shift;
+      }
+
+      // Drawn legend titles use fixed y positions; with the current fonts their
+      // second line can run into the first Highcharts legend item (e.g. 8281,
+      // 8285). Move all drawn titles up together until they clear the legend.
+      var legendRect = chart.legend.group.element.getBoundingClientRect();
+      var legendLeft = legendRect.left + legendDx;
+      var legendRight = legendRect.right + legendDx;
+      var titleOverlap = 0;
+      var titleElements = drawnLegendElements.filter(function (el) {
+        return el.classList.contains("pieLegendTitle");
+      });
+      titleElements.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        var overlapsHorizontally = r.right > legendLeft && r.left < legendRight;
+        if (overlapsHorizontally && r.top < legendRect.top) {
+          titleOverlap = Math.max(titleOverlap, r.bottom - legendRect.top + 4);
+        }
+      });
+      if (titleOverlap > 0) {
+        titleElements.forEach(function (el) {
           var t = el.getAttribute("transform") || "";
           el.setAttribute(
             "transform",
-            t.replace(/translate\(([^,)]+)/, function (_, x) {
-              return "translate(" + (parseFloat(x) + shift);
+            t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+              return "translate(" + x + "," + ((parseFloat(y) || 0) - titleOverlap) + ")";
             }),
           );
-        }
+        });
+      }
+      if (shiftY === 0) {
+        if (legendUpdate.x !== undefined) chart.update({ legend: legendUpdate });
+        return;
+      }
+
+      // Mobile: keep the legend block above the credits (source lines), which
+      // may wrap into more lines on narrow screens.
+      var containerTop = chart.container.getBoundingClientRect().top;
+      var blockElements = [chart.legend.group.element].concat(drawnLegendElements);
+      var blockRects = blockElements.map(function (el) {
+        return el.getBoundingClientRect();
+      });
+      var blockBottom =
+        Math.max.apply(null, blockRects.map(function (r) { return r.bottom; })) -
+        containerTop;
+      var creditsTop =
+        chart.credits && chart.credits.element
+          ? chart.credits.element.getBoundingClientRect().top - containerTop
+          : chart.chartHeight;
+      var moveUp = Math.max(0, blockBottom - creditsTop + 5);
+      if (moveUp > 0) {
+        moveDrawnLegend(0, -moveUp);
+        legendUpdate.y = chart.legend.options.y - moveUp;
+      }
+      // Reserve space below the map for the legend block, so the map no longer
+      // extends underneath it.
+      var blockTop =
+        Math.min.apply(null, blockRects.map(function (r) { return r.top; })) -
+        containerTop -
+        moveUp;
+      chart.update({
+        legend: legendUpdate,
+        chart: { marginBottom: chart.chartHeight - blockTop + 10 },
       });
     },
       "loadBase": function () {
@@ -436,7 +538,7 @@
       "x": 10,
       "y": -35
     },
-    "text": "Quelle: BAK Economics;\u003Cbr\u002F\u003EGlobal Footprint Network.\u003Cbr\u002F\u003EZuletzt geändert: 23.4.2026"
+    "text": "Quelle: BAK Economics;\u003Cbr\u002F\u003EGlobal Footprint Network.\u003Cbr\u002F\u003EZuletzt geändert: 7.12.2026"
   },
   "customFunctions": {
     "optimalAxisLabelDecimals": function (axis, formatString) {
