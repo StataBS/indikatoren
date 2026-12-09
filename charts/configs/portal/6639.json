@@ -117,7 +117,7 @@
         {
           "name": "Arbeitslosenquote",
           "Wohnviertel": "Iselin",
-          "y": 13,
+          "y": 15,
           "Wert": 0.05,
           "Jahr": 2025
         }
@@ -427,7 +427,7 @@
       "x": 10,
       "y": -25
     },
-    "text": "Quelle: Statistisches Amt Basel-Stadt.\u003Cbr\u002F\u003EZuletzt geändert: 26.11.2026"
+    "text": "Quelle: Statistisches Amt Basel-Stadt.\u003Cbr\u002F\u003EZuletzt geändert: 9.12.2026"
   },
   "legend": {
     "enabled": false,

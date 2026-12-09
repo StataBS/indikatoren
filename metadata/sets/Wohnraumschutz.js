@@ -47,8 +47,8 @@ var indikatorensetData = [
 		"parentId": null,
 		"children": [],
 		"title": "Mietpreise nach Quartil",
-		"subtitle": "Nettomietpreise in Franken pro m<sup>2</sup> Wohnfläche, Basel-Stadt, 2015 - 2023",
-		"lesehilfe": "Der Median der Preise von Mietwohnungen lag im Jahr 2023 bei geschätzt 19,7 Franken pro m<sup>2</sup>. Das erste Quartil lag bei 16,3 Franken pro m<sup>2</sup>; das bedeutet, dass ein Viertel aller Mieten unter und drei Viertel über diesem Preis lagen. Das dritte Quartil stand bei bei 23,4 Franken pro m<sup>2</sup>. Alle drei Quartilsmieten sind kontinuierlich gestiegen.",
+		"subtitle": "Nettomietpreise in Franken pro m<sup>2</sup> Wohnfläche, Basel-Stadt, 2016 - 2024",
+		"lesehilfe": "Der Median der Preise von Mietwohnungen lag im Jahr 2024 bei geschätzt 20,2 Fr. pro m<sup>2</sup>. Das erste Quartil lag bei 16,9 Fr. pro m<sup>2</sup>; das bedeutet, dass ein Viertel aller Mieten unter und drei Viertel über diesem Preis lagen. Das dritte Quartil stand bei bei 24,1 Fr. pro m<sup>2</sup>. Alle drei Quartilsmieten sind kontinuierlich gestiegen.",
 		"erlaeuterungen": "Der m<sup>2</sup>-Preis bezieht sich auf die Nettomiete, dividiert durch die Wohnfläche. Quartile sind die drei Werte einer Häufigkeitsverteilung (hier Nettomietpreise pro m<sup>2</sup>), die diese in vier gleich grosse Bereiche teilen: 25% aller Fälle liegen im Bereich bis zum 1. Quartil der Verteilung. Die Daten stammen aus der Strukturerhebung und beruhen auf der Hochrechnung einer Stichprobe; sie sind folglich mit einer gewissen Unsicherheit behaftet. Aufgrund von Änderungen in der Erhebungsmethode und der Gewichtung können die Ergebnisse nur bedingt mit jenen vor 2018 verglichen werden.",
 		"quellenangabe": [
 			"Bundesamt für Statistik (BFS), Strukturerhebung (SE)"
@@ -73,7 +73,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-07-10T08:04:20",
+		"aktualisierungsdatum": "2026-12-09T08:48:22",
 		"id": 22289
 	},
 	{
@@ -84,8 +84,8 @@ var indikatorensetData = [
 		"parentId": null,
 		"children": [],
 		"title": "Mietpreise nach Dauer des Mietverhältnisses",
-		"subtitle": "Nettomietpreise in Franken pro m<sup>2</sup> Wohnfläche, Basel-Stadt, 2020 - 2023",
-		"lesehilfe": "Die Einzugsmieten (neue Mietverhältnisse innerhalb der letzten 2 Jahre) von Wohnungen im Kanton Basel-Stadt betrugen im Jahr 2023 im Schnitt 21,4 Franken pro m<sup>2</sup> (95%-Konfidenzintervall: 20,9 - 21,9 Franken pro m<sup>2</sup>). Die Mieten von älteren Mietverhältnissen lagen durchschnittlich bei 18,5 Franken pro m<sup>2</sup>. Die Mieten von neueren Mietverhältnissen lagen somit 15,7% über denjenigen von älteren Mietverhältnissen.",
+		"subtitle": "Nettomietpreise in Franken pro m<sup>2</sup> Wohnfläche, Basel-Stadt, 2020 - 2024",
+		"lesehilfe": "Die Einzugsmieten (neue Mietverhältnisse innerhalb der letzten 2 Jahre) von Wohnungen im Kanton Basel-Stadt betrugen im Jahr 2024 im Schnitt 21,6 Fr. pro m<sup>2</sup> (95%-Konfidenzintervall: 21,1 - 22,1 Fr. pro m<sup>2</sup>). Die Mieten von älteren Mietverhältnissen lagen durchschnittlich bei 19,2 Fr. pro m<sup>2</sup>. Die Mieten von neueren Mietverhältnissen lagen somit 12,5% über denjenigen von älteren Mietverhältnissen.",
 		"erlaeuterungen": "Der m<sup>2</sup>-Preis bezieht sich auf die Nettomiete, dividiert durch die Wohnfläche. Als Einzugsmieten gelten die in den letzten zwei Jahren abgeschlossenen Mietverträge. Bestandesmieten gelten für Mietverhältnisse, die bereits länger als zwei Jahre dauern. Die Daten stammen aus der Strukturerhebung und beruhen auf der Hochrechnung einer Stichprobe; sie sind folglich mit einer gewissen Unsicherheit behaftet. Die schwarzen Fehlerbalken zeigen die Konfidenzintervalle, welche den wahren Wert mit einer Wahrscheinlichkeit von 95% umfassen.",
 		"quellenangabe": [
 			"Bundesamt für Statistik (BFS), Strukturerhebung (SE)"
@@ -110,7 +110,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-07-10T08:04:24",
+		"aktualisierungsdatum": "2026-12-09T08:48:23",
 		"id": 22290
 	},
 	{
@@ -185,7 +185,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-07-10T08:04:27",
+		"aktualisierungsdatum": "2026-12-09T08:48:24",
 		"id": 22292
 	},
 	{
@@ -222,7 +222,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-07-10T08:04:34",
+		"aktualisierungsdatum": "2026-12-09T08:48:25",
 		"id": 22293
 	},
 	{
@@ -234,8 +234,8 @@ var indikatorensetData = [
 		"children": [],
 		"title": "Anzahl Umwandlungen in Stockwerkeigentum",
 		"subtitle": "Betroffene Stammparzellen, Gebäude und Wohnungen, Basel-Stadt",
-		"lesehilfe": "Die Anzahl in Stockwerkeigentum umgewandelter Stammparzellen steigt bereits in der zweiten Jahreshälfte 2021 auf 25. In der ersten Jahreshälfte 2022 springt sie dann auf 207, bevor sie wieder auf ein deutlich tieferes Niveau sinkt. Entsprechend verhält sich die Entwicklung der auf diesen Parzellen liegenden Anzahl Wohnungen, welche in der ersten Jahreshälfte 2022 mit 1 800 ihren absoluten Höchstwert erreicht. Wichtig ist hier zu beachten, dass diese Wohnungen in vielen Fällen weitherin Mietwohnungen sein können, die auf Parzellen mit begründetem Stockwerkeigentum vermietet werden.",
-		"erlaeuterungen": "Anzahl Stammparzellen gemäss Grundbuch, auf denen Stockwerkeigentum begründet wurde, und auf denen Wohngebäude mit Wohnungen gemäss Gebäude- und Wohnungsregister existieren. Begründungen vor Gebäudeerstellung werden nicht berücksichtigt. Neubauten sind berücksichtigt falls das Stockwerkeigentum mit oder nach der Bauvollendung begründet wurde. Unberücksichtigt sind zudem Mansarden bzw. bewohnbare Einzelzimmer, Alters- und Genossenschaftswohnungen sowie Büros, Garagen, Lager, Ateliers und andere nicht zum Wohnen genutzte Einheiten. Die Verordnung zum Wohnraumschutz ist am 28. Mai 2022 in Kraft getreten. H1 oder H2 bezeichnen das erste beziehungsweise das zweite Halbjahr eines Jahres.",
+		"lesehilfe": "Die Anzahl in Stockwerkeigentum umgewandelter Stammparzellen steigt bereits in der zweiten Jahreshälfte 2021 auf 25. In der ersten Jahreshälfte 2022 springt sie dann auf 207, bevor sie wieder auf ein deutlich tieferes Niveau sinkt. Entsprechend verhält sich die Entwicklung der auf diesen Parzellen liegenden Anzahl Wohnungen, welche in der ersten Jahreshälfte 2022 mit 1 800 ihren absoluten Höchstwert erreicht. Wichtig ist hier zu beachten, dass diese Wohnungen in vielen Fällen weiterhin Mietwohnungen sein können, die auf Parzellen mit begründetem Stockwerkeigentum vermietet werden.",
+		"erlaeuterungen": "Anzahl Stammparzellen gemäss Grundbuch, auf denen Stockwerkeigentum begründet wurde, und auf denen Wohngebäude mit Wohnungen gemäss Gebäude- und Wohnungsregister existieren. Begründungen vor Gebäudeerstellung werden nicht berücksichtigt. Neubauten sind berücksichtigt, falls das Stockwerkeigentum mit oder nach der Bauvollendung begründet wurde. Unberücksichtigt sind zudem Mansarden bzw. bewohnbare Einzelzimmer, Alters- und Genossenschaftswohnungen sowie Büros, Garagen, Lager, Ateliers und andere nicht zum Wohnen genutzte Einheiten. Die Verordnung zum Wohnraumschutz ist am 28. Mai 2022 in Kraft getreten. H1 oder H2 bezeichnen das erste beziehungsweise das zweite Halbjahr eines Jahres.",
 		"quellenangabe": [
 			"Grundbuch- und Vermessungsamt Basel-Stadt"
 		],
@@ -259,7 +259,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-07-10T08:04:38",
+		"aktualisierungsdatum": "2026-12-09T08:48:26",
 		"id": 22294
 	},
 	{

@@ -4513,8 +4513,8 @@ var indikatoren = [
 		"parentId": null,
 		"children": [],
 		"title": "Mietpreise nach Quartil",
-		"subtitle": "Nettomietpreise in Franken pro m<sup>2</sup> Wohnfläche, Basel-Stadt, 2015 - 2023",
-		"lesehilfe": "Der Median der Preise von Mietwohnungen lag im Jahr 2023 bei geschätzt 19,7 Franken pro m<sup>2</sup>. Das erste Quartil lag bei 16,3 Franken pro m<sup>2</sup>; das bedeutet, dass ein Viertel aller Mieten unter und drei Viertel über diesem Preis lagen. Das dritte Quartil stand bei bei 23,4 Franken pro m<sup>2</sup>. Alle drei Quartilsmieten sind kontinuierlich gestiegen.",
+		"subtitle": "Nettomietpreise in Franken pro m<sup>2</sup> Wohnfläche, Basel-Stadt, 2016 - 2024",
+		"lesehilfe": "Der Median der Preise von Mietwohnungen lag im Jahr 2024 bei geschätzt 20,2 Fr. pro m<sup>2</sup>. Das erste Quartil lag bei 16,9 Fr. pro m<sup>2</sup>; das bedeutet, dass ein Viertel aller Mieten unter und drei Viertel über diesem Preis lagen. Das dritte Quartil stand bei bei 24,1 Fr. pro m<sup>2</sup>. Alle drei Quartilsmieten sind kontinuierlich gestiegen.",
 		"erlaeuterungen": "Der m<sup>2</sup>-Preis bezieht sich auf die Nettomiete, dividiert durch die Wohnfläche. Quartile sind die drei Werte einer Häufigkeitsverteilung (hier Nettomietpreise pro m<sup>2</sup>), die diese in vier gleich grosse Bereiche teilen: 25% aller Fälle liegen im Bereich bis zum 1. Quartil der Verteilung. Die Daten stammen aus der Strukturerhebung und beruhen auf der Hochrechnung einer Stichprobe; sie sind folglich mit einer gewissen Unsicherheit behaftet. Aufgrund von Änderungen in der Erhebungsmethode und der Gewichtung können die Ergebnisse nur bedingt mit jenen vor 2018 verglichen werden.",
 		"quellenangabe": [
 			"Bundesamt für Statistik (BFS), Strukturerhebung (SE)"
@@ -4540,7 +4540,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-07-10T08:04:20",
+		"aktualisierungsdatum": "2026-12-09T08:48:22",
 		"id": 22289
 	},
 	{
@@ -4551,8 +4551,8 @@ var indikatoren = [
 		"parentId": null,
 		"children": [],
 		"title": "Mietpreise nach Dauer des Mietverhältnisses",
-		"subtitle": "Nettomietpreise in Franken pro m<sup>2</sup> Wohnfläche, Basel-Stadt, 2020 - 2023",
-		"lesehilfe": "Die Einzugsmieten (neue Mietverhältnisse innerhalb der letzten 2 Jahre) von Wohnungen im Kanton Basel-Stadt betrugen im Jahr 2023 im Schnitt 21,4 Franken pro m<sup>2</sup> (95%-Konfidenzintervall: 20,9 - 21,9 Franken pro m<sup>2</sup>). Die Mieten von älteren Mietverhältnissen lagen durchschnittlich bei 18,5 Franken pro m<sup>2</sup>. Die Mieten von neueren Mietverhältnissen lagen somit 15,7% über denjenigen von älteren Mietverhältnissen.",
+		"subtitle": "Nettomietpreise in Franken pro m<sup>2</sup> Wohnfläche, Basel-Stadt, 2020 - 2024",
+		"lesehilfe": "Die Einzugsmieten (neue Mietverhältnisse innerhalb der letzten 2 Jahre) von Wohnungen im Kanton Basel-Stadt betrugen im Jahr 2024 im Schnitt 21,6 Fr. pro m<sup>2</sup> (95%-Konfidenzintervall: 21,1 - 22,1 Fr. pro m<sup>2</sup>). Die Mieten von älteren Mietverhältnissen lagen durchschnittlich bei 19,2 Fr. pro m<sup>2</sup>. Die Mieten von neueren Mietverhältnissen lagen somit 12,5% über denjenigen von älteren Mietverhältnissen.",
 		"erlaeuterungen": "Der m<sup>2</sup>-Preis bezieht sich auf die Nettomiete, dividiert durch die Wohnfläche. Als Einzugsmieten gelten die in den letzten zwei Jahren abgeschlossenen Mietverträge. Bestandesmieten gelten für Mietverhältnisse, die bereits länger als zwei Jahre dauern. Die Daten stammen aus der Strukturerhebung und beruhen auf der Hochrechnung einer Stichprobe; sie sind folglich mit einer gewissen Unsicherheit behaftet. Die schwarzen Fehlerbalken zeigen die Konfidenzintervalle, welche den wahren Wert mit einer Wahrscheinlichkeit von 95% umfassen.",
 		"quellenangabe": [
 			"Bundesamt für Statistik (BFS), Strukturerhebung (SE)"
@@ -4578,7 +4578,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-07-10T08:04:24",
+		"aktualisierungsdatum": "2026-12-09T08:48:23",
 		"id": 22290
 	},
 	{
@@ -4655,7 +4655,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-07-10T08:04:27",
+		"aktualisierungsdatum": "2026-12-09T08:48:24",
 		"id": 22292
 	},
 	{
@@ -4693,7 +4693,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-07-10T08:04:34",
+		"aktualisierungsdatum": "2026-12-09T08:48:25",
 		"id": 22293
 	},
 	{
@@ -15797,7 +15797,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:26",
+		"aktualisierungsdatum": "2026-12-09T08:48:28",
 		"id": 5793
 	},
 	{
@@ -17283,7 +17283,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:27",
+		"aktualisierungsdatum": "2026-12-09T08:48:56",
 		"id": 6051
 	},
 	{
@@ -24627,7 +24627,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:24",
+		"aktualisierungsdatum": "2026-12-09T08:48:29",
 		"id": 6630
 	},
 	{
@@ -24665,7 +24665,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:25",
+		"aktualisierungsdatum": "2026-12-09T08:48:31",
 		"id": 6631
 	},
 	{
@@ -24703,7 +24703,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:26",
+		"aktualisierungsdatum": "2026-12-09T08:48:33",
 		"id": 6632
 	},
 	{
@@ -24741,7 +24741,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:27",
+		"aktualisierungsdatum": "2026-12-09T08:48:34",
 		"id": 6633
 	},
 	{
@@ -24779,7 +24779,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:28",
+		"aktualisierungsdatum": "2026-12-09T08:48:36",
 		"id": 6634
 	},
 	{
@@ -24817,7 +24817,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:29",
+		"aktualisierungsdatum": "2026-12-09T08:48:38",
 		"id": 6635
 	},
 	{
@@ -24855,7 +24855,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:30",
+		"aktualisierungsdatum": "2026-12-09T08:48:39",
 		"id": 6636
 	},
 	{
@@ -24893,7 +24893,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:32",
+		"aktualisierungsdatum": "2026-12-09T08:48:40",
 		"id": 6637
 	},
 	{
@@ -24931,7 +24931,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:33",
+		"aktualisierungsdatum": "2026-12-09T08:48:41",
 		"id": 6638
 	},
 	{
@@ -24969,7 +24969,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:34",
+		"aktualisierungsdatum": "2026-12-09T08:48:42",
 		"id": 6639
 	},
 	{
@@ -25009,7 +25009,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:35",
+		"aktualisierungsdatum": "2026-12-09T08:48:44",
 		"id": 6640
 	},
 	{
@@ -25047,7 +25047,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:36",
+		"aktualisierungsdatum": "2026-12-09T08:48:45",
 		"id": 6641
 	},
 	{
@@ -25085,7 +25085,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:37",
+		"aktualisierungsdatum": "2026-12-09T08:48:46",
 		"id": 6751
 	},
 	{
@@ -25123,7 +25123,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:38",
+		"aktualisierungsdatum": "2026-12-09T08:48:47",
 		"id": 6752
 	},
 	{
@@ -25161,7 +25161,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:39",
+		"aktualisierungsdatum": "2026-12-09T08:48:48",
 		"id": 6753
 	},
 	{
@@ -25202,7 +25202,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:40",
+		"aktualisierungsdatum": "2026-12-09T08:48:49",
 		"id": 6754
 	},
 	{
@@ -25240,7 +25240,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:41",
+		"aktualisierungsdatum": "2026-12-09T08:48:51",
 		"id": 6755
 	},
 	{
@@ -25281,7 +25281,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:42",
+		"aktualisierungsdatum": "2026-12-09T08:48:52",
 		"id": 6756
 	},
 	{
@@ -25322,7 +25322,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-26T11:50:44",
+		"aktualisierungsdatum": "2026-12-09T08:48:53",
 		"id": 6757
 	},
 	{
@@ -25335,7 +25335,7 @@ var indikatoren = [
 		"title": "Riehen - Quartierradar",
 		"subtitle": "",
 		"lesehilfe": "Die Gemeinde Riehen hat den höchsten Alters- und Jugendquotienten im Kanton. Der Anteil Einpersonenhaushalte dagegen ist vergleichsweise gering. Die Gemeinde verfügt über einen hohen Anteil an Grünflächen und Einfamilienhäusern sowie grosse Wohnungen und viel Wohnfläche pro Kopf. Im Wohnviertel gibt es wenige Arbeitsplätze. Die Arbeitslosenquote ist niedrig.",
-		"erlaeuterungen": "Die Grafik fasst 16 Indikatoren zusammen. Die Indikatoren sind den drei Bereichen <font color=\"923F8D\">Gesellschaft und Soziales</font>, <font color=\"68AB2B\">Raum und Umwelt</font> sowie <font color=\"689199\">Wirtschaft und Arbeit</font> zugeordnet. Die Werte der Indikatoren sind als Ränge im Vergleich zu allen anderen Basler Wohnvierteln und Gemeinden ausgewiesen. Das Wohnviertel oder die Gemeinde mit dem niedrigsten Wert des Indikators erhält Rang 1, mit dem höchsten Wert Rang 21 zugewiesen. Je grösser die graue Fläche, desto öfter erreicht das Wohnviertel oder die Gemeinde hohe Ränge bei den Indikatoren. <a href =\"https://statistik.bs.ch/files/berichte-analysen/Methodik-Quartierradar.pdf \" target = '_blank'>Zur Definition der einzelnen Indikatoren </a>",
+		"erlaeuterungen": "Die Grafik fasst 17 Indikatoren zusammen. Die Indikatoren sind den drei Bereichen <font color=\"923F8D\">Gesellschaft und Soziales</font>, <font color=\"68AB2B\">Raum und Umwelt</font> sowie <font color=\"689199\">Wirtschaft und Arbeit</font> zugeordnet. Die Werte der Indikatoren sind als Ränge im Vergleich zu allen anderen Basler Wohnvierteln und Gemeinden ausgewiesen. Das Wohnviertel oder die Gemeinde mit dem niedrigsten Wert des Indikators erhält Rang 1, mit dem höchsten Wert Rang 21 zugewiesen. Je grösser die graue Fläche, desto öfter erreicht das Wohnviertel oder die Gemeinde hohe Ränge bei den Indikatoren. <a href =\"https://statistik.bs.ch/files/berichte-analysen/Methodik-Quartierradar.pdf \" target = '_blank'>Zur Definition der einzelnen Indikatoren </a>",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt"
 		],
@@ -25360,7 +25360,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-11-13T08:47:15",
+		"aktualisierungsdatum": "2026-12-09T08:48:54",
 		"id": 6758
 	},
 	{
@@ -25373,7 +25373,7 @@ var indikatoren = [
 		"title": "Bettingen - Quartierradar",
 		"subtitle": "",
 		"lesehilfe": "Der Alters- und der Jugendquotient sowie der Anteil Sesshafte sind in der Gemeinde Bettingen relativ stark ausgeprägt. Der Anteil Ausländer und der Anteil Einpersonenhaushalte zählen zu den tiefsten im ganzen Kanton. Bettingen verfügt über den grössten Grünflächen- und Einfamilienhausanteil sowie die grössten Wohnungen und die zweitgrösste Wohnfläche pro Kopf. Die Erträge aus den Steuern sind ebenfalls mit die höchsten im ganzen Kanton.",
-		"erlaeuterungen": "Die Grafik fasst 16 Indikatoren zusammen. Die Indikatoren sind den drei Bereichen <font color=\"923F8D\">Gesellschaft und Soziales</font>, <font color=\"68AB2B\">Raum und Umwelt</font> sowie <font color=\"689199\">Wirtschaft und Arbeit</font> zugeordnet. Die Werte der Indikatoren sind als Ränge im Vergleich zu allen anderen Basler Wohnvierteln und Gemeinden ausgewiesen. Das Wohnviertel oder die Gemeinde mit dem niedrigsten Wert des Indikators erhält Rang 1, mit dem höchsten Wert Rang 21 zugewiesen. Je grösser die graue Fläche, desto öfter erreicht das Wohnviertel oder die Gemeinde hohe Ränge bei den Indikatoren. <a href =\"https://statistik.bs.ch/files/berichte-analysen/Methodik-Quartierradar.pdf \" target = '_blank'>Zur Definition der einzelnen Indikatoren </a>",
+		"erlaeuterungen": "Die Grafik fasst 17 Indikatoren zusammen. Die Indikatoren sind den drei Bereichen <font color=\"923F8D\">Gesellschaft und Soziales</font>, <font color=\"68AB2B\">Raum und Umwelt</font> sowie <font color=\"689199\">Wirtschaft und Arbeit</font> zugeordnet. Die Werte der Indikatoren sind als Ränge im Vergleich zu allen anderen Basler Wohnvierteln und Gemeinden ausgewiesen. Das Wohnviertel oder die Gemeinde mit dem niedrigsten Wert des Indikators erhält Rang 1, mit dem höchsten Wert Rang 21 zugewiesen. Je grösser die graue Fläche, desto öfter erreicht das Wohnviertel oder die Gemeinde hohe Ränge bei den Indikatoren. <a href =\"https://statistik.bs.ch/files/berichte-analysen/Methodik-Quartierradar.pdf \" target = '_blank'>Zur Definition der einzelnen Indikatoren </a>",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt"
 		],
@@ -25398,7 +25398,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-11-13T08:47:17",
+		"aktualisierungsdatum": "2026-12-09T08:48:55",
 		"id": 6759
 	},
 	{
@@ -28710,7 +28710,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:16",
+		"aktualisierungsdatum": "2026-12-09T08:48:13",
 		"id": 7510
 	},
 	{
@@ -28748,7 +28748,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:17",
+		"aktualisierungsdatum": "2026-12-09T08:48:15",
 		"id": 7511
 	},
 	{
@@ -37900,7 +37900,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:18",
+		"aktualisierungsdatum": "2026-12-09T08:48:16",
 		"id": 8980
 	},
 	{
@@ -37938,7 +37938,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:20",
+		"aktualisierungsdatum": "2026-12-09T08:48:17",
 		"id": 8981
 	},
 	{
@@ -38016,7 +38016,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:21",
+		"aktualisierungsdatum": "2026-12-09T08:48:18",
 		"id": 8992
 	},
 	{
@@ -38057,7 +38057,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:22",
+		"aktualisierungsdatum": "2026-12-09T08:48:19",
 		"id": 8995
 	},
 	{
@@ -38228,7 +38228,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:23",
+		"aktualisierungsdatum": "2026-12-09T08:48:20",
 		"id": 9022
 	},
 	{
@@ -38266,7 +38266,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:24",
+		"aktualisierungsdatum": "2026-12-09T08:48:21",
 		"id": 9023
 	},
 	{
