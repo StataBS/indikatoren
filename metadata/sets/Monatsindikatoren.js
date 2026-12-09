@@ -33,7 +33,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:16",
+		"aktualisierungsdatum": "2026-12-09T08:48:13",
 		"id": 7510
 	},
 	{
@@ -70,7 +70,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:17",
+		"aktualisierungsdatum": "2026-12-09T08:48:15",
 		"id": 7511
 	},
 	{
@@ -296,7 +296,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:18",
+		"aktualisierungsdatum": "2026-12-09T08:48:16",
 		"id": 8980
 	},
 	{
@@ -333,7 +333,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:20",
+		"aktualisierungsdatum": "2026-12-09T08:48:17",
 		"id": 8981
 	},
 	{
@@ -370,7 +370,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:21",
+		"aktualisierungsdatum": "2026-12-09T08:48:18",
 		"id": 8992
 	}
 ];

@@ -1061,7 +1061,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:26",
+		"aktualisierungsdatum": "2026-12-09T08:48:28",
 		"id": 5793
 	},
 	{
@@ -1848,7 +1848,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:27",
+		"aktualisierungsdatum": "2026-12-09T08:48:56",
 		"id": 6051
 	},
 	{
