@@ -5404,7 +5404,7 @@
         ],
         [
           1794182400000,
-          null
+          3
         ],
         [
           1794787200000,
@@ -23007,15 +23007,15 @@
         ],
         [
           1783296000000,
-          35
+          36
         ],
         [
           1783900800000,
-          24
+          25
         ],
         [
           1784505600000,
-          25
+          26
         ],
         [
           1785110400000,
@@ -23027,7 +23027,7 @@
         ],
         [
           1786320000000,
-          36
+          37
         ],
         [
           1786924800000,
@@ -23079,7 +23079,7 @@
         ],
         [
           1794182400000,
-          null
+          26
         ],
         [
           1794787200000,
@@ -35368,7 +35368,7 @@
       }
     },
     "min": 1583107200000,
-    "max": 1799826846373,
+    "max": 1800352874679,
     "tickInterval": 604800000,
     "dateTimeLabelFormats": {
       "day": "%V-%G",
@@ -35627,7 +35627,7 @@
       "x": 10,
       "y": -25
     },
-    "text": "Quelle: Statistisches Amt Basel-Stadt, Bevölkerungsstatistik.\u003Cbr\u002F\u003EZuletzt geändert: 9.12.2026"
+    "text": "Quelle: Statistisches Amt Basel-Stadt, Bevölkerungsstatistik.\u003Cbr\u002F\u003EZuletzt geändert: 15.12.2026"
   },
   "customFunctions": {
     "optimalAxisLabelDecimals": function (axis, formatString) {
