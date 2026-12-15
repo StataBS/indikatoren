@@ -38057,7 +38057,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-09T08:48:19",
+		"aktualisierungsdatum": "2026-12-15T10:57:25",
 		"id": 8995
 	},
 	{
@@ -38228,7 +38228,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-09T08:48:20",
+		"aktualisierungsdatum": "2026-12-15T10:57:26",
 		"id": 9022
 	},
 	{
@@ -38266,7 +38266,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-09T08:48:21",
+		"aktualisierungsdatum": "2026-12-15T10:57:27",
 		"id": 9023
 	},
 	{

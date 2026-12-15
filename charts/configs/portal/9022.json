@@ -4957,79 +4957,79 @@
         ],
         [
           28,
-          94
+          95
         ],
         [
           29,
-          87
+          89
         ],
         [
           30,
-          79
+          82
         ],
         [
           31,
-          79
+          82
         ],
         [
           32,
-          91
-        ],
-        [
-          33,
           94
         ],
         [
+          33,
+          98
+        ],
+        [
           34,
-          84
+          88
         ],
         [
           35,
-          81
+          85
         ],
         [
           36,
-          71
+          75
         ],
         [
           37,
-          73
+          77
         ],
         [
           38,
-          67
+          71
         ],
         [
           39,
-          61
+          65
         ],
         [
           40,
-          54
+          58
         ],
         [
           41,
-          48
+          52
         ],
         [
           42,
-          44
+          48
         ],
         [
           43,
-          40
+          44
         ],
         [
           44,
-          40
+          44
         ],
         [
           45,
-          41
+          45
         ],
         [
           46,
-          null
+          36
         ],
         [
           47,
@@ -5178,15 +5178,15 @@
         ],
         [
           28,
-          4
+          5
         ],
         [
           29,
-          -8
+          -7
         ],
         [
           30,
-          -7
+          -6
         ],
         [
           31,
@@ -5198,7 +5198,7 @@
         ],
         [
           33,
-          3
+          4
         ],
         [
           34,
@@ -5250,7 +5250,7 @@
         ],
         [
           46,
-          null
+          -9
         ],
         [
           47,
@@ -5596,7 +5596,7 @@
       "x": 10,
       "y": -25
     },
-    "text": "Quelle: Statistisches Amt Basel-Stadt, Bevölkerungsstatistik.\u003Cbr\u002F\u003EZuletzt geändert: 9.12.2026"
+    "text": "Quelle: Statistisches Amt Basel-Stadt, Bevölkerungsstatistik.\u003Cbr\u002F\u003EZuletzt geändert: 15.12.2026"
   },
   "customFunctions": {
     "optimalAxisLabelDecimals": function (axis, formatString) {
