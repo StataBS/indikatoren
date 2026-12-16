@@ -495,7 +495,7 @@ var indikatorensetData = [
 		"children": [],
 		"title": "Anzahl Gesuche Wohnschutzkommission (WSK)",
 		"subtitle": "Basel-Stadt",
-		"lesehilfe": "2024 gab es 124 Prüfungs- und Bewilligungsverfahren für Umbauten, Renovationen und Sanierungen. 18 Gesuche wurden für die Begründung von Stockwerkeigentum eingereicht und 3 Gesuche für die Festlegung von maximalen Nettomietzinsen bei Abbruch und Ersatzneubau.",
+		"lesehilfe": "2025 gab es 113 Prüfungs- und Bewilligungsverfahren für Umbauten, Renovationen und Sanierungen. 14 Gesuche wurden für die Begründung von Stockwerkeigentum eingereicht und 4 Gesuche für die Festlegung von maximalen Nettomietzinsen bei Abbruch und Ersatzneubau.",
 		"erlaeuterungen": "Ausgewiesen werden die jährlich neu bei der WSK eintreffenden Gesuche. Für Sanierungs-, Renovations- und Umbauvorhaben, die nach Wohnraumfördergesetz (WRFG) bewilligungspflichtig sind, kommen <a href='https://www.bs.ch/regierungsrat/staatskanzlei/staatliche-stelle-fuer-wohnraumschutz/verfahren/sanierung-renovation-und-umbau' target='_blank'>unterschiedliche Verfahren</a> zur Anwendung.",
 		"quellenangabe": [
 			"Staatskanzlei Basel-Stadt"
@@ -520,7 +520,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-07-10T08:05:05",
+		"aktualisierungsdatum": "2026-12-16T09:48:21",
 		"id": 22301
 	},
 	{
