@@ -16,6 +16,7 @@ var indikatorensetNames = [
 	"Wohnraumschutz",
 	"Richtplan (Print)",
 	"Umwelt",
+	"Stadtteilrichtplan Gundeldingen",
 	"Steuern",
 	"Stadtklimakonzept",
 	"Wohnraumentwicklung",

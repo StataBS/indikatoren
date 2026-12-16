@@ -2039,7 +2039,7 @@ var indikatoren = [
 		"children": [],
 		"title": "Bruttoenergieverbrauch erneuerbare Energieträger",
 		"subtitle": "in GWh, Basel-Stadt",
-		"lesehilfe": "Der Verbrauch der im Kanton Basel-Stadt erzeugten erneuerbaren Energie hat zwischen 2010 und 2022 von 741 GWh auf 1 074 GWh zugenommen, was einem Plus von 45% entspricht. Eine starke Zunahme ist beim Holz mit 130% zu verzeichnen. Dies ist auf die Inbetriebnahme des zweiten Holzheizkraftwerks zurückzuführen. Starke Zunahmen sind auch bei der Photovoltaik (+1 057%), der Umweltwärme (+152%) und der thermischen Solarenergie (+191%) zu beobachten, die 2022 zusammen einen Anteil von 9,1% an den erneuerbaren Energien ausmachen. Die Produktion von Wasserkraft ist von witterungsbedingten Wasserpegelständen abhängig und schwankt daher.",
+		"lesehilfe": "Der Verbrauch der im Kanton Basel-Stadt erzeugten erneuerbaren Energie hat zwischen 2010 und 2024 von 740 GWh auf 1 235 GWh zugenommen, was einem Plus von 67% entspricht. Starke Zunahmen sind bei der Photovoltaik (+1 391%), der Umweltwärme (+259%) und der thermischen Solarenergie (+100%) zu beobachten, die 2024 zusammen einen Anteil von 9,7% an den erneuerbaren Energien ausmachen. Die Produktion von Wasserkraft ist von witterungsbedingten Wasserpegelständen abhängig und schwankt daher. Der tiefe Verbrauch an Holz im Jahr 2024 ist auf die deutlich niedrigere Zahl von Heizgradtagen zurückzuführen (geringe Anzahl an Betriebsstunden der HKWs), die durch die ungewöhnlich warme Witterung in den Übergangsmonaten verursacht wurde.",
 		"erlaeuterungen": "Dieser Indikator zeigt den Bruttoenergieverbrauch der erneuerbaren Energien, die im Kanton gewonnen wurden. Der Import von erneuerbaren Energien in den Kanton, insbesondere der ausserkantonale Bezug von Elektrizität, bleibt folglich unberücksichtigt.",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, Energiestatistik"
@@ -2065,7 +2065,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": false,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2024-11-21T06:59:11",
+		"aktualisierungsdatum": "2026-12-16T09:48:48",
 		"id": 11902
 	},
 	{
@@ -7455,7 +7455,7 @@ var indikatoren = [
 		"children": [],
 		"title": "Anzahl Gesuche Wohnschutzkommission (WSK)",
 		"subtitle": "Basel-Stadt",
-		"lesehilfe": "2024 gab es 124 Prüfungs- und Bewilligungsverfahren für Umbauten, Renovationen und Sanierungen. 18 Gesuche wurden für die Begründung von Stockwerkeigentum eingereicht und 3 Gesuche für die Festlegung von maximalen Nettomietzinsen bei Abbruch und Ersatzneubau.",
+		"lesehilfe": "2025 gab es 113 Prüfungs- und Bewilligungsverfahren für Umbauten, Renovationen und Sanierungen. 14 Gesuche wurden für die Begründung von Stockwerkeigentum eingereicht und 4 Gesuche für die Festlegung von maximalen Nettomietzinsen bei Abbruch und Ersatzneubau.",
 		"erlaeuterungen": "Ausgewiesen werden die jährlich neu bei der WSK eintreffenden Gesuche. Für Sanierungs-, Renovations- und Umbauvorhaben, die nach Wohnraumfördergesetz (WRFG) bewilligungspflichtig sind, kommen <a href='https://www.bs.ch/regierungsrat/staatskanzlei/staatliche-stelle-fuer-wohnraumschutz/verfahren/sanierung-renovation-und-umbau' target='_blank'>unterschiedliche Verfahren</a> zur Anwendung.",
 		"quellenangabe": [
 			"Staatskanzlei Basel-Stadt"
@@ -7481,7 +7481,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-07-10T08:05:05",
+		"aktualisierungsdatum": "2026-12-16T09:48:21",
 		"id": 22301
 	},
 	{
@@ -8341,6 +8341,82 @@ var indikatoren = [
 		"id": 22344
 	},
 	{
+		"template": "line001",
+		"data-id": 22354,
+		"chart-id": 22354,
+		"filter": "",
+		"parentId": null,
+		"children": [],
+		"title": "Bewertung der Lebensqualität",
+		"subtitle": "«Wie bewerten Sie die Lebensqualität im Kanton Basel-Stadt insgesamt?», Wohnviertel Gundeldingen",
+		"lesehilfe": "Die Lebensqualität wird, auf einer Skala von 1 bis 10, im Wohnviertel Gundeldingen mit durchschnittlich 7,9 bewertet. Gegenüber der Bewertung aller Befragten im Kanton (7,8) gibt es keinen statistisch signifikanten Unterschied. Ebenso ist im Zeitverlauf keine signifikante Entwicklung zu beobachten.",
+		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Ab 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppen (2019 wurde nachgewichtet, die Werte weichen daher von früher publizierten ab).<br>Es handelt sich um eine Stichprobenerhebung, weshalb die Schätzungen mit einer gewissen Ungenauigkeit verbunden sind. Die schwarzen Fehlerbalken zeigen die Konfidenzintervalle auf dem 95%-Niveau. Das Konfidenzintervall gibt den Bereich an, der den wahren Wert mit einer Wahrscheinlichkeit von 95% umfasst.",
+		"quellenangabe": [
+			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
+		],
+		"externalLinks": [],
+		"renderLink": [],
+		"raeumlicheGliederung": [
+			"Kanton"
+		],
+		"description": "Bewertung der Lebensqualität",
+		"thema": "50 Befragungen",
+		"unterthema": "",
+		"kuerzel": "1-1",
+		"kennzahlenset": "Stadtteilrichtplan Gundeldingen",
+		"kuerzelKunde": "1-1",
+		"stufe1": "1 Allgemein",
+		"stufe2": "",
+		"stufe3": "",
+		"stufe4": "",
+		"stufe5": "",
+		"orderKey": "01_00_00_00_00_010",
+		"darstellungsart": "Diagramm",
+		"printformat": "",
+		"visibleInPortal": true,
+		"datenInChartIntegriert": false,
+		"aktualisierungsdatum": "2026-12-16T09:48:24",
+		"id": 22354
+	},
+	{
+		"template": "line001",
+		"data-id": 22355,
+		"chart-id": 22355,
+		"filter": "",
+		"parentId": null,
+		"children": [],
+		"title": "Zufriedenheit mit Gestaltung und Erhaltung von Gebäuden und Strassenbild",
+		"subtitle": "«Wie zufrieden sind Sie mit der Gestaltung und Erhaltung von Gebäuden und Strassenbild?», Anteil Zufriedene, Wohnviertel Gundeldingen",
+		"lesehilfe": "Der Anteil Zufriedener mit der Gestaltung und Erhaltung von Gebäuden und Strassenbild liegt im Wohnviertel Gundeldingen 2023 bei 72,9%. Gegenüber dem kantonalen Wert ergibt sich in keinem Befragungsjahr ein signifikanter Unterschied. Auch wenn eine rückläufige Tendenz der Zufriedenheit zu beobachten ist, ist diese für das Wohnviertel Gundeldingen statistisch nicht signifikant. Auf Kantonsebene lässt sich beobachten, dass die Zufriedenheit in den Jahren 2019 und 2023 tiefer ausfällt als 2011 und 2015.",
+		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Ab 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppen (2019 wurde nachgewichtet, die Werte weichen daher von früher publizierten ab).<br>Es handelt sich um eine Stichprobenerhebung, weshalb die Schätzungen mit einer gewissen Ungenauigkeit verbunden sind. Die schwarzen Fehlerbalken zeigen die Konfidenzintervalle auf dem 95%-Niveau. Das Konfidenzintervall gibt den Bereich an, der den wahren Wert mit einer Wahrscheinlichkeit von 95% umfasst.",
+		"quellenangabe": [
+			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
+		],
+		"externalLinks": [],
+		"renderLink": [],
+		"raeumlicheGliederung": [
+			"Kanton"
+		],
+		"description": "Zufriedenheit mit Gestaltung und Erhaltung von Gebäuden und Strassenbild",
+		"thema": "50 Befragungen",
+		"unterthema": "",
+		"kuerzel": "",
+		"kennzahlenset": "Stadtteilrichtplan Gundeldingen",
+		"kuerzelKunde": "2-1",
+		"stufe1": "2 Nutzungen",
+		"stufe2": "",
+		"stufe3": "",
+		"stufe4": "",
+		"stufe5": "",
+		"orderKey": "02_00_00_00_00_021",
+		"darstellungsart": "Diagramm",
+		"printformat": "",
+		"visibleInPortal": true,
+		"datenInChartIntegriert": false,
+		"aktualisierungsdatum": "2026-12-16T09:48:29",
+		"id": 22355
+	},
+	{
 		"template": "template001",
 		"data-id": 22357,
 		"chart-id": 22357,
@@ -8453,6 +8529,424 @@ var indikatoren = [
 		"datenInChartIntegriert": false,
 		"aktualisierungsdatum": "2025-10-10T09:02:34",
 		"id": 22359
+	},
+	{
+		"template": "line001",
+		"data-id": 22372,
+		"chart-id": 22372,
+		"filter": "",
+		"parentId": null,
+		"children": [],
+		"title": "Wohnbevölkerung",
+		"subtitle": "Perimeter Stadtteilrichtplan Gundeldingen",
+		"lesehilfe": "Am Jahresende 2025 zählte der Lebensraum Gundeldingen 21 972 Einwohnerinnen und Einwohner. Dies sind 10,4% der Bevölkerung des Kantons Basel-Stadt.",
+		"erlaeuterungen": "Der Perimeter des Stadtteilrichtplans Gundeldingen (\"Lebensraum Gundeldingen\") umfasst im Unterschied zum statistischen Wohnviertel Gundeldingen zusätzlich das Dreispitzareal, die untersten zum Wohnviertel Gundeldingen hin orientierten Häuserreihen des Wohnviertels Bruderholz, das Gebiet um das Areal \"Am Walkeweg\" bis zum Güterbahnhof sowie die Gebäude südlich der Grosspeter- und Nauenstrasse bis und mit dem Postgebäude.",
+		"quellenangabe": [
+			"Statistisches Amt Basel-Stadt, Bevölkerungsstatistik"
+		],
+		"externalLinks": [],
+		"renderLink": [],
+		"raeumlicheGliederung": [
+			"Wohnviertel"
+		],
+		"description": "Wohnbevölkerung",
+		"thema": "01 Bevölkerung",
+		"unterthema": "",
+		"kuerzel": "1-2",
+		"kennzahlenset": "Stadtteilrichtplan Gundeldingen",
+		"kuerzelKunde": "1-2",
+		"stufe1": "1 Allgemein",
+		"stufe2": "",
+		"stufe3": "",
+		"stufe4": "",
+		"stufe5": "",
+		"orderKey": "01_00_00_00_00_011",
+		"darstellungsart": "Diagramm",
+		"printformat": "",
+		"visibleInPortal": true,
+		"datenInChartIntegriert": false,
+		"aktualisierungsdatum": "2026-12-16T09:48:25",
+		"id": 22372
+	},
+	{
+		"template": "line001",
+		"data-id": 22373,
+		"chart-id": 22373,
+		"filter": "",
+		"parentId": null,
+		"children": [],
+		"title": "Beschäftigte",
+		"subtitle": "Perimeter Stadtteilrichtplan Gundeldingen",
+		"lesehilfe": "Im Jahr 2024 sind im Lebensraum Gundeldingen rund 25 500 Personen beschäftigt, was etwa dem Vorjahreswert entspricht. 12,7% der Beschäftigten im Kanton Basel-Stadt arbeiten im Lebensraum Gundeldingen.",
+		"erlaeuterungen": "Als Beschäftigte gelten Personen, die eine Tätigkeit ausüben und dafür einen AHV-pflichtigen Lohn von mindestens 2 300 Franken pro Jahr erhalten. <br>Der Perimeter des Stadtteilrichtplans Gundeldingen (\"Lebensraum Gundeldingen\") umfasst im Unterschied zum statistischen Wohnviertel Gundeldingen zusätzlich das Dreispitzareal, die untersten zum Wohnviertel Gundeldingen hin orientierten Häuserreihen des Wohnviertels Bruderholz, das Gebiet um das Areal \"Am Walkeweg\" bis zum Güterbahnhof sowie die Gebäude südlich der Grosspeter- und Nauenstrasse bis und mit dem Postgebäude.",
+		"quellenangabe": [
+			"Bundesamt für Statistik (BFS), Statistik der Unternehmensstruktur (STATENT)"
+		],
+		"externalLinks": [],
+		"renderLink": [],
+		"raeumlicheGliederung": [
+			"Kanton"
+		],
+		"description": "Beschäftigte",
+		"thema": "03 Arbeit, Erwerb",
+		"unterthema": "",
+		"kuerzel": "",
+		"kennzahlenset": "Stadtteilrichtplan Gundeldingen",
+		"kuerzelKunde": "1-3",
+		"stufe1": "1 Allgemein",
+		"stufe2": "",
+		"stufe3": "",
+		"stufe4": "",
+		"stufe5": "",
+		"orderKey": "01_00_00_00_00_012",
+		"darstellungsart": "Diagramm",
+		"printformat": "",
+		"visibleInPortal": true,
+		"datenInChartIntegriert": false,
+		"aktualisierungsdatum": "2026-12-16T09:48:26",
+		"id": 22373
+	},
+	{
+		"template": "line001",
+		"data-id": 22374,
+		"chart-id": 22374,
+		"filter": "",
+		"parentId": null,
+		"children": [],
+		"title": "Durchschnittlicher Tagesverkehr Fussverkehr",
+		"subtitle": "Perimeter Stadtteilrichtplan Gundeldingen",
+		"lesehilfe": "Im Jahr 2025 passierten täglich durchschnittlich 6 207 Fussgänger die Zählstelle an der Güterstrasse 180/183.",
+		"erlaeuterungen": "",
+		"quellenangabe": [
+			"Amt für Mobilität Basel-Stadt"
+		],
+		"externalLinks": [],
+		"renderLink": [],
+		"raeumlicheGliederung": [
+			"Wohnviertel"
+		],
+		"description": "Durchschnittlicher Tagesverkehr Fussverkehr",
+		"thema": "11 Verkehr",
+		"unterthema": "",
+		"kuerzel": "",
+		"kennzahlenset": "Stadtteilrichtplan Gundeldingen",
+		"kuerzelKunde": "2-2",
+		"stufe1": "2 Nutzungen",
+		"stufe2": "",
+		"stufe3": "",
+		"stufe4": "",
+		"stufe5": "",
+		"orderKey": "02_00_00_00_00_022",
+		"darstellungsart": "Diagramm",
+		"printformat": "",
+		"visibleInPortal": true,
+		"datenInChartIntegriert": false,
+		"aktualisierungsdatum": "2026-12-16T09:48:30",
+		"id": 22374
+	},
+	{
+		"template": "template001",
+		"data-id": 22375,
+		"chart-id": 22375,
+		"filter": "",
+		"parentId": null,
+		"children": [],
+		"title": "Beschäftigung nach Branche",
+		"subtitle": "in Vollzeitäquivalenten, Perimeter Stadtteilrichtplan Gundeldingen",
+		"lesehilfe": "Die wichtigste Branche im Lebensraum Gundeldingen ist die Unternehmensverwaltung, -führung, -beratung\t mit 2 071 Vollzeitäquivalenten im Jahr 2024, gefolgt von den Branchen Baunebengewerbe (1 538) und der Branche Landverkehr (1 420).",
+		"erlaeuterungen": "Als Beschäftigte gelten Personen, die eine Tätigkeit ausüben und die einen AHV-pflichtigen Lohn von mindestens 2 300 Franken pro Jahr erhalten. Die Referenzperiode ist jeweils der Dezember des Jahres. Die Beschäftigung in Vollzeitäquivalenten (VZÄ) resultiert aus der Umrechnung des Arbeitsvolumens sämtlicher Voll- und Teilzeitbeschäftigten in Vollzeitbeschäftigte mittels Schätzmodell (basierend auf Lohnangaben der AHV und Informationen weiterer Erhebungen). <br>Der Perimeter des Stadtteilrichtplans Gundeldingen (\"Lebensraum Gundeldingen\") umfasst im Unterschied zum statistischen Wohnviertel Gundeldingen zusätzlich das Dreispitzareal, die untersten zum Wohnviertel Gundeldingen hin orientierten Häuserreihen des Wohnviertels Bruderholz, das Gebiet um das Areal \"Am Walkeweg\" bis zum Güterbahnhof sowie die Gebäude südlich der Grosspeter- und Nauenstrasse bis und mit dem Postgebäude.",
+		"quellenangabe": [
+			"Bundesamt für Statistik (BFS), Statistik der Unternehmensstruktur (STATENT)"
+		],
+		"externalLinks": [],
+		"renderLink": [],
+		"raeumlicheGliederung": [
+			"Kanton"
+		],
+		"description": "Beschäftigung nach Branche",
+		"thema": "03 Arbeit, Erwerb",
+		"unterthema": "",
+		"kuerzel": "",
+		"kennzahlenset": "Stadtteilrichtplan Gundeldingen",
+		"kuerzelKunde": "2-3",
+		"stufe1": "2 Nutzungen",
+		"stufe2": "",
+		"stufe3": "",
+		"stufe4": "",
+		"stufe5": "",
+		"orderKey": "02_00_00_00_00_023",
+		"darstellungsart": "Diagramm",
+		"printformat": "",
+		"visibleInPortal": true,
+		"datenInChartIntegriert": false,
+		"aktualisierungsdatum": "2026-12-16T09:48:31",
+		"id": 22375
+	},
+	{
+		"template": "line001",
+		"data-id": 22376,
+		"chart-id": 22376,
+		"filter": "",
+		"parentId": null,
+		"children": [],
+		"title": "Zufriedenheit mit Spielplätzen",
+		"subtitle": "«Wenn Sie an Ihr Quartier denken, wie zufrieden sind Sie dann mit dem Angebot an Kinderspielplätzen?», Anteil Zufriedene, Wohnviertel Gundeldingen",
+		"lesehilfe": "Die befragten Familien im Wohnviertel Gundeldingen sind 2022 mit einem Anteil von 87,3% signifikant zufriedener als 2009 (70,2%). Gegenüber dem Kanton ist in keinem Befragungsjahr ein signifikanter Unterschied zu beobachten.",
+		"erlaeuterungen": "Befragt werden Familien, die seit mindestens einem Jahr im Kanton Basel-Stadt wohnen. Als Familie wird ein Haushalt definiert, in welchem mindestens ein Elternteil mit mindestens einem Kind unter 18 Jahren gemeinsam lebt. Seit 2022 Gewichtung nach höchstem Bildungsabschluss der Eltern (ohne bzw. mit Tertiärabschluss) sowie der Familienform (Eineltern- bzw. Zweielternhaushalte). Die Daten der Befragungen 2013 und 2017 wurden nach den identischen Faktoren nachgewichtet. Die Werte dieser beiden Jahre weichen deshalb von früher publizierten ab.<br>Es handelt sich um eine Stichprobenerhebung, weshalb die Schätzungen mit einer gewissen Ungenauigkeit verbunden sind. Die schwarzen Fehlerbalken zeigen die Konfidenzintervalle auf dem 95%-Niveau. Das Konfidenzintervall gibt den Bereich an, der den wahren Wert mit einer Wahrscheinlichkeit von 95% umfasst.",
+		"quellenangabe": [
+			"Statistisches Amt Basel-Stadt, kantonale Familienbefragung"
+		],
+		"externalLinks": [],
+		"renderLink": [],
+		"raeumlicheGliederung": [
+			"Kanton"
+		],
+		"description": "Zufriedenheit mit Spielplätzen",
+		"thema": "50 Befragungen",
+		"unterthema": "",
+		"kuerzel": "",
+		"kennzahlenset": "Stadtteilrichtplan Gundeldingen",
+		"kuerzelKunde": "3-1",
+		"stufe1": "3 Freiräume",
+		"stufe2": "",
+		"stufe3": "",
+		"stufe4": "",
+		"stufe5": "",
+		"orderKey": "03_00_00_00_00_031",
+		"darstellungsart": "Diagramm",
+		"printformat": "",
+		"visibleInPortal": true,
+		"datenInChartIntegriert": false,
+		"aktualisierungsdatum": "2026-12-16T09:48:33",
+		"id": 22376
+	},
+	{
+		"template": "line001",
+		"data-id": 22377,
+		"chart-id": 22377,
+		"filter": "",
+		"parentId": null,
+		"children": [],
+		"title": "Zufriedenheit mit Grünflächen",
+		"subtitle": "«Wie zufrieden sind Sie mit den Grünanlagen und Parks am Wohnort?», Anteil Zufriedene, Wohnviertel Gundeldingen",
+		"lesehilfe": "Die Zufriedenheit mit Grünanlagen und Parks liegt im Wohnviertel Gundeldingen in allen Befragungsjahren tendenziell tiefer als im Kanton. Statistisch signifikant tiefer ist der Anteil Zufriedener allerdings nur 2011 und 2015.  Im Beobachtungszeitraum gibt es im Wohnviertel Gundeldingen keine Veränderung. 2023 lag die Zufriedenheit bei 77,4%.",
+		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Ab 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppen (2019 wurde nachgewichtet, die Werte weichen daher von früher publizierten ab).<br>Es handelt sich um eine Stichprobenerhebung, weshalb die Schätzungen mit einer gewissen Ungenauigkeit verbunden sind. Die schwarzen Fehlerbalken zeigen die Konfidenzintervalle auf dem 95%-Niveau. Das Konfidenzintervall gibt den Bereich an, der den wahren Wert mit einer Wahrscheinlichkeit von 95% umfasst.",
+		"quellenangabe": [
+			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
+		],
+		"externalLinks": [],
+		"renderLink": [],
+		"raeumlicheGliederung": [
+			"Kanton"
+		],
+		"description": "Zufriedenheit mit Grünflächen",
+		"thema": "50 Befragungen",
+		"unterthema": "",
+		"kuerzel": "",
+		"kennzahlenset": "Stadtteilrichtplan Gundeldingen",
+		"kuerzelKunde": "3-2",
+		"stufe1": "3 Freiräume",
+		"stufe2": "",
+		"stufe3": "",
+		"stufe4": "",
+		"stufe5": "",
+		"orderKey": "03_00_00_00_00_032",
+		"darstellungsart": "Diagramm",
+		"printformat": "",
+		"visibleInPortal": true,
+		"datenInChartIntegriert": false,
+		"aktualisierungsdatum": "2026-12-16T09:48:35",
+		"id": 22377
+	},
+	{
+		"template": "map_gundeldingen_bloecke",
+		"data-id": 22379,
+		"chart-id": 22379,
+		"filter": "",
+		"parentId": null,
+		"children": [],
+		"title": "Freiraumversorgung",
+		"subtitle": "Wohnviertel Gundeldingen, 2022",
+		"lesehilfe": "Im Jahr 2022 sind ausgehend vom Block 6.3.005 (rechts unten) nur 3,94  m<sup>2</sup> Freiraumfläche pro Person gut erreichbar. Im Gegensatz dazu sind es vom Block 6.1.002 (links oben) 12,87 m<sup>2</sup>.",
+		"erlaeuterungen": "Defintion gemäss «Freiraumversorgungsmodell Stadt Basel». Dieses stellt die Versorgung der in der Stadt Basel wohnenden und beschäftigten Menschen mit erholungsrelevantem öffentlichem Freiraum dar. Pro Einwohnerin und Einwohner sollen 9 m<sup>2</sup> öffentlich zugänglicher, nutzungsoffener Freiraum mit Aufenthaltsqualität zur Verfügung stehen und für jede in Basel beschäftigte Person entsprechend 2 m<sup>2</sup>. Einberechnet werden alle öffentlich zugänglichen Freiräume, wenn sie vollständig oder zumindest teilweise nutzungsoffen sind und eine Aufenthaltsqualität bieten. Die Freiräume müssen zudem über eine angemessene Ausstattung verfügen und vom Wohn- resp. Arbeitsort aus innert 300 m (Luftlinie) erreichbar sein. Dies entspricht einer Gehdistanz von rund 10 Minuten für wenig mobile Menschen. Nicht querbare Zugangshindernisse werden im Freiraumversorgungsmodell berücksichtigt.",
+		"quellenangabe": [
+			"Städtebau & Architektur Basel-Stadt"
+		],
+		"externalLinks": [],
+		"renderLink": [],
+		"raeumlicheGliederung": [
+			"Wohnviertel"
+		],
+		"description": "Freiraumversorgung",
+		"thema": "02 Raum, Umwelt",
+		"unterthema": "",
+		"kuerzel": "",
+		"kennzahlenset": "Stadtteilrichtplan Gundeldingen",
+		"kuerzelKunde": "3-3",
+		"stufe1": "3 Freiräume",
+		"stufe2": "",
+		"stufe3": "",
+		"stufe4": "",
+		"stufe5": "",
+		"orderKey": "03_00_00_00_00_033",
+		"darstellungsart": "Karte",
+		"printformat": "",
+		"visibleInPortal": true,
+		"datenInChartIntegriert": false,
+		"aktualisierungsdatum": "2026-12-16T09:48:36",
+		"id": 22379
+	},
+	{
+		"template": "line001",
+		"data-id": 22380,
+		"chart-id": 22380,
+		"filter": "",
+		"parentId": null,
+		"children": [],
+		"title": "Zufriedenheit mit der Verkehrssicherheit",
+		"subtitle": "«Wie zufrieden sind Sie mit der Verkehrssicherheit?», Anteil Zufriedene, Wohnviertel Gundeldingen",
+		"lesehilfe": "Die Zufriedenheit mit der Verkehrssicherheit ist im Wohnviertel Gundeldingen 2023 zurückgegangen und gegenüber 2011 signifikant tiefer. 2023 ist die Zufriedenheit mit der Verkehrssicherheit im Wohnviertel Gundeldingen tiefer als im Kanton.",
+		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Ab 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppen (2019 wurde nachgewichtet, die Werte weichen daher von früher publizierten ab).<br>Es handelt sich um eine Stichprobenerhebung, weshalb die Schätzungen mit einer gewissen Ungenauigkeit verbunden sind. Die schwarzen Fehlerbalken zeigen die Konfidenzintervalle auf dem 95%-Niveau. Das Konfidenzintervall gibt den Bereich an, der den wahren Wert mit einer Wahrscheinlichkeit von 95% umfasst.",
+		"quellenangabe": [
+			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
+		],
+		"externalLinks": [],
+		"renderLink": [],
+		"raeumlicheGliederung": [
+			"Kanton"
+		],
+		"description": "Zufriedenheit mit der Verkehrssicherheit",
+		"thema": "50 Befragungen",
+		"unterthema": "",
+		"kuerzel": "",
+		"kennzahlenset": "Stadtteilrichtplan Gundeldingen",
+		"kuerzelKunde": "4-1",
+		"stufe1": "4 Mobilität",
+		"stufe2": "",
+		"stufe3": "",
+		"stufe4": "",
+		"stufe5": "",
+		"orderKey": "04_00_00_00_00_041",
+		"darstellungsart": "Diagramm",
+		"printformat": "",
+		"visibleInPortal": true,
+		"datenInChartIntegriert": false,
+		"aktualisierungsdatum": "2026-12-16T09:48:37",
+		"id": 22380
+	},
+	{
+		"template": "line001",
+		"data-id": 22381,
+		"chart-id": 22381,
+		"filter": "",
+		"parentId": null,
+		"children": [],
+		"title": "Durchschnittlicher Tagesverkehr Veloverkehr",
+		"subtitle": "Perimeter Stadtteilrichtplan Gundeldingen",
+		"lesehilfe": "Im Jahr 2025 passierten täglich durchschnittlich 3 441 Velos die Zählstelle am Peter Merian-Weg. Bei der Zählstelle beim Dorenbachviadukt waren es 3 956.",
+		"erlaeuterungen": "Wo keine Werte ausgewiesen sind, war die Zählstelle noch nicht in Betrieb, vorübergehend ausser Betrieb oder es wurden nicht genügend Messwerte aufgezeichnet. Ein Jahreswert wird bei mehr als neun gezählten Monaten ausgewiesen.",
+		"quellenangabe": [
+			"Amt für Mobilität Basel-Stadt"
+		],
+		"externalLinks": [],
+		"renderLink": [],
+		"raeumlicheGliederung": [
+			"Wohnviertel"
+		],
+		"description": "Durchschnittlicher Tagesverkehr Veloverkehr",
+		"thema": "11 Verkehr",
+		"unterthema": "",
+		"kuerzel": "",
+		"kennzahlenset": "Stadtteilrichtplan Gundeldingen",
+		"kuerzelKunde": "4-2",
+		"stufe1": "4 Mobilität",
+		"stufe2": "",
+		"stufe3": "",
+		"stufe4": "",
+		"stufe5": "",
+		"orderKey": "04_00_00_00_00_042",
+		"darstellungsart": "Diagramm",
+		"printformat": "",
+		"visibleInPortal": true,
+		"datenInChartIntegriert": false,
+		"aktualisierungsdatum": "2026-12-16T09:48:38",
+		"id": 22381
+	},
+	{
+		"template": "line001",
+		"data-id": 22382,
+		"chart-id": 22382,
+		"filter": "",
+		"parentId": null,
+		"children": [],
+		"title": "Zufriedenheit mit dem öffentlichen Verkehr",
+		"subtitle": "«Wie zufrieden sind Sie mit den öffentlichen Verkehrsmitteln?», Anteil Zufriedene, Wohnviertel Gundeldingen",
+		"lesehilfe": "Die Zufriedenheit mit dem öffentlichen Verkehr liegt sowohl im Wohnviertel Gundeldingen als auch im Kanton in allen Befragungsjahren bei über 90%. 2023 sind im Wohnviertel Gundeldingen 95,5% zufrieden.",
+		"erlaeuterungen": "Befragt werden volljährige Personen mit Schweizer Bürgerrecht sowie Ausländerinnen und Ausländer mit Ausweis B oder C, die seit mindestens einem Jahr in Basel-Stadt wohnhaft sind. Methodenwechsel mit Einfluss auf die Vergleichbarkeit der Ergebnisse: Ab 2023 Gewichtung nach Geschlecht, Staatsangehörigkeit und Altersgruppen (2019 wurde nachgewichtet, die Werte weichen daher von früher publizierten ab).<br>Es handelt sich um eine Stichprobenerhebung, weshalb die Schätzungen mit einer gewissen Ungenauigkeit verbunden sind. Die schwarzen Fehlerbalken zeigen die Konfidenzintervalle auf dem 95%-Niveau. Das Konfidenzintervall gibt den Bereich an, der den wahren Wert mit einer Wahrscheinlichkeit von 95% umfasst.",
+		"quellenangabe": [
+			"Statistisches Amt Basel-Stadt, kantonale Bevölkerungsbefragung"
+		],
+		"externalLinks": [],
+		"renderLink": [],
+		"raeumlicheGliederung": [
+			"Kanton"
+		],
+		"description": "Zufriedenheit mit dem öffentlichen Verkehr",
+		"thema": "50 Befragungen",
+		"unterthema": "",
+		"kuerzel": "",
+		"kennzahlenset": "Stadtteilrichtplan Gundeldingen",
+		"kuerzelKunde": "4-3",
+		"stufe1": "4 Mobilität",
+		"stufe2": "",
+		"stufe3": "",
+		"stufe4": "",
+		"stufe5": "",
+		"orderKey": "04_00_00_00_00_043",
+		"darstellungsart": "Diagramm",
+		"printformat": "",
+		"visibleInPortal": true,
+		"datenInChartIntegriert": false,
+		"aktualisierungsdatum": "2026-12-16T09:48:39",
+		"id": 22382
+	},
+	{
+		"template": "line001",
+		"data-id": 22383,
+		"chart-id": 22383,
+		"filter": "",
+		"parentId": null,
+		"children": [],
+		"title": "Durchschnittlicher Tagesverkehr MIV",
+		"subtitle": "Perimeter Stadtteilrichtplan Gundeldingen",
+		"lesehilfe": "Im Jahr 2025 passierten täglich durchschnittlich 5 791 Motorfahrzeuge die Zählstelle an der Dornacherstrasse 49. Bei der Zählstelle an der Gundeldingerstrasse 107 waren es 7 925, an der Sempacherstrasse 68 waren es 1 008.",
+		"erlaeuterungen": "Wo keine Werte ausgewiesen sind, war die Zählstelle noch nicht in Betrieb, vorübergehend ausser Betrieb oder es wurden nicht genügend Messwerte aufgezeichnet. Ein Jahreswert wird bei mehr als neun gezählten Monaten ausgewiesen.",
+		"quellenangabe": [
+			"Amt für Mobilität Basel-Stadt"
+		],
+		"externalLinks": [],
+		"renderLink": [],
+		"raeumlicheGliederung": [
+			"Wohnviertel"
+		],
+		"description": "Durchschnittlicher Tagesverkehr MIV",
+		"thema": "11 Verkehr",
+		"unterthema": "",
+		"kuerzel": "",
+		"kennzahlenset": "Stadtteilrichtplan Gundeldingen",
+		"kuerzelKunde": "4-4",
+		"stufe1": "4 Mobilität",
+		"stufe2": "",
+		"stufe3": "",
+		"stufe4": "",
+		"stufe5": "",
+		"orderKey": "04_00_00_00_00_044",
+		"darstellungsart": "Diagramm",
+		"printformat": "",
+		"visibleInPortal": true,
+		"datenInChartIntegriert": false,
+		"aktualisierungsdatum": "2026-12-16T09:48:41",
+		"id": 22383
 	},
 	{
 		"template": "befragungen001",
@@ -9889,6 +10383,44 @@ var indikatoren = [
 		"datenInChartIntegriert": false,
 		"aktualisierungsdatum": "2026-08-11T08:56:21",
 		"id": 22540
+	},
+	{
+		"template": "line001",
+		"data-id": 22587,
+		"chart-id": 22587,
+		"filter": "",
+		"parentId": null,
+		"children": [],
+		"title": "Leerwohnungsquote",
+		"subtitle": "Wohnviertel Gundeldingen",
+		"lesehilfe": "Die Leerwohnungsquote im Wohnviertel Gundeldingen liegt 2026 bei 0,7%, diejenige im Kanton Basel-Stadt bei 0,8%.",
+		"erlaeuterungen": "Eine Wohnung gilt als leerstehend, wenn sie am Stichtag 1. Juni bezogen werden könnte und zur Dauermiete von mindestens drei Monaten oder zum Kauf angeboten wird.",
+		"quellenangabe": [
+			"Statistisches Amt Basel-Stadt, Gebäude- und Wohnungsstatistik"
+		],
+		"externalLinks": [],
+		"renderLink": [],
+		"raeumlicheGliederung": [
+			"Wohnviertel"
+		],
+		"description": "Leerwohnungsquote",
+		"thema": "09 Bau-, Wohnungswesen",
+		"unterthema": "Gebäude und Wohnungen",
+		"kuerzel": "",
+		"kennzahlenset": "Stadtteilrichtplan Gundeldingen",
+		"kuerzelKunde": "1-4",
+		"stufe1": "1 Allgemein",
+		"stufe2": "",
+		"stufe3": "",
+		"stufe4": "",
+		"stufe5": "",
+		"orderKey": "01_00_00_00_00_014",
+		"darstellungsart": "Diagramm",
+		"printformat": "",
+		"visibleInPortal": true,
+		"datenInChartIntegriert": false,
+		"aktualisierungsdatum": "2026-12-16T09:48:27",
+		"id": 22587
 	},
 	{
 		"template": "line001",
@@ -18516,7 +19048,7 @@ var indikatoren = [
 		"children": [],
 		"title": "Wert der Ein- und Ausfuhren nach resp. aus Basel-Stadt",
 		"subtitle": "in 1000 Franken",
-		"lesehilfe": "In Basel-Stadt nehmen die Ausfuhren seit 2016 zu. Die Einfuhren haben 2020 leicht abgenommen. Seit 2021 nehmen sie wieder zu. Die Ausfuhren sind 2023 mit 84,6 Mrd. Franken fast doppelt so hoch wie die Einfuhren.",
+		"lesehilfe": "In Basel-Stadt nehmen die Ausfuhren seit 2016 zu. Die Einfuhren haben 2020 leicht abgenommen. Seit 2021 nehmen sie wieder zu. Die Ausfuhren sind 2025 mit 103,3 Mrd. Franken über 40 Mrd. höher als die Einfuhren.",
 		"erlaeuterungen": "2020 wurde die von der Eidgenössischen Zollverwaltung publizierte kantonale Aussenhandelsstatistik einer grundlegenden Revision unterzogen. Die Zahlen wurden rückwirkend bis 2016 korrigiert und sind mit früheren Jahren nicht vergleichbar. Der Hauptunterschied zwischen der neuen und der alten Methode ist das Kriterium der Zuordnung der Importe und Exporte zu den Kantonen. Nach der alten Methode war die Adresse des Versenders bzw. des ersten Empfängers der Ware massgebend. Die neue Methode berücksichtigt die Adresse des Unternehmens, welches die Waren aus- oder einführt, also den Eigentümer der Ware.",
 		"quellenangabe": [
 			"Eidgenössische Zollverwaltung (EZV)"
@@ -18542,7 +19074,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2024-08-14T09:04:45",
+		"aktualisierungsdatum": "2026-12-16T09:48:18",
 		"id": 4913
 	},
 	{
@@ -19755,8 +20287,8 @@ var indikatoren = [
 		],
 		"title": "Geburten- und Sterbeziffer",
 		"subtitle": "Basel-Stadt",
-		"lesehilfe": "Die Geburtenziffer liegt 2024 bei 8,6 Lebendgeborenen und die Sterbeziffer bei 10,2 Gestorbenen pro 1000 Einwohner der mittleren Wohnbevölkerung.",
-		"erlaeuterungen": "",
+		"lesehilfe": "Im Jahr 2025 liegt die Geburtenziffer bei 8,8 und die Sterbeziffer bei 9,4.",
+		"erlaeuterungen": "Die Geburtenziffer ergibt sich aus der Anzahl Lebendgeborener pro 1000 Einwohner der mittleren Wohnbevölkerung, die Sterbeziffer aus der Anzahl Gestorbener pro 1000 Einwohner der mittleren Wohnbevölkerung.",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, Bevölkerungsstatistik"
 		],
@@ -19781,7 +20313,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-09-02T10:25:41",
+		"aktualisierungsdatum": "2026-12-16T09:48:43",
 		"id": 5149
 	},
 	{
@@ -20357,9 +20889,9 @@ var indikatoren = [
 			8906
 		],
 		"title": "Höchste abgeschlossene Ausbildung",
-		"subtitle": "nach Geschlecht, Staatsangehörigkeit und Altersklasse, Pooling 2016-2020",
-		"lesehilfe": "In der Altersgruppe der 30- bis 39-Jährigen haben 52,0% einen universitären Abschluss, in der Gesamtbevölkerung ab 15 Jahren liegt der Anteil bei 31,1%.",
-		"erlaeuterungen": "Keine oder obligatorische Schule: Keine abgeschlossene Ausbildung, obligatorische Schule. Berufsvorbereitende Schule: einjährige Vorlehre, einjährige allgemeinbildende Schule, 10. Schuljahr, einjährige Berufswahlschule, Haushaltslehrjahr, Sprachschule (mind. ein Jahr), Sozialjahr, Brückenangebote. DMS, FMS o. ä.: Diplommittelschule, Verkehrsschule, Fachmittelschule. Berufslehre: Anlehre, Berufslehre, Vollzeitberufsschule, Handelsdiplom, Lehrwerkstätte. Matura: Gymnasiale Maturität, Lehrkräfte-Seminar, Berufs- oder Fachmaturität. Höhere Fachschule: Höhere Fach- und Berufsausbildung mit eidg. Fachausweis, eidg. Diplom oder Meisterprüfung, höhere Fachschule für Technik oder für Wirtschaft. Universität: Bachelor, Master, Lizentiat, Diplom, Staatsexamen, Nachdiplom, Doktorat, Habilitation.<br>Die Strukturerhebung ist eine Stichprobenerhebung, weshalb die Schätzungen mit einer gewissen Ungenauigkeit verbunden sind. Um eine grössere Stichprobe zu erhalten, werden die Daten der Jahre 2016 bis 2020 zusammen ausgewertet (Pooling). Die Zahlen können als Mittelwert über diese fünf Jahre interpretiert werden. Aufgrund von Änderungen in der Erhebungsmethode und der Gewichtung ab dem Jahr 2018 können die Ergebnisse nur bedingt mit denen vor 2018 verglichen werden. Weiter wurde die Frage zur höchsten abgeschlossenen Ausbildung im Fragebogen der Strukturerhebung 2020 verändert. Somit liegen zwei methodische Brüche innerhalb des Poolingzeitraums vor.",
+		"subtitle": "nach Geschlecht, Staatsangehörigkeit und Altersklasse, Pooling 2020-2024",
+		"lesehilfe": "In der Altersgruppe der 30- bis 39-Jährigen haben 57,5% einen universitären Abschluss, in der Gesamtbevölkerung ab 15 Jahren liegt der Anteil bei 36,4%.",
+		"erlaeuterungen": "Keine oder obligatorische Schule: Keine abgeschlossene Ausbildung, obligatorische Schule. Berufsvorbereitende Schule: einjährige Vorlehre, einjährige allgemeinbildende Schule, 10. Schuljahr, einjährige Berufswahlschule, Haushaltslehrjahr, Sprachschule (mind. ein Jahr), Sozialjahr, Brückenangebote. DMS, FMS o. ä.: Diplommittelschule, Verkehrsschule, Fachmittelschule. Berufslehre: Anlehre, Berufslehre, Vollzeitberufsschule, Handelsdiplom, Lehrwerkstätte. Matura: Gymnasiale Maturität, Lehrkräfte-Seminar, Berufs- oder Fachmaturität. Höhere Fachschule: Höhere Fach- und Berufsausbildung mit eidg. Fachausweis, eidg. Diplom oder Meisterprüfung, höhere Fachschule für Technik oder für Wirtschaft. Universität: Bachelor, Master, Lizentiat, Diplom, Staatsexamen, Nachdiplom, Doktorat, Habilitation.<br>Die Strukturerhebung ist eine Stichprobenerhebung, weshalb die Schätzungen mit einer gewissen Ungenauigkeit verbunden sind. Um eine grössere Stichprobe zu erhalten, werden die Daten der Jahre 2020 bis 2024 zusammen ausgewertet (Pooling). Die Zahlen können als Mittelwert über diese fünf Jahre interpretiert werden. Die Frage zur höchsten abgeschlossenen Ausbildung wurde im Fragebogen der Strukturerhebung 2020 verändert.",
 		"quellenangabe": [
 			"Bundesamt für Statistik (BFS), Strukturerhebung (SE)"
 		],
@@ -20379,12 +20911,12 @@ var indikatoren = [
 		"stufe3": "",
 		"stufe4": "",
 		"stufe5": "",
-		"orderKey": "03_04_00_00_00_311",
+		"orderKey": "03_05_00_00_00_311",
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2024-03-26T08:32:06",
+		"aktualisierungsdatum": "2026-12-16T09:48:44",
 		"id": 5191
 	},
 	{
@@ -20827,7 +21359,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": false,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-10-01T10:28:47",
+		"aktualisierungsdatum": "2026-12-16T09:48:45",
 		"id": 5796
 	},
 	{
@@ -51626,7 +52158,7 @@ var indikatoren = [
 		],
 		"title": "Warentransit durch die Schweiz",
 		"subtitle": "mit Eingang oder Ausgang Region Basel, in Tonnen, nach Verkehrsträger",
-		"lesehilfe": "Nachdem der Transit durch die Region Basel auf der Strasse seit 2010 kontinuierlich abgenommen hat, ist er 2024 leicht gestiegen.",
+		"lesehilfe": "Der Warentransit auf der Schiene mit Eingang Basel erreichte im Jahr 2015 mit 18,7 Mio. Tonnen seinen höchsten Wert. Im Jahr 2025 liegt die transportierte Warenmenge bei 14,0 Mio. Tonnen.",
 		"erlaeuterungen": "Berücksichtigt sind Waren, welche auf ihrem Weg vom Ursprungs- zum Zielland die Schweiz durchqueren und dabei in der Region Basel die Landesgrenze (resp. ein Zollamt) passieren. «Eingang» bezeichnet dabei Waren, welche die Grenze in Richtung Schweiz überqueren, «Ausgang» solche, die in Richtung Ausland transportiert werden. Die Region Basel besteht aus den Zollzonen Basel rechts, Basel links, Flughafen und Rheinhafen BS/BL. Über Pipelines verlassen in der Region Basel keine Waren die Schweiz.",
 		"quellenangabe": [
 			"Eidgenössische Zollverwaltung (EZV)"
@@ -51652,7 +52184,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-11-13T08:47:19",
+		"aktualisierungsdatum": "2026-12-16T09:48:46",
 		"id": 7778
 	},
 	{
@@ -78737,7 +79269,7 @@ var indikatoren = [
 		],
 		"title": "Beschäftigte in der Branche Kultur",
 		"subtitle": "nach Wirtschaftszweig, Basel-Stadt",
-		"lesehilfe": "Im Kanton Basel-Stadt sind im Jahr 2023 4 276 Beschäftigte in der Branche Kultur tätig, 200 mehr als im Vorjahr. Ein Grossteil der Beschäftigten (40,4%) arbeitet im Bereich der darstellenden Kunst. Aufgrund von Arbeitsstätten, welche den Wirtschaftszweig gegenüber dem Vorjahr wechselten, haben sich die Anteile der Beschäftigten im Jahr 2023 verändert.",
+		"lesehilfe": "Im Kanton Basel-Stadt sind im Jahr 2024 4 348 Beschäftigte in der Branche Kultur tätig, rund 70 mehr als im Vorjahr. Ein Grossteil der Beschäftigten (39,8%) arbeitet im Bereich der darstellenden Kunst. Aufgrund von Arbeitsstätten, welche den Wirtschaftszweig gegenüber dem Vorjahr wechselten, haben sich die Anteile der Beschäftigten seit dem Jahr 2021 verändert.",
 		"erlaeuterungen": "Als Beschäftigte gelten Personen, die eine Tätigkeit ausüben und dafür einen AHV-pflichtigen Lohn von mindestens 2 300 Franken pro Jahr erhalten. Erfasst werden Personen, für welche im Referenzmonat Dezember AHV-Beiträge geleistet werden. Die Branche Kultur umfasst die Wirtschaftszweige «Kreative, künstlerische und unterhaltende Tätigkeiten» (NOGA 90) und «Bibliotheken, Archive, Museen, botanische und zoologische Gärten» (NOGA 91). Im Zuge der Veröffentlichung der STATENT 2019 wurden die Ergebnisse der Zeitreihe 2011-2018 auf der Grundlage neuer Informationen revidiert.",
 		"quellenangabe": [
 			"Bundesamt für Statistik (BFS), Statistik der Unternehmensstruktur (STATENT)"
@@ -78763,7 +79295,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-09-24T08:41:37",
+		"aktualisierungsdatum": "2026-12-16T09:48:23",
 		"id": 9368
 	},
 	{
@@ -78937,7 +79469,7 @@ var indikatoren = [
 		],
 		"title": "Anteil Personen, die in einem Haushalt mit Betreibungen, Zahlungsrückständen oder Kontoüberziehungen leben",
 		"subtitle": "Nordwestschweiz",
-		"lesehilfe": "2022 lebten von der Bevölkerung in der Nordwestschweiz: 9,7% in einem Haushalt mit mindestens einer Art von Zahlungsrückstand. 2020 lebten: 5,5% in einem Haushalt, in dem mindestens eine Person eine Betreibung oder einen Verlustschein hatte; 5,9% in einem Haushalt mit mindestens einer Kontoüberziehung oder einer unbezahlten Kreditkartenrechnung.",
+		"lesehilfe": "2024 lebten in der Nordwestschweiz 11,6% der Bevölkerung in einem Haushalt mit mindestens einer Art von Zahlungsrückstand. 2020 lebten 5,5% der Nordwestschweizer Bevölkerung in einem Haushalt, in dem mindestens eine Person eine Betreibung oder einen Verlustschein hatte und 5,9% in einem Haushalt mit mindestens einer Kontoüberziehung oder einer unbezahlten Kreditkartenrechnung.",
 		"erlaeuterungen": "Folgende Arten von Zahlungsrückständen, d. h. in den letzten zwölf Monaten aus finanziellen Gründen nicht fristgerecht beglichene Rechnungen, werden berücksichtigt: Miete oder Hypothekarzinsen;  laufende Rechnungen für Wasser, Strom, Gas, Heizung; Kreditrückzahlungen oder Kreditkartenrechnungen; Krankenkassenprämien; Steuern. Die Ergebnisse beruhen auf der Hochrechnung einer Stichprobe und sind folglich mit einer gewissen Unsicherheit behaftet. Das Konfidenzintervall (schwarzer Fehlerbalken) gibt den Bereich an, welcher den wahren Wert mit einer Wahrscheinlichkeit von 95% umfasst. Die Ergebnisse zu Betreibungen und Verlustscheinen sowie Kontoüberziehungen und unbezahlten Kreditkartenrechnungen beziehen sich auf das Modul «Verschuldung», das Bestandteil der Erhebungen 2013, 2017 und 2020 war.",
 		"quellenangabe": [
 			"Bundesamt für Statistik (BFS), Erhebung über die Einkommen und Lebensbedingungen (SILC)"
@@ -78948,7 +79480,7 @@ var indikatoren = [
 			"Kanton"
 		],
 		"description": "Anteil Personen, die in einem Haushalt mit Betreibungen, Zahlungsrückständen oder Kontoüberziehungen leben",
-		"thema": "13 Soziale Sicherheit",
+		"thema": "06 Industrie, Dienstleistungen",
 		"unterthema": "Sozialleistungen",
 		"kuerzel": "I.13.2.09373",
 		"kennzahlenset": "Legislaturplan",
@@ -78963,7 +79495,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2024-10-11T12:59:42",
+		"aktualisierungsdatum": "2026-12-16T09:48:28",
 		"id": 9373
 	},
 	{
@@ -79179,7 +79711,7 @@ var indikatoren = [
 		],
 		"title": "Zupendelnde Fachkräfte in Bildung, Kultur, Gesundheits- und Sozialwesen",
 		"subtitle": "aus dem schweizerischen Teil der Agglomeration nach Basel-Stadt",
-		"lesehilfe": "Im Jahr 2022 pendelten rund 9 300 Personen aus dem schweizerischen Teil der Agglomeration Basel nach Basel-Stadt, um einer Erwerbstätigkeit im Bereich Gesundheits- und Sozialwesen nachzugehen. Rund 2 000 zupendelnde Erwerbstätige arbeiteten im Bereich Bildung und Kultur.",
+		"lesehilfe": "Im Jahr 2024 pendelten rund 8 000 Personen aus dem schweizerischen Teil der Agglomeration Basel nach Basel-Stadt, um einer Erwerbstätigkeit im Bereich Gesundheits- und Sozialwesen nachzugehen. Rund 2 400 zupendelnde Erwerbstätige arbeiteten im Bereich Bildung und Kultur.",
 		"erlaeuterungen": "Die Ergebnisse beruhen auf der Hochrechnung einer Stichprobe von jährlich rund 5 000 in Basel-Stadt wohnhaften Personen ab 15 Jahren und sind folglich mit einer gewissen Unsicherheit behaftet. Aufgrund von Änderungen in der Erhebungsmethode und der Gewichtung ab dem Jahr 2018 können die Ergebnisse nur bedingt mit denen vor 2018 verglichen werden. Agglomeration Basel: gemäss Typologie «Räume mit städtischem Charakter 2012» des BFS. Branchen: Bildung (NOGA 85), Gesundheits- und Sozialwesen (NOGA 86 bis 88), Kultur (NOGA 90 und 91).",
 		"quellenangabe": [
 			"Bundesamt für Statistik (BFS), Strukturerhebung (SE)"
@@ -79207,7 +79739,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2024-10-11T12:59:42",
+		"aktualisierungsdatum": "2026-12-16T09:48:32",
 		"id": 9380
 	},
 	{
@@ -85716,7 +86248,7 @@ var indikatoren = [
 		],
 		"title": "Beschäftigte",
 		"subtitle": "Basel-Stadt",
-		"lesehilfe": "Die Zahl der Beschäftigten stieg zwischen 2011 und 2023 von 183 183 auf 199 745.",
+		"lesehilfe": "Die Zahl der Beschäftigten stieg zwischen 2011 und 2024 von 183 183 auf 201 823.",
 		"erlaeuterungen": "Als Beschäftigte gelten Personen, die eine Tätigkeit ausüben und dafür einen AHV-pflichtigen Lohn von mindestens 2 300 Franken pro Jahr erhalten.",
 		"quellenangabe": [
 			"Bundesamt für Statistik (BFS), Statistik der Unternehmensstruktur (STATENT)"
@@ -85742,7 +86274,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-09-19T10:31:17",
+		"aktualisierungsdatum": "2026-12-16T09:48:49",
 		"id": 9787
 	},
 	{
