@@ -160,7 +160,7 @@
         ],
         [
           "Nov",
-          undefined
+          50071
         ],
         [
           "Dez",
@@ -217,7 +217,7 @@
         ],
         [
           "Nov",
-          undefined
+          86056
         ],
         [
           "Dez",
@@ -494,7 +494,7 @@
       "x": 10,
       "y": -25
     },
-    "text": "Quelle: Statistisches Amt Basel-Stadt, Tourismusstatistik.\u003Cbr\u002F\u003EZuletzt geändert: 12.11.2026"
+    "text": "Quelle: Statistisches Amt Basel-Stadt, Tourismusstatistik.\u003Cbr\u002F\u003EZuletzt geändert: 17.12.2026"
   },
   "customFunctions": {
     "optimalAxisLabelDecimals": function (axis, formatString) {
