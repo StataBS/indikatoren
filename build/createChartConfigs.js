@@ -54,6 +54,18 @@ console.log("Loading gemeinde shape...");
 var geojson_gemeinden = JSON.parse(
   fs.readFileSync("geojson/UA_Gemeinden_100.json")
 );
+console.log("Loading gundeldingen_bloecke shape...");
+
+var geojson_GemeindenBSBL_EPSG_2056 = JSON.parse(
+  fs.readFileSync("geojson/GemeindenBSBL_EPSG_2056.json")
+);
+
+var geojson_gundeldingen_bloecke = JSON.parse(
+  fs.readFileSync("geojson/gundeldingen_bloecke.json")
+);
+var geojson_scalebarGundeldingen = JSON.parse(
+  fs.readFileSync("geojson/scalebar_Gundeldingen.json")
+);
 
 //console.log('deleting previous chart configs...');
 //var rimraf = require("rimraf");
@@ -161,6 +173,10 @@ function saveChartConfig(indikator, view, console) {
     "mapline"
   );
   var borderDataTrinat = Highcharts.geojson(geojson_borderTrinat, "mapline");
+  var gundeldingen_scalebar = Highcharts.geojson(
+    geojson_scalebarGundeldingen,
+    "mapline"
+  );
 
   // Disable all animation
   Highcharts.setOptions({
@@ -197,6 +213,9 @@ function saveChartConfig(indikator, view, console) {
         scalebarDataTrinat: scalebarDataTrinat,
         borderDataTrinat: borderDataTrinat,
         geojson_gemeinden: geojson_gemeinden,
+        geojson_GemeindenBSBL_EPSG_2056: geojson_GemeindenBSBL_EPSG_2056,
+        geojson_gundeldingen_bloecke: geojson_gundeldingen_bloecke,
+        gundeldingen_scalebar: gundeldingen_scalebar,
         console: console,
       }
     );
@@ -217,6 +236,9 @@ function saveChartConfig(indikator, view, console) {
       scalebarDataTrinat: scalebarDataTrinat,
       borderDataTrinat: borderDataTrinat,
       geojson_gemeinden: geojson_gemeinden,
+      geojson_GemeindenBSBL_EPSG_2056: geojson_GemeindenBSBL_EPSG_2056,
+      geojson_gundeldingen_bloecke: geojson_gundeldingen_bloecke,
+      gundeldingen_scalebar: gundeldingen_scalebar,
       console: console,
     });
     var template = result.result;
@@ -232,6 +254,9 @@ function saveChartConfig(indikator, view, console) {
       scalebarDataTrinat: scalebarDataTrinat,
       borderDataTrinat: borderDataTrinat,
       geojson_gemeinden: geojson_gemeinden,
+      geojson_GemeindenBSBL_EPSG_2056: geojson_GemeindenBSBL_EPSG_2056,
+      geojson_gundeldingen_bloecke: geojson_gundeldingen_bloecke,
+      gundeldingen_scalebar: gundeldingen_scalebar,
       console: console,
     }).context;
 

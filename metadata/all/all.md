@@ -2508,9 +2508,22 @@ id | visible | visibleInPortal | indikatorenset
 22326 | true | true | Wohnraumschutz
 22343 | true | true | Umwelt
 22344 | true | true | Umwelt
+22354 | true | true | Stadtteilrichtplan Gundeldingen
+22355 | true | true | Stadtteilrichtplan Gundeldingen
 22357 | true | true | Steuern
 22358 | true | true | Steuern
 22359 | true | true | Steuern
+22372 | true | true | Stadtteilrichtplan Gundeldingen
+22373 | true | true | Stadtteilrichtplan Gundeldingen
+22374 | true | true | Stadtteilrichtplan Gundeldingen
+22375 | true | true | Stadtteilrichtplan Gundeldingen
+22376 | true | true | Stadtteilrichtplan Gundeldingen
+22377 | true | true | Stadtteilrichtplan Gundeldingen
+22379 | true | true | Stadtteilrichtplan Gundeldingen
+22380 | true | true | Stadtteilrichtplan Gundeldingen
+22381 | true | true | Stadtteilrichtplan Gundeldingen
+22382 | true | true | Stadtteilrichtplan Gundeldingen
+22383 | true | true | Stadtteilrichtplan Gundeldingen
 22408 | true | true | Stadtklimakonzept
 22409 | true | true | Stadtklimakonzept
 22410 | true | true | Stadtklimakonzept
@@ -2548,3 +2561,4 @@ id | visible | visibleInPortal | indikatorenset
 22467 | true | false | Richtplan (Print)
 22468 | true | false | Richtplan (Print)
 22540 | true | true | 
+22587 | true | true | Stadtteilrichtplan Gundeldingen
