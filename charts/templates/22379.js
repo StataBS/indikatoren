@@ -140,7 +140,7 @@ global geojson_wohnviertelEPSG2056
 					var chart = this;
 					var fn = this.options.customFunctions;
 					//define new Highcharts template "mappie"
-					fn.addLegendRectangle(chart, 0, 230, 130, 150, '#fbfbfb');
+					fn.addLegendRectangle(chart, 0, 230, 130, 150, '#ffffff');
 				}
 			}
 		}

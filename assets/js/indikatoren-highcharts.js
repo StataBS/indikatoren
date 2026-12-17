@@ -418,7 +418,12 @@ function injectMetadataToChartConfig(
   // the map and make the chart taller to make room for it.
   // Templates without manually drawn pie legends: let Highcharts lay out the
   // legend below the map.
-  var mapTemplatesWithMobileLegend = ["map001", "map002", "map_gemeinden"];
+  var mapTemplatesWithMobileLegend = [
+    "map001",
+    "map002",
+    "map_gemeinden",
+    "map_gundeldingen_bloecke",
+  ];
   if (
     view != "print" &&
     mapTemplatesWithMobileLegend.indexOf(data.template) !== -1 &&

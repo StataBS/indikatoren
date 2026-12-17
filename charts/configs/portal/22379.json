@@ -5,7 +5,7 @@
       "enableMouseTracking": false,
       "color": "#ededed",
       "borderWidth": 1,
-      "borderColor": "#fbfbfb",
+      "borderColor": "#ffffff",
       "animation": true,
       "mapData": {
         "type": "FeatureCollection",
@@ -69475,7 +69475,7 @@
 					var chart = this;
 					var fn = this.options.customFunctions;
 					//define new Highcharts template "mappie"
-					fn.addLegendRectangle(chart, 0, 230, 130, 150, '#fbfbfb');
+					fn.addLegendRectangle(chart, 0, 230, 130, 150, '#ffffff');
 				},
       "render": function () {
       var originalRender =
@@ -69516,13 +69516,13 @@
       });
     }
     },
-    "borderColor": "#fbfbfb",
-    "backgroundColor": "#fbfbfb",
+    "borderColor": "#ffffff",
+    "backgroundColor": "#ffffff",
     "width": null,
     "height": 428,
     "spacingBottom": 55,
     "style": {
-      "fontFamily": "Arial"
+      "fontFamily": "Inter, Helvetica Neue, Helvetica, Arial, sans-serif"
     },
     "type": "map",
     "inverted": false,
@@ -69532,7 +69532,7 @@
     "style": {
       "fontSize": "14px",
       "fontWeight": "bold",
-      "fontFamily": "Arial",
+      "fontFamily": "Inter, Helvetica Neue, Helvetica, Arial, sans-serif",
       "color": "#000000"
     },
     "align": "left",
@@ -69542,7 +69542,7 @@
     "style": {
       "fontSize": "12px",
       "fontWeight": "normal",
-      "fontFamily": "Arial",
+      "fontFamily": "Inter, Helvetica Neue, Helvetica, Arial, sans-serif",
       "color": "#000000"
     },
     "text": "Wohnviertel Gundeldingen, 2022",
@@ -69565,7 +69565,7 @@
   },
   "colorAxis": {
     "min": 0,
-    "gridLineColor": "#fbfbfb",
+    "gridLineColor": "#ffffff",
     "gridLineWidth": 1,
     "labels": {
       "style": {
@@ -69669,6 +69669,29 @@
   },
   "responsive": {
     "rules": [
+      {
+        "condition": {
+          "maxWidth": 500
+        },
+        "chartOptions": {
+          "chart": {
+            "height": "140%"
+          },
+          "legend": {
+            "floating": false,
+            "layout": "horizontal",
+            "align": "center",
+            "verticalAlign": "bottom",
+            "x": 0,
+            "y": -35,
+            "width": null,
+            "itemWidth": null,
+            "custom": {
+              "isMobileLegendBelowMap": true
+            }
+          }
+        }
+      },
       {
         "condition": {
           "maxWidth": 500
