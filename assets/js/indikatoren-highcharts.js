@@ -429,31 +429,35 @@ function injectMetadataToChartConfig(
     mapTemplatesWithMobileLegend.indexOf(data.template) !== -1 &&
     !options["responsive"]
   ) {
-    options["responsive"] = {
-      rules: [
-        {
-          condition: { maxWidth: 500 },
-          chartOptions: {
-            chart: { height: "140%" },
-            legend: {
-              floating: false,
-              layout: "horizontal",
-              align: "center",
-              verticalAlign: "bottom",
-              x: 0,
-              // keep the legend above the credits (source lines), which are
-              // positioned from the chart bottom with credits.position.y
-              y: options["credits"]["position"]["y"] - 10,
-              // template item widths stack items vertically on narrow screens
-              width: null,
-              itemWidth: null,
-              // tells the single-column render hook below to keep this layout
-              custom: { isMobileLegendBelowMap: true },
-            },
-          },
-        },
-      ],
+    var legendBelowMap = {
+      floating: false,
+      layout: "horizontal",
+      align: "center",
+      verticalAlign: "bottom",
+      x: 0,
+      // keep the legend above the credits (source lines), which are
+      // positioned from the chart bottom with credits.position.y
+      y: options["credits"]["position"]["y"] - 10,
+      // template item widths stack items vertically on narrow screens
+      width: null,
+      itemWidth: null,
+      // tells the single-column render hook below to keep this layout
+      custom: { isMobileLegendBelowMap: true },
     };
+    options["responsive"] = { rules: [] };
+    // Gundeldingen blocks reach the right edge, so the floating legend covers
+    // them up to a larger width than on other maps. Listed before the 500px
+    // rule so that rule's taller chart wins on phones.
+    if (data.template == "map_gundeldingen_bloecke") {
+      options["responsive"]["rules"].push({
+        condition: { maxWidth: 700 },
+        chartOptions: { chart: { height: "100%" }, legend: legendBelowMap },
+      });
+    }
+    options["responsive"]["rules"].push({
+      condition: { maxWidth: 500 },
+      chartOptions: { chart: { height: "140%" }, legend: legendBelowMap },
+    });
   }
 
   // Templates with manually drawn pie legends (absolute coordinates): only make
