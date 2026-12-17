@@ -47687,7 +47687,7 @@
 		"children": [],
 		"title": "Logiernächte nach Monat und Herkunft",
 		"subtitle": "Basel-Stadt",
-		"lesehilfe": "150 203 Logiernächte wurden im Oktober 2026 in den Basler Hotelbetrieben gebucht, 3 468 weniger als im September. Im Vergleich zum Oktober 2025 entspricht dies einem Rückgang um 0,2% bzw. 263 Übernachtungen. Die inländischen Gäste buchten 58 856 Logiernächte (-1,0%), die Gäste aus dem Ausland 91 347 Übernachtungen (+0,4%).",
+		"lesehilfe": "136 127 Logiernächte wurden im November 2026 in den Basler Hotelbetrieben gebucht, 14 076 weniger als im Oktober. Im Vergleich zum November 2025 entspricht dies einem Rückgang um 4,4% bzw. 6 294 Übernachtungen. Die inländischen Gäste buchten 50 071 Logiernächte (-17,2%), die Gäste aus dem Ausland 86 056 Übernachtungen (+5,0%).",
 		"erlaeuterungen": "Bei der Herkunft der Gäste ist der Wohnsitz massgebend und nicht die Staatsangehörigkeit.",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, Tourismusstatistik"
@@ -47713,7 +47713,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-12T08:44:32",
+		"aktualisierungsdatum": "2026-12-17T09:33:11",
 		"id": 7516
 	},
 	{
@@ -47724,8 +47724,8 @@
 		"parentId": null,
 		"children": [],
 		"title": "Auslastung der Hotels nach Kategorie",
-		"subtitle": "Basel-Stadt, Oktober",
-		"lesehilfe": "Rund drei Viertel der verfügbaren Zimmer werden in 3- bis 5-Sterne-Hotels angeboten. Die Auslastung liegt aktuell in allen Kategorien bei über 70%.",
+		"subtitle": "Basel-Stadt, November",
+		"lesehilfe": "Rund drei Viertel der verfügbaren Zimmer werden in 3- bis 5-Sterne-Hotels angeboten. Die Auslastung in den 4- und 5- Sternehotels  liegt aktuell bei über 70%.",
 		"erlaeuterungen": "Die Nettozimmerauslastung gibt an, wie oft ein Zimmer an den Tagen, an denen der Betrieb geöffnet war und das Zimmer zur Verfügung stand, belegt war.",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, Tourismusstatistik"
@@ -47751,7 +47751,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-12T08:44:35",
+		"aktualisierungsdatum": "2026-12-17T09:33:12",
 		"id": 7517
 	},
 	{
@@ -51909,8 +51909,8 @@
 		"parentId": null,
 		"children": [],
 		"title": "Bevölkerung nach Wohnviertel",
-		"subtitle": "Basel-Stadt, Oktober",
-		"lesehilfe": "Im Oktober 2026 stieg die Einwohnerzahl gegenüber dem Vormonat in elf Wohnvierteln sowie in Riehen. In sieben Wohnvierteln sowie in Bettingen sank sie. Im Wohnviertel Gotthelf veränderte sich die Einwohnerzahl nicht.",
+		"subtitle": "Basel-Stadt, November",
+		"lesehilfe": "Im November 2026 stieg die Einwohnerzahl gegenüber dem Vormonat in zehn Wohnvierteln sowie in Riehen und Bettingen. In acht Wohnvierteln sank sie. Im Wohnviertel Breite veränderte sich die Einwohnerzahl nicht.",
 		"erlaeuterungen": "Die Karte zeigt auf Ebene der Gemeinden und Wohnviertel die Einwohnerzahl (Punkte) am Ende des Monats und deren Veränderung gegenüber dem Ende des Vormonats (Flächen).",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, Bevölkerungsstatistik"
@@ -51937,7 +51937,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-11-19T09:31:36",
+		"aktualisierungsdatum": "2026-12-17T09:33:14",
 		"id": 7763
 	},
 	{
