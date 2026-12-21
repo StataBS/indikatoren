@@ -5,7 +5,7 @@
   },
   "yAxis": {
     tickInterval: 10,
-    "min": 90, 
+    "min": 80, 
 	  "labels": {
 		  "format": "{value:,.0f}",
 	  }

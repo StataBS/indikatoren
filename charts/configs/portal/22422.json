@@ -5,91 +5,91 @@
       "data": [
         [
           "Altstadt GB",
-          6251102
+          7822527
         ],
         [
           "Vorstädte",
-          12918655
+          17464532
         ],
         [
           "Am Ring",
-          19039149
+          20927391
         ],
         [
           "Breite",
-          11122930
+          9477788
         ],
         [
           "St. Alban",
-          22985492
+          24719887
         ],
         [
           "Gundeldingen",
-          18296570
+          21974175
         ],
         [
           "Bruderholz",
-          9297337
+          12190721
         ],
         [
           "Bachletten",
-          9049113
+          10671509
         ],
         [
           "Gotthelf",
-          7214675
+          7291451
         ],
         [
           "Iselin",
-          13158050
+          14345802
         ],
         [
           "St. Johann",
-          21278307
+          22722628
         ],
         [
           "Altstadt KB",
-          3773594
+          4368879
         ],
         [
           "Clara",
-          3777834
+          4854687
         ],
         [
           "Wettstein",
-          9739213
+          10440625
         ],
         [
           "Hirzbrunnen",
-          3656219
+          5478393
         ],
         [
           "Rosental",
-          7361034
+          12874288
         ],
         [
           "Matthäus",
-          20719413
+          21576967
         ],
         [
           "Klybeck",
-          3724131
+          3807153
         ],
         [
           "Kleinhüning.",
-          1430434
+          1499023
         ],
         [
           "Riehen",
-          20403453
+          18370208
         ],
         [
           "Bettingen",
-          730407
+          598361
         ]
       ],
       "pointStart": 0,
-      "name": "Quellensteuerertrag 2014",
+      "name": "Quellensteuerertrag 2016",
       "turboThreshold": 0
     },
     {
@@ -97,91 +97,91 @@
       "data": [
         [
           "Altstadt GB",
-          15956846
+          14513490
         ],
         [
           "Vorstädte",
-          16562198
+          21203754
         ],
         [
           "Am Ring",
-          31039762
+          31300676
         ],
         [
           "Breite",
-          14283176
+          14047559
         ],
         [
           "St. Alban",
-          36744630
+          37621760
         ],
         [
           "Gundeldingen",
-          34801115
+          39603974
         ],
         [
           "Bruderholz",
-          14031184
+          13853632
         ],
         [
           "Bachletten",
-          14553350
+          17625906
         ],
         [
           "Gotthelf",
-          8886010
+          9187003
         ],
         [
           "Iselin",
-          16856677
+          19635282
         ],
         [
           "St. Johann",
-          24867683
+          27203079
         ],
         [
           "Altstadt KB",
-          4786307
+          4796156
         ],
         [
           "Clara",
-          8680151
+          9761009
         ],
         [
           "Wettstein",
-          13099352
+          12465706
         ],
         [
           "Hirzbrunnen",
-          6654771
+          7739903
         ],
         [
           "Rosental",
-          17330984
+          17804059
         ],
         [
           "Matthäus",
-          22376896
+          23696269
         ],
         [
           "Klybeck",
-          5128647
+          6345124
         ],
         [
           "Kleinhüning.",
-          2345239
+          1912265
         ],
         [
           "Riehen",
-          23898690
+          24080144
         ],
         [
           "Bettingen",
-          789170
+          1404983
         ]
       ],
       "pointStart": 0,
-      "name": "Quellensteuerertrag 2023",
+      "name": "Quellensteuerertrag 2025",
       "turboThreshold": 0
     }
   ],
@@ -230,7 +230,15 @@
       if (originalLoad) originalLoad.call(this);
       var chart = this;
       var shift = chart.chartWidth - 485;
-      if (shift === 0) return;
+      // Mobile: chart is taller than the template height (see responsive rule
+      // for mappie templates above); move the drawn legend down by the same amount
+      // so it stays aligned with the bottom-anchored Highcharts legend.
+      var mobileCustom = chart.options.chart.custom;
+      var shiftY =
+        mobileCustom && mobileCustom.mobilePieLegendDesktopHeight
+          ? chart.chartHeight - mobileCustom.mobilePieLegendDesktopHeight
+          : 0;
+      if (shift === 0 && shiftY === 0) return;
       var svg = chart.container.querySelector("svg");
       if (!svg) return;
       var sel = [
@@ -245,21 +253,107 @@
       svg.querySelectorAll('[class="undefined"]').forEach(function (el) {
         el.setAttribute("fill", "transparent");
       });
-      svg.querySelectorAll(sel).forEach(function (el) {
-        var tag = el.tagName.toLowerCase();
-        if (tag === "rect") {
-          el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + shift);
-        } else if (tag === "circle") {
-          el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + shift);
-        } else if (tag === "g") {
+      var drawnLegendElements = Array.from(svg.querySelectorAll(sel));
+      var moveDrawnLegend = function (dx, dy) {
+        drawnLegendElements.forEach(function (el) {
+          var tag = el.tagName.toLowerCase();
+          if (tag === "rect") {
+            el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + dx);
+            el.setAttribute("y", parseFloat(el.getAttribute("y") || 0) + dy);
+          } else if (tag === "circle") {
+            el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + dx);
+            el.setAttribute("cy", parseFloat(el.getAttribute("cy") || 0) + dy);
+          } else if (tag === "g") {
+            var t = el.getAttribute("transform") || "";
+            el.setAttribute(
+              "transform",
+              t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+                return (
+                  "translate(" +
+                  (parseFloat(x) + dx) +
+                  "," +
+                  ((parseFloat(y) || 0) + dy) +
+                  ")"
+                );
+              }),
+            );
+          }
+        });
+      };
+      moveDrawnLegend(shift, shiftY);
+      if (!drawnLegendElements.length || !chart.legend.group) return;
+
+      var legendUpdate = {};
+      // The drawn legend is shifted as if right-aligned. A Highcharts legend
+      // anchored left (x designed for the 485px template width) must follow it,
+      // otherwise both legends drift apart (e.g. 8281, 8285).
+      var legendDx = 0;
+      if (chart.legend.options.align === "left" && shift !== 0) {
+        legendDx = shift;
+        legendUpdate.x = chart.legend.options.x + shift;
+      }
+
+      // Drawn legend titles use fixed y positions; with the current fonts their
+      // second line can run into the first Highcharts legend item (e.g. 8281,
+      // 8285). Move all drawn titles up together until they clear the legend.
+      var legendRect = chart.legend.group.element.getBoundingClientRect();
+      var legendLeft = legendRect.left + legendDx;
+      var legendRight = legendRect.right + legendDx;
+      var titleOverlap = 0;
+      var titleElements = drawnLegendElements.filter(function (el) {
+        return el.classList.contains("pieLegendTitle");
+      });
+      titleElements.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        var overlapsHorizontally = r.right > legendLeft && r.left < legendRight;
+        if (overlapsHorizontally && r.top < legendRect.top) {
+          titleOverlap = Math.max(titleOverlap, r.bottom - legendRect.top + 4);
+        }
+      });
+      if (titleOverlap > 0) {
+        titleElements.forEach(function (el) {
           var t = el.getAttribute("transform") || "";
           el.setAttribute(
             "transform",
-            t.replace(/translate\(([^,)]+)/, function (_, x) {
-              return "translate(" + (parseFloat(x) + shift);
+            t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+              return "translate(" + x + "," + ((parseFloat(y) || 0) - titleOverlap) + ")";
             }),
           );
-        }
+        });
+      }
+      if (shiftY === 0) {
+        if (legendUpdate.x !== undefined) chart.update({ legend: legendUpdate });
+        return;
+      }
+
+      // Mobile: keep the legend block above the credits (source lines), which
+      // may wrap into more lines on narrow screens.
+      var containerTop = chart.container.getBoundingClientRect().top;
+      var blockElements = [chart.legend.group.element].concat(drawnLegendElements);
+      var blockRects = blockElements.map(function (el) {
+        return el.getBoundingClientRect();
+      });
+      var blockBottom =
+        Math.max.apply(null, blockRects.map(function (r) { return r.bottom; })) -
+        containerTop;
+      var creditsTop =
+        chart.credits && chart.credits.element
+          ? chart.credits.element.getBoundingClientRect().top - containerTop
+          : chart.chartHeight;
+      var moveUp = Math.max(0, blockBottom - creditsTop + 5);
+      if (moveUp > 0) {
+        moveDrawnLegend(0, -moveUp);
+        legendUpdate.y = chart.legend.options.y - moveUp;
+      }
+      // Reserve space below the map for the legend block, so the map no longer
+      // extends underneath it.
+      var blockTop =
+        Math.min.apply(null, blockRects.map(function (r) { return r.top; })) -
+        containerTop -
+        moveUp;
+      chart.update({
+        legend: legendUpdate,
+        chart: { marginBottom: chart.chartHeight - blockTop + 10 },
       });
     },
       "loadBase": function () {
@@ -364,7 +458,7 @@
       "x": 10,
       "y": -25
     },
-    "text": "Quelle: Steuerstatistik Basel-Stadt.\u003Cbr\u002F\u003EZuletzt geändert: 10.10.2025"
+    "text": "Quelle: Steuerstatistik Basel-Stadt.\u003Cbr\u002F\u003EZuletzt geändert: 21.12.2026"
   },
   "tooltip": {
     "pointFormat": "\u003Cspan style=\"color:{series.color}\"\u003E●\u003C\u002Fspan\u003E {series.name}: \u003Cb\u003E{point.y:,.0f}\u003C\u002Fb\u003E\u003Cbr\u002F\u003E",

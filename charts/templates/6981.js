@@ -3,8 +3,8 @@
   plotOptions: {
         series: {
         	"stacking": "normal",
-            pointPadding: 0,
-            groupPadding: 0.5, // exaclty overlaps columns
+            pointPadding: 0.1,
+            groupPadding: 0.1, // exaclty overlaps columns
             borderWidth: 0
         }
   },
@@ -51,21 +51,21 @@
       "color": "#007a2f",
       "index": 0,
       "type": "column",
-      "pointWidth": "15",
+
       legendIndex: 0
     },
     {
       "color": "#FFDA80",
       "index": 0,
       "type": "column",
-      "pointWidth": "15",
+
       legendIndex: 1
     },
     {
       "color": "#DC440E",
       "index": 0,
       "type": "column",
-      "pointWidth": "15",
+
       legendIndex: 2
     },
   ],  
