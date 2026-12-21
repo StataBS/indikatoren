@@ -14,91 +14,91 @@
       "data": [
         [
           "Altstadt GB",
-          36681410
+          35915122
         ],
         [
           "Vorstädte",
-          70984065
+          80337480
         ],
         [
           "Am Ring",
-          93285887
+          96465058
         ],
         [
           "Breite",
-          41596113
+          42220430
         ],
         [
           "St. Alban",
-          127472564
+          134609079
         ],
         [
           "Gundeldingen",
-          86029536
+          89235625
         ],
         [
           "Bruderholz",
-          195059827
+          208706403
         ],
         [
           "Bachletten",
-          104372868
+          106254339
         ],
         [
           "Gotthelf",
-          50932831
+          52479626
         ],
         [
           "Iselin",
-          65753065
+          65637001
         ],
         [
           "St. Johann",
-          73141077
+          76735029
         ],
         [
           "Altstadt KB",
-          14252472
+          15075841
         ],
         [
           "Clara",
-          17275084
+          16369800
         ],
         [
           "Wettstein",
-          36968450
+          42384715
         ],
         [
           "Hirzbrunnen",
-          40336093
+          43072026
         ],
         [
           "Rosental",
-          16752028
+          16876027
         ],
         [
           "Matthäus",
-          61448465
+          61721409
         ],
         [
           "Klybeck",
-          19276109
+          19028190
         ],
         [
           "Kleinhüning.",
-          8608508
+          8101572
         ],
         [
           "Riehen",
-          188056159
+          193018174
         ],
         [
           "Bettingen",
-          10549210
+          10977137
         ]
       ],
       "pointStart": 0,
-      "name": "Ertrag 2013",
+      "name": "Ertrag 2014",
       "turboThreshold": 0
     },
     {
@@ -117,91 +117,91 @@
       "data": [
         [
           "Altstadt GB",
-          1358831821
+          1415220083
         ],
         [
           "Vorstädte",
-          1358831821
+          1415220083
         ],
         [
           "Am Ring",
-          1358831821
+          1415220083
         ],
         [
           "Breite",
-          1358831821
+          1415220083
         ],
         [
           "St. Alban",
-          1358831821
+          1415220083
         ],
         [
           "Gundeldingen",
-          1358831821
+          1415220083
         ],
         [
           "Bruderholz",
-          1358831821
+          1415220083
         ],
         [
           "Bachletten",
-          1358831821
+          1415220083
         ],
         [
           "Gotthelf",
-          1358831821
+          1415220083
         ],
         [
           "Iselin",
-          1358831821
+          1415220083
         ],
         [
           "St. Johann",
-          1358831821
+          1415220083
         ],
         [
           "Altstadt KB",
-          1358831821
+          1415220083
         ],
         [
           "Clara",
-          1358831821
+          1415220083
         ],
         [
           "Wettstein",
-          1358831821
+          1415220083
         ],
         [
           "Hirzbrunnen",
-          1358831821
+          1415220083
         ],
         [
           "Rosental",
-          1358831821
+          1415220083
         ],
         [
           "Matthäus",
-          1358831821
+          1415220083
         ],
         [
           "Klybeck",
-          1358831821
+          1415220083
         ],
         [
           "Kleinhüning.",
-          1358831821
+          1415220083
         ],
         [
           "Riehen",
-          1358831821
+          1415220083
         ],
         [
           "Bettingen",
-          1358831821
+          1415220083
         ]
       ],
       "pointStart": 0,
-      "name": "Ertrag Kt. BS 2013 (rechte Skala)",
+      "name": "Ertrag Basel-Stadt 2014 (rechte Skala)",
       "turboThreshold": 0
     },
     {
@@ -218,91 +218,91 @@
       "data": [
         [
           "Altstadt GB",
-          45768727
+          48572551
         ],
         [
           "Vorstädte",
-          153852144
+          134695375
         ],
         [
           "Am Ring",
-          97962678
+          96195784
         ],
         [
           "Breite",
-          47819943
+          46918126
         ],
         [
           "St. Alban",
-          159074759
+          138583075
         ],
         [
           "Gundeldingen",
-          107243344
+          103195049
         ],
         [
           "Bruderholz",
-          170325307
+          117521090
         ],
         [
           "Bachletten",
-          127442485
+          115834993
         ],
         [
           "Gotthelf",
-          60285211
+          55772763
         ],
         [
           "Iselin",
-          71182765
+          70685561
         ],
         [
           "St. Johann",
-          90823080
+          85864372
         ],
         [
           "Altstadt KB",
-          17590534
+          17124884
         ],
         [
           "Clara",
-          22604927
+          22383527
         ],
         [
           "Wettstein",
-          55574631
+          48705794
         ],
         [
           "Hirzbrunnen",
-          48443937
+          48099909
         ],
         [
           "Rosental",
-          35221216
+          33332552
         ],
         [
           "Matthäus",
-          69927564
+          69033236
         ],
         [
           "Klybeck",
-          19271005
+          17678624
         ],
         [
           "Kleinhüning.",
-          7905656
+          7289147
         ],
         [
           "Riehen",
-          237821930
+          214574875
         ],
         [
           "Bettingen",
-          28509897
+          27469445
         ]
       ],
       "pointStart": 0,
-      "name": "Ertrag 2022",
+      "name": "Ertrag 2023",
       "turboThreshold": 0
     },
     {
@@ -405,7 +405,7 @@
         ]
       ],
       "pointStart": 0,
-      "name": "Ertrag Kt. BS 2022 (rechte Skala)",
+      "name": "Ertrag Basel-Stadt 2023 (rechte Skala)",
       "turboThreshold": 0
     }
   ],
@@ -452,7 +452,15 @@
       if (originalLoad) originalLoad.call(this);
       var chart = this;
       var shift = chart.chartWidth - 485;
-      if (shift === 0) return;
+      // Mobile: chart is taller than the template height (see responsive rule
+      // for mappie templates above); move the drawn legend down by the same amount
+      // so it stays aligned with the bottom-anchored Highcharts legend.
+      var mobileCustom = chart.options.chart.custom;
+      var shiftY =
+        mobileCustom && mobileCustom.mobilePieLegendDesktopHeight
+          ? chart.chartHeight - mobileCustom.mobilePieLegendDesktopHeight
+          : 0;
+      if (shift === 0 && shiftY === 0) return;
       var svg = chart.container.querySelector("svg");
       if (!svg) return;
       var sel = [
@@ -467,21 +475,107 @@
       svg.querySelectorAll('[class="undefined"]').forEach(function (el) {
         el.setAttribute("fill", "transparent");
       });
-      svg.querySelectorAll(sel).forEach(function (el) {
-        var tag = el.tagName.toLowerCase();
-        if (tag === "rect") {
-          el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + shift);
-        } else if (tag === "circle") {
-          el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + shift);
-        } else if (tag === "g") {
+      var drawnLegendElements = Array.from(svg.querySelectorAll(sel));
+      var moveDrawnLegend = function (dx, dy) {
+        drawnLegendElements.forEach(function (el) {
+          var tag = el.tagName.toLowerCase();
+          if (tag === "rect") {
+            el.setAttribute("x", parseFloat(el.getAttribute("x") || 0) + dx);
+            el.setAttribute("y", parseFloat(el.getAttribute("y") || 0) + dy);
+          } else if (tag === "circle") {
+            el.setAttribute("cx", parseFloat(el.getAttribute("cx") || 0) + dx);
+            el.setAttribute("cy", parseFloat(el.getAttribute("cy") || 0) + dy);
+          } else if (tag === "g") {
+            var t = el.getAttribute("transform") || "";
+            el.setAttribute(
+              "transform",
+              t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+                return (
+                  "translate(" +
+                  (parseFloat(x) + dx) +
+                  "," +
+                  ((parseFloat(y) || 0) + dy) +
+                  ")"
+                );
+              }),
+            );
+          }
+        });
+      };
+      moveDrawnLegend(shift, shiftY);
+      if (!drawnLegendElements.length || !chart.legend.group) return;
+
+      var legendUpdate = {};
+      // The drawn legend is shifted as if right-aligned. A Highcharts legend
+      // anchored left (x designed for the 485px template width) must follow it,
+      // otherwise both legends drift apart (e.g. 8281, 8285).
+      var legendDx = 0;
+      if (chart.legend.options.align === "left" && shift !== 0) {
+        legendDx = shift;
+        legendUpdate.x = chart.legend.options.x + shift;
+      }
+
+      // Drawn legend titles use fixed y positions; with the current fonts their
+      // second line can run into the first Highcharts legend item (e.g. 8281,
+      // 8285). Move all drawn titles up together until they clear the legend.
+      var legendRect = chart.legend.group.element.getBoundingClientRect();
+      var legendLeft = legendRect.left + legendDx;
+      var legendRight = legendRect.right + legendDx;
+      var titleOverlap = 0;
+      var titleElements = drawnLegendElements.filter(function (el) {
+        return el.classList.contains("pieLegendTitle");
+      });
+      titleElements.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        var overlapsHorizontally = r.right > legendLeft && r.left < legendRight;
+        if (overlapsHorizontally && r.top < legendRect.top) {
+          titleOverlap = Math.max(titleOverlap, r.bottom - legendRect.top + 4);
+        }
+      });
+      if (titleOverlap > 0) {
+        titleElements.forEach(function (el) {
           var t = el.getAttribute("transform") || "";
           el.setAttribute(
             "transform",
-            t.replace(/translate\(([^,)]+)/, function (_, x) {
-              return "translate(" + (parseFloat(x) + shift);
+            t.replace(/translate\(([^,)]+),?\s*([^)]*)\)/, function (_, x, y) {
+              return "translate(" + x + "," + ((parseFloat(y) || 0) - titleOverlap) + ")";
             }),
           );
-        }
+        });
+      }
+      if (shiftY === 0) {
+        if (legendUpdate.x !== undefined) chart.update({ legend: legendUpdate });
+        return;
+      }
+
+      // Mobile: keep the legend block above the credits (source lines), which
+      // may wrap into more lines on narrow screens.
+      var containerTop = chart.container.getBoundingClientRect().top;
+      var blockElements = [chart.legend.group.element].concat(drawnLegendElements);
+      var blockRects = blockElements.map(function (el) {
+        return el.getBoundingClientRect();
+      });
+      var blockBottom =
+        Math.max.apply(null, blockRects.map(function (r) { return r.bottom; })) -
+        containerTop;
+      var creditsTop =
+        chart.credits && chart.credits.element
+          ? chart.credits.element.getBoundingClientRect().top - containerTop
+          : chart.chartHeight;
+      var moveUp = Math.max(0, blockBottom - creditsTop + 5);
+      if (moveUp > 0) {
+        moveDrawnLegend(0, -moveUp);
+        legendUpdate.y = chart.legend.options.y - moveUp;
+      }
+      // Reserve space below the map for the legend block, so the map no longer
+      // extends underneath it.
+      var blockTop =
+        Math.min.apply(null, blockRects.map(function (r) { return r.top; })) -
+        containerTop -
+        moveUp;
+      chart.update({
+        legend: legendUpdate,
+        chart: { marginBottom: chart.chartHeight - blockTop + 10 },
       });
     },
       "loadBase": function () {
@@ -521,7 +615,7 @@
     "text": "Gesamtertrag aus Einkommens- und Vermögenssteuer"
   },
   "subtitle": {
-    "text": "in Franken, Basel-Stadt, 2013 und 2022",
+    "text": "in Franken, Basel-Stadt, 2014 und 2023",
     "align": "left",
     "style": {
       "fontSize": "12px",
@@ -575,7 +669,6 @@
       "textOverflow": "nowrap",
       "whiteSpace": "nowrap"
     },
-    "itemWidth": 140,
     "itemMarginBottom": 5
   },
   "credits": {
@@ -591,7 +684,7 @@
       "x": 10,
       "y": -25
     },
-    "text": "Quelle: Steuerstatistik Basel-Stadt.\u003Cbr\u002F\u003EZuletzt geändert: 27.11.2025"
+    "text": "Quelle: Steuerstatistik Basel-Stadt.\u003Cbr\u002F\u003EZuletzt geändert: 21.12.2026"
   },
   "customFunctions": {
     "optimalAxisLabelDecimals": function (axis, formatString) {

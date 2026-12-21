@@ -4989,51 +4989,51 @@
         ],
         [
           36,
-          75
+          76
         ],
         [
           37,
-          77
+          78
         ],
         [
           38,
-          71
+          72
         ],
         [
           39,
-          65
+          66
         ],
         [
           40,
-          58
+          59
         ],
         [
           41,
-          52
+          53
         ],
         [
           42,
-          48
+          49
         ],
         [
           43,
-          44
-        ],
-        [
-          44,
-          44
-        ],
-        [
-          45,
           45
         ],
         [
+          44,
+          45
+        ],
+        [
+          45,
+          46
+        ],
+        [
           46,
-          36
+          38
         ],
         [
           47,
-          null
+          40
         ],
         [
           48,
@@ -5210,7 +5210,7 @@
         ],
         [
           36,
-          -10
+          -9
         ],
         [
           37,
@@ -5250,11 +5250,11 @@
         ],
         [
           46,
-          -9
+          -8
         ],
         [
           47,
-          null
+          2
         ],
         [
           48,
@@ -5596,7 +5596,7 @@
       "x": 10,
       "y": -25
     },
-    "text": "Quelle: Statistisches Amt Basel-Stadt, Bevölkerungsstatistik.\u003Cbr\u002F\u003EZuletzt geändert: 15.12.2026"
+    "text": "Quelle: Statistisches Amt Basel-Stadt, Bevölkerungsstatistik.\u003Cbr\u002F\u003EZuletzt geändert: 21.12.2026"
   },
   "customFunctions": {
     "optimalAxisLabelDecimals": function (axis, formatString) {

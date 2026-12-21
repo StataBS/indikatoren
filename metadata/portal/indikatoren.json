@@ -5088,8 +5088,8 @@
 		"children": [],
 		"title": "Anzahl Veranlagungen natürlicher Personen",
 		"subtitle": "in Franken, Basel-Stadt",
-		"lesehilfe": "Im Zuge der ordentlichen Veranlagung natürlicher Personen gab es im Steuerjahr 2022 insgesamt fast 119 000 Veranlagungen von ganzjährig in Basel-Stadt wohnhaften Personen. 2013 waren es rund 115 000.",
-		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter.",
+		"lesehilfe": "Im Zuge der ordentlichen Veranlagung natürlicher Personen gab es im Steuerjahr 2023 insgesamt rund 119 000 Veranlagungen von ganzjährig in Basel-Stadt wohnhaften Personen. 2014 waren es 115 000.",
+		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter. Zum Zeitpunkt des Exports der Steuerdaten für statistische Zwecke sind in der Regel mindestens rund 98% der Veranlagungen von natürlichen Personen des Steuerjahres bearbeitet. Veränderungen gegenüber dem Vorjahr können zu einem Teil auch aufgrund des unterschiedlichen Bearbeitungsstandes entstehen.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
 		],
@@ -5114,7 +5114,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-10-10T09:02:31",
+		"aktualisierungsdatum": "2026-12-21T09:34:09",
 		"id": 22357
 	},
 	{
@@ -5126,8 +5126,8 @@
 		"children": [],
 		"title": "Ertrag aus Einkommenssteuer",
 		"subtitle": "in Franken, Basel-Stadt",
-		"lesehilfe": "Die einzelnen Wohnviertel und Gemeinden tragen unterschiedlich zum Steuerertrag des Kantons bei. Dies liegt einerseits an der grösseren Anzahl an Steuerpflichtigen (zum Beispiel Gundeldingen, St. Johann, Riehen), andererseits am höheren durchschnittlichen Ertrag pro Veranlagung (zum Beispiel Bruderholz oder St. Alban). Den höchsten Ertrag aus Einkommenssteuer (einschliesslich Gemeindesteuer) für das Steuerjahr 2022 weist Riehen mit rund 179 Mio. Franken aus. Für den ganzen Kanton beträgt der Wert 1,3 Mrd. Franken, 24% mehr als im Jahr 2013.",
-		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter.",
+		"lesehilfe": "Die einzelnen Wohnviertel und Gemeinden tragen unterschiedlich zum Steuerertrag des Kantons bei. Dies liegt einerseits an der grösseren Anzahl an Steuerpflichtigen (zum Beispiel Gundeldingen, St. Johann, Riehen), andererseits am höheren durchschnittlichen Ertrag pro Veranlagung (zum Beispiel Bruderholz oder St. Alban). Den höchsten Ertrag aus Einkommenssteuer (einschliesslich Gemeindesteuer) für das Steuerjahr 2023 weist Riehen mit rund 159 Mio. Franken aus. Für den ganzen Kanton beträgt der Wert 1,2 Mrd. Franken, 11% mehr als im Jahr 2014.",
+		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter. Zum Zeitpunkt des Exports der Steuerdaten für statistische Zwecke sind in der Regel mindestens rund 98% der Veranlagungen von natürlichen Personen des Steuerjahres bearbeitet. Veränderungen gegenüber dem Vorjahr können zu einem Teil auch aufgrund des unterschiedlichen Bearbeitungsstandes entstehen.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
 		],
@@ -5152,7 +5152,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-10-10T09:02:33",
+		"aktualisierungsdatum": "2026-12-21T09:34:10",
 		"id": 22358
 	},
 	{
@@ -5164,8 +5164,8 @@
 		"children": [],
 		"title": "Ertrag aus Vermögenssteuer",
 		"subtitle": "in Franken, Basel-Stadt",
-		"lesehilfe": "Die einzelnen Wohnviertel und Gemeinden tragen unterschiedlich zum Steuerertrag des Kantons bei. Dies liegt einerseits an der grösseren Anzahl an Steuerpflichtigen (zum Beispiel Gundeldingen, St. Johann, Riehen), andererseits am höheren durchschnittlichen Ertrag pro Veranlagung (zum Beispiel Bruderholz oder St. Alban). Der höchste Wert für die Vermögenssteuer 2022 liegt mit ca. 64 Mio. Franken im Wohnviertel Vorstädte vor. Insgesamt beträgt der Ertrag einschliesslich Gemeindesteuer rund 333 Mio. Franken, ca. 19% mehr als im Jahr 2013.",
-		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter.",
+		"lesehilfe": "Die einzelnen Wohnviertel und Gemeinden tragen unterschiedlich zum Steuerertrag des Kantons bei. Dies liegt einerseits an der grösseren Anzahl an Steuerpflichtigen (zum Beispiel Gundeldingen, St. Johann, Riehen), andererseits am höheren durchschnittlichen Ertrag pro Veranlagung (zum Beispiel Bruderholz oder St. Alban). Der höchste Wert für die Vermögenssteuer 2023 liegt mit ca. 56 Mio. Franken in Riehen vor. Insgesamt beträgt der Ertrag einschliesslich Gemeindesteuer rund 288 Mio. Franken, ca. 6% weniger als im Jahr 2014.",
+		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter. Zum Zeitpunkt des Exports der Steuerdaten für statistische Zwecke sind in der Regel mindestens rund 98% der Veranlagungen von natürlichen Personen des Steuerjahres bearbeitet. Veränderungen gegenüber dem Vorjahr können zu einem Teil auch aufgrund des unterschiedlichen Bearbeitungsstandes entstehen.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
 		],
@@ -5190,7 +5190,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-10-10T09:02:34",
+		"aktualisierungsdatum": "2026-12-21T09:34:11",
 		"id": 22359
 	},
 	{
@@ -5965,7 +5965,7 @@
 		"children": [],
 		"title": "Anzahl Veranlagungen Quellensteuerpflichtige",
 		"subtitle": "",
-		"lesehilfe": "Im Jahr 2023 gab es insgesamt rund 27 600 Veranlagungen von quellensteuerpflichtigen Personen, die in Basel-Stadt wohnten; die meisten in den Wohnvierteln Matthäus und St. Johann mit jeweils über 2 700 Veranlagungen.",
+		"lesehilfe": "Im Jahr 2025 gab es insgesamt rund 30 100 Veranlagungen von quellensteuerpflichtigen Personen, die in Basel-Stadt wohnten; die meisten in den Wohnvierteln Matthäus, Gundeldingen und St. Johann mit jeweils über 3 100 Veranlagungen.",
 		"erlaeuterungen": "Grundlage der Auswertungen sind die Quellensteuerdaten Basel-Stadt. Ausländische Personen ohne Niederlassungsbewilligung mit Wohnsitz im Kanton unterliegen einem Steuerabzug auf Einkommen aus unselbstständiger Erwerbstätigkeit. Daneben gibt es weitere Fälle, wo Quellensteuer entrichtet werden muss (zum Beispiel bei Kapitalabfindungen). Bei Einkommen über 120 000 Franken erfolgt eine nachträgliche ordentliche Veranlagung, wodurch Doppelzählungen entstehen. 2022 betraf dies rund 7 100 Fälle (ca. 6% der 119 000 ordentlichen Veranlagungen), die sowohl in den Auswertungen der ordentlichen Veranlagungen als auch in jenen zur Quellensteuer enthalten sind.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -5991,7 +5991,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-10-10T09:02:37",
+		"aktualisierungsdatum": "2026-12-21T09:34:14",
 		"id": 22421
 	},
 	{
@@ -6003,7 +6003,7 @@
 		"children": [],
 		"title": "Quellensteuerertrag",
 		"subtitle": "",
-		"lesehilfe": "Im Jahr 2023 betrug der Ertrag aus Quellensteuer in Basel-Stadt 546 Mio. Franken, 34% mehr als 2014. Der höchste Ertrag 2023 liegt mit rund 37 Mio. Franken im Wohnviertel St. Alban vor.",
+		"lesehilfe": "Im Jahr 2025 betrug der Ertrag aus Quellensteuer in Basel-Stadt 566 Mio. Franken, 40% mehr als 2016. Von Personen, die im Kanton wohnen, betrug er356 Mio. Franken. Der höchste Ertrag 2025 liegt mit rund 40 Mio. Franken im Wohnviertel Gundeldingen vor.",
 		"erlaeuterungen": "Grundlage der Auswertungen sind die Quellensteuerdaten Basel-Stadt. Ausländische Personen ohne Niederlassungsbewilligung mit Wohnsitz im Kanton unterliegen einem Steuerabzug auf Einkommen aus unselbstständiger Erwerbstätigkeit. Daneben gibt es weitere Fälle, wo Quellensteuer entrichtet werden muss (zum Beispiel bei Kapitalabfindungen). Bei Einkommen über 120 000 Franken erfolgt eine nachträgliche ordentliche Veranlagung, wodurch Doppelzählungen entstehen. 2022 betraf dies rund 7 100 Fälle (ca. 6% der 119 000 ordentlichen Veranlagungen), die sowohl in den Auswertungen der ordentlichen Veranlagungen als auch in jenen zur Quellensteuer enthalten sind. Die Quellensteuerauswertungen beinhalten auch den Anteil, der an den Bund fliesst, im Steuerjahr 2023 rund 110 Mio. Franken.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -6029,7 +6029,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-10-10T09:02:38",
+		"aktualisierungsdatum": "2026-12-21T09:34:15",
 		"id": 22422
 	},
 	{
@@ -6041,7 +6041,7 @@
 		"children": [],
 		"title": "Anzahl Veranlagungen juristischer Personen",
 		"subtitle": "",
-		"lesehilfe": "Die Anzahl der Veranlagungen von juristischen Personen hat im Zehnjahresvergleich um 18% zugenommen. 2021 gab es rund 12 700.",
+		"lesehilfe": "Die Anzahl der Veranlagungen von juristischen Personen hat im Zehnjahresvergleich um 20% zugenommen. 2022 gab es rund 13 000.",
 		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von juristischen Personen.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -6067,7 +6067,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-10-10T09:02:40",
+		"aktualisierungsdatum": "2026-12-21T09:34:17",
 		"id": 22423
 	},
 	{
@@ -6079,7 +6079,7 @@
 		"children": [],
 		"title": "Anzahl Steuerbetreibungen",
 		"subtitle": "",
-		"lesehilfe": "Für das Steuerjahr 2020 wurden rund 5 400 Betreibungen eingeleitet. Der durchschnittliche Betreibungsbetrag lag bei 4 600 Franken. In den letzten zehn Jahren ging die Zahl der Steuerbetreibungen um 23% zurück.",
+		"lesehilfe": "Für das Steuerjahr 2021 wurden rund 5 700 Betreibungen eingeleitet. Der durchschnittliche Betreibungsbetrag lag bei 4 600 Franken. In den letzten zehn Jahren ist die Zahl der Steuerbetreibungen insgesamt zurückgegangen.",
 		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -6105,7 +6105,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-10-10T09:02:46",
+		"aktualisierungsdatum": "2026-12-21T09:34:21",
 		"id": 22424
 	},
 	{
@@ -6117,7 +6117,7 @@
 		"children": [],
 		"title": "Anzahl Steuererlasse",
 		"subtitle": "",
-		"lesehilfe": "Die Zahl der Steuererlasse ging kontinuierlich zurück. Im Steuerjahr 2020 gab es 534 Steuererlasse, der durchschnittliche Erlassbetrag lag bei 2 700 Franken.",
+		"lesehilfe": "Die Zahl der Steuererlasse ging kontinuierlich zurück. Im Steuerjahr 2021 gab es 461 Steuererlasse, der durchschnittliche Erlassbetrag lag bei 2 900 Franken.",
 		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -6143,7 +6143,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-10-10T09:02:47",
+		"aktualisierungsdatum": "2026-12-21T09:34:22",
 		"id": 22425
 	},
 	{
@@ -26084,7 +26084,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-07T08:44:25",
+		"aktualisierungsdatum": "2026-12-21T09:33:57",
 		"id": 6896
 	},
 	{
@@ -26098,7 +26098,7 @@
 		],
 		"title": "Entwicklung des Ertrags aus Steuern",
 		"subtitle": "in Franken, Basel-Stadt",
-		"lesehilfe": "Grössere Schwankungen liegen vor allem bei der Gewinnsteuer der juristischen Personen vor, zwischen 2013 und 2021 ist dieser Wert nominal um rund 12% gesunken. Bei den natürlichen Personen ist der Ertrag aus Einkommenssteuer von 2013 bis 2022 um 24% gestiegen, der Ertrag aus Vermögenssteuer um 19%. Der Ertrag aus Quellenbesteuerung (2024) stieg seit 2015 im Zehnjahresvergleich um 34%.",
+		"lesehilfe": "Grössere Schwankungen liegen vor allem bei der Gewinnsteuer der juristischen Personen vor, zwischen 2014 und 2022 ist dieser Wert nominal um 19% gestiegen. Bei den natürlichen Personen ist der Ertrag aus Einkommenssteuer von 2014 bis 2023 um 11% gestiegen, der Ertrag aus Vermögenssteuer ist um rund 8% gesunken. Der Ertrag aus Quellenbesteuerung (2024) stieg seit 2015 im Zehnjahresvergleich um 34%.",
 		"erlaeuterungen": "Bei der Steuerstatistik Basel-Stadt liegen Veranlagungsdaten zugrunde, die auf ein bestimmtes Steuerjahr bezogen sind – unabhängig davon, in welchem Jahr die Steuer verbucht oder bezahlt worden ist. Zum Zeitpunkt des Exports der Steuerdaten für statistische Zwecke sind in der Regel mindestens rund 98% der Veranlagungen von natürlichen Personen des Steuerjahres bearbeitet. Veränderungen gegenüber dem Vorjahr können zu einem Teil auch aufgrund des unterschiedlichen Bearbeitungsstandes entstehen. Das jeweils neuste zur Verfügung stehende Jahr unterscheidet sich je nach Steuerart.",
 		"quellenangabe": [
 			"Jahresbericht des Kantons Basel-Stadt"
@@ -26124,7 +26124,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-11-28T11:26:56",
+		"aktualisierungsdatum": "2026-12-21T09:33:58",
 		"id": 6897
 	},
 	{
@@ -26137,8 +26137,8 @@
 			9317
 		],
 		"title": "Veranlagungen natürlicher Personen",
-		"subtitle": "Basel-Stadt, 2022",
-		"lesehilfe": "Im Jahr 2022 gibt es insgesamt 118 596 Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen und wohnhaften Personen. Nicht berücksichtigt sind Veranlagungen von Auswärtigen (insgesamt rund 8 500 Veranlagungen) und von Unterjährigen (ca. 4 800 Veranlagungen). Nach Tarif betrachtet stammen rund 81 000 Veranlagungen von Alleinstehenden, 31 000 von Verheirateten und ca. 7 000 von Alleinstehenden mit Kind oder einer anderen unterstützten Person.",
+		"subtitle": "Basel-Stadt, 2023",
+		"lesehilfe": "Im Jahr 2023 gibt es insgesamt 119 012 Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen und wohnhaften Personen. Nicht berücksichtigt sind Veranlagungen von Auswärtigen (insgesamt rund 8 400 Veranlagungen) und von Unterjährigen (ca. 4 700 Veranlagungen). Nach Tarif betrachtet stammen rund 81 000 Veranlagungen von Alleinstehenden, 31 000 von Verheirateten und ca. 7 000 von Alleinstehenden mit Kind oder einer anderen unterstützten Person.",
 		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter. Zum Zeitpunkt des Exports der Steuerdaten für statistische Zwecke sind in der Regel mindestens rund 98% der Veranlagungen von natürlichen Personen des Steuerjahres bearbeitet. Veränderungen gegenüber dem Vorjahr können zu einem Teil auch aufgrund des unterschiedlichen Bearbeitungsstandes entstehen.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -26164,7 +26164,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-11-27T12:26:53",
+		"aktualisierungsdatum": "2026-12-21T09:33:59",
 		"id": 6898
 	},
 	{
@@ -26177,8 +26177,8 @@
 			9318
 		],
 		"title": "Summe von Reineinkommen, -vermögen und Steuerertrag",
-		"subtitle": "indexiert (2013 = 100), Basel-Stadt",
-		"lesehilfe": "Die grössten Schwankungen seit 2013 zeigt das Reinvermögen, das seitdem nominal um rund 25% gewachsen ist. Das Reineinkommen stieg um rund 18%. Der Ertrag aus Einkommens- und Vermögenssteuer lag 2022 um ca. 23% über dem Wert von 2013. Der in manchen Jahren grössere Anstieg des Reinvermögens liegt unter anderem am steigenden Wert von Kapitalanlagen bzw. Wertschriften. Ein weiterer Grund für die Schwankungen kann auch der Bearbeitungsstand der Veranlagungen sein (siehe Erläuterungen und methodische Hinweise).",
+		"subtitle": "indexiert (2014 = 100), Basel-Stadt",
+		"lesehilfe": "Die grössten Schwankungen zeigt das Reinvermögen. 2023 liegt der Wert um rund 3% über jenem von 2014. Das Reineinkommen stieg um rund 12%. Der Ertrag aus Einkommens- und Vermögenssteuer lag 2023 um ca. 7% über dem Wert von 2014. Der in manchen Jahren grössere Anstieg des Reinvermögens liegt unter anderem am steigenden Wert von Kapitalanlagen bzw. Wertschriften. Ein weiterer Grund für die Schwankungen kann auch der Bearbeitungsstand der Veranlagungen sein (siehe Erläuterungen und methodische Hinweise).",
 		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter. Zum Zeitpunkt des Exports der Steuerdaten für statistische Zwecke sind in der Regel mindestens rund 98% der Veranlagungen von natürlichen Personen des Steuerjahres bearbeitet. Veränderungen gegenüber dem Vorjahr können zu einem Teil auch aufgrund des unterschiedlichen Bearbeitungsstandes entstehen.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -26204,7 +26204,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-11-28T11:26:58",
+		"aktualisierungsdatum": "2026-12-21T09:34:04",
 		"id": 6899
 	},
 	{
@@ -26217,8 +26217,8 @@
 			9320
 		],
 		"title": "Mittelwert des Reineinkommens",
-		"subtitle": "in Franken, Basel-Stadt, 2013 und 2022",
-		"lesehilfe": "In den meisten Wohnvierteln ist ein Anstieg des Mittelwertes pro Veranlagung im Vergleich zum Steuerjahr 2013 zu verzeichnen. Am relativ stärksten fällt er im Wohnviertel Vorstädte und in der Gemeinde Bettingen aus, mit jeweils über 50%. Der Mittelwert des Reineinkommens aller Veranlagungen im Kanton stieg um rund 14%.",
+		"subtitle": "in Franken, Basel-Stadt, 2014 und 2023",
+		"lesehilfe": "In den meisten Wohnvierteln ist ein Anstieg des Mittelwertes pro Veranlagung im Vergleich zum Steuerjahr 2014 zu verzeichnen. Am relativ stärksten fällt er im Wohnviertel Vorstädte und in der Gemeinde Bettingen aus, mit rund 40 bzw. 51%. Der Mittelwert des Reineinkommens aller Veranlagungen im Kanton stieg um rund 9%.",
 		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter. Zum Zeitpunkt des Exports der Steuerdaten für statistische Zwecke sind in der Regel mindestens rund 98% der Veranlagungen von natürlichen Personen des Steuerjahres bearbeitet. Veränderungen gegenüber einem anderen Jahr können zu einem Teil auch aufgrund des unterschiedlichen Bearbeitungsstandes entstehen.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -26244,7 +26244,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-11-27T12:27:01",
+		"aktualisierungsdatum": "2026-12-21T09:34:05",
 		"id": 6901
 	},
 	{
@@ -26257,8 +26257,8 @@
 			9321
 		],
 		"title": "Median des Reineinkommens",
-		"subtitle": "in Franken, Basel-Stadt, 2013 und 2022",
-		"lesehilfe": "Der Median des Reineinkommens pro Veranlagung ist zwischen 2013 und 2022 in fast allen Wohnvierteln gestiegen. Den stärksten relativen Zuwachs gibt es im Wohnviertel Rosental (+20,3%). Den grössten Rückgang verzeichnet das Wohnviertel Kleinhüningen (-2,5%). Der Median des Reineinkommens aller Veranlagungen im gesamten Kanton stieg um 6,0%.",
+		"subtitle": "in Franken, Basel-Stadt, 2014 und 2023",
+		"lesehilfe": "Der Median des Reineinkommens pro Veranlagung ist zwischen 2014 und 2023 in fast allen Wohnvierteln gestiegen. Den stärksten relativen Zuwachs gibt es im Wohnviertel Rosental (+17,9%). Den grössten Rückgang verzeichnet das Wohnviertel Kleinhüningen (-7,0%). Der Median des Reineinkommens aller Veranlagungen im gesamten Kanton stieg um 5,4%.",
 		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter. Zum Zeitpunkt des Exports der Steuerdaten für statistische Zwecke sind in der Regel mindestens rund 98% der Veranlagungen von natürlichen Personen des Steuerjahres bearbeitet. Veränderungen gegenüber einem anderen Jahr können zu einem Teil auch aufgrund des unterschiedlichen Bearbeitungsstandes entstehen.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -26284,7 +26284,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-11-27T12:27:02",
+		"aktualisierungsdatum": "2026-12-21T09:34:06",
 		"id": 6902
 	},
 	{
@@ -26297,9 +26297,9 @@
 			9323
 		],
 		"title": "Mittelwert des Reinvermögens",
-		"subtitle": "in Franken, Basel-Stadt, 2013 und 2022",
-		"lesehilfe": "Den höchsten Mittelwert des Reinvermögens pro Veranlagung weist im Jahr 2022 mit ca. 3,4 Mio. Franken das Wohnviertel Vorstädte auf, gefolgt von der Gemeinde Bettingen mit rund 2,8 Mio. Franken. 2013 lag der höchste Wert im Wohnviertel Bruderholz vor.",
-		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter.",
+		"subtitle": "in Franken, Basel-Stadt, 2014 und 2023",
+		"lesehilfe": "Den höchsten Mittelwert des Reinvermögens pro Veranlagung weist im Jahr 2023 mit fast 3,0 Mio. Franken das Wohnviertel Vorstädte auf, gefolgt von der Gemeinde Bettingen mit 2,4 Mio. Franken. 2014 lag der höchste Wert im Wohnviertel Bruderholz vor.",
+		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter. Zum Zeitpunkt des Exports der Steuerdaten für statistische Zwecke sind in der Regel mindestens rund 98% der Veranlagungen von natürlichen Personen des Steuerjahres bearbeitet. Veränderungen gegenüber dem Vorjahr können zu einem Teil auch aufgrund des unterschiedlichen Bearbeitungsstandes entstehen.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
 		],
@@ -26324,7 +26324,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-10-10T09:02:29",
+		"aktualisierungsdatum": "2026-12-21T09:34:07",
 		"id": 6904
 	},
 	{
@@ -26339,9 +26339,9 @@
 			9324
 		],
 		"title": "Median des Reinvermögens",
-		"subtitle": "in Franken, Basel-Stadt, 2013 und 2022",
-		"lesehilfe": "Der höchste Median des Reinvermögens 2022 wird mit rund 83 100 Franken in der Einwohnergemeinde Bettingen verzeichnet. Auch 2013 wurde der höchste Wert dort registriert.",
-		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter.",
+		"subtitle": "in Franken, Basel-Stadt, 2014 und 2023",
+		"lesehilfe": "Der höchste Median des Reinvermögens 2023 wird mit rund 108 000 Franken in der Einwohnergemeinde Bettingen verzeichnet. Auch 2014 wurde dort der höchste Wert registriert.",
+		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter. Zum Zeitpunkt des Exports der Steuerdaten für statistische Zwecke sind in der Regel mindestens rund 98% der Veranlagungen von natürlichen Personen des Steuerjahres bearbeitet. Veränderungen gegenüber dem Vorjahr können zu einem Teil auch aufgrund des unterschiedlichen Bearbeitungsstandes entstehen.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
 		],
@@ -26366,7 +26366,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-10-10T09:02:30",
+		"aktualisierungsdatum": "2026-12-21T09:34:08",
 		"id": 6905
 	},
 	{
@@ -26379,8 +26379,8 @@
 			9326
 		],
 		"title": "Veranlagungen und Summe Einkommenssteuer nach Stufen des steuerbaren Einkommens",
-		"subtitle": "in Franken, Basel-Stadt, 2022",
-		"lesehilfe": "Bei rund 28 300 aller Veranlagungen (ca. 24%) im Steuerjahr 2022 beträgt das steuerbare Einkommen 0 Franken, somit muss keine Einkommenssteuer bezahlt werden. Von Veranlagungen mit einem steuerbaren Einkommen von 200 000 Franken und mehr (ca. 4 400 oder rund 4% aller Veranlagungen) stammt ein Einkommenssteuerertrag von rund 465 Mio. Franken (ca. 35% des Einkommenssteuertrags).",
+		"subtitle": "in Franken, Basel-Stadt, 2023",
+		"lesehilfe": "Bei rund 31 400 aller Veranlagungen (ca. 26%) im Steuerjahr 2023 beträgt das steuerbare Einkommen 0 Franken, somit muss keine Einkommenssteuer bezahlt werden. Von Veranlagungen mit einem steuerbaren Einkommen von 200 000 Franken und mehr (ca. 4 400 oder rund 4% aller Veranlagungen) stammt ein Einkommenssteuerertrag von rund 403 Mio. Franken (ca. 33% des Einkommenssteuertrags).",
 		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter. Zum Zeitpunkt des Exports der Steuerdaten für statistische Zwecke sind in der Regel mindestens rund 98% der Veranlagungen von natürlichen Personen des Steuerjahres bearbeitet. Veränderungen gegenüber dem Vorjahr können zu einem Teil auch aufgrund des unterschiedlichen Bearbeitungsstandes entstehen.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -26406,7 +26406,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-11-27T12:26:55",
+		"aktualisierungsdatum": "2026-12-21T09:34:01",
 		"id": 6907
 	},
 	{
@@ -26419,8 +26419,8 @@
 			9327
 		],
 		"title": "Veranlagungen und Summe Vermögenssteuer nach Stufen des steuerbaren Vermögens",
-		"subtitle": "in Franken, Basel-Stadt, 2022",
-		"lesehilfe": "Bei der Vermögenssteuer sind die Anteile der Vermögensklassen weniger gleichmässig verteilt als bei der Einkommenssteuer. Bei rund 82 700 aller Veranlagungen (rund 70%) im Steuerjahr 2022 beträgt das steuerbare Vermögen 0 Franken, somit muss keine Vermögenssteuer bezahlt werden. Bei rund 3 300 Veranlagungen (ca. 3%) mit einem steuerbaren Vermögen von 2 Mio. Franken und mehr beträgt die Vermögenssteuer insgesamt rund 275 Mio. Franken (82% des gesamten Vermögenssteuerertrags).",
+		"subtitle": "in Franken, Basel-Stadt, 2023",
+		"lesehilfe": "Bei der Vermögenssteuer sind die Anteile der Vermögensklassen weniger gleichmässig verteilt als bei der Einkommenssteuer. Im Steuerjahr 2023 beträgt bei rund 80 800 aller Veranlagungen (ca. 68%) das steuerbare Vermögen 0 Franken, somit muss keine Vermögenssteuer bezahlt werden. Bei rund 3 400 Veranlagungen (ca. 3%) mit einem steuerbaren Vermögen von 2 Mio. Franken und mehr beträgt die Vermögenssteuer insgesamt rund 227 Mio. Franken (79% des gesamten Vermögenssteuerertrags).",
 		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter. Zum Zeitpunkt des Exports der Steuerdaten für statistische Zwecke sind in der Regel mindestens rund 98% der Veranlagungen von natürlichen Personen des Steuerjahres bearbeitet. Veränderungen gegenüber dem Vorjahr können zu einem Teil auch aufgrund des unterschiedlichen Bearbeitungsstandes entstehen.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -26446,7 +26446,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-11-27T12:26:56",
+		"aktualisierungsdatum": "2026-12-21T09:34:02",
 		"id": 6908
 	},
 	{
@@ -26459,8 +26459,8 @@
 			9328
 		],
 		"title": "Gesamtertrag aus Einkommens- und Vermögenssteuer",
-		"subtitle": "in Franken, Basel-Stadt, 2013 und 2022",
-		"lesehilfe": "Den höchsten Ertrag aus Einkommens- und Vermögenssteuer 2022 verzeichnet die Gemeinde Riehen mit rund 238 Mio. Franken (ca. +27% gegenüber 2013), gefolgt vom Wohnviertel Bruderholz mit ca. 170 Mio. Franken (ca. -13%). Den kleinsten Ertrag steuert Kleinhüningen mit rund 8 Mio. Franken bei (ca. -8%). Im Jahr 2022 beträgt der Wert für den gesamten Kanton rund 1,7 Mrd. Franken, ca. 23% mehr als 2013.",
+		"subtitle": "in Franken, Basel-Stadt, 2014 und 2023",
+		"lesehilfe": "Den höchsten Ertrag aus Einkommens- und Vermögenssteuer 2023 verzeichnet die Gemeinde Riehen mit rund 215 Mio. Franken (ca. +11% gegenüber 2014). Den kleinsten Ertrag steuert Kleinhüningen mit rund 7 Mio. Franken bei (-10%). Im Jahr 2023 beträgt der Wert für den gesamten Kanton rund 1,7 Mrd. Franken, rund 18% mehr als 2014.",
 		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von ganzjährig in Basel-Stadt steuerpflichtigen Personen; ohne Auswärtige und ohne Wochenaufenthalter. Zum Zeitpunkt des Exports der Steuerdaten für statistische Zwecke sind in der Regel mindestens rund 98% der Veranlagungen von natürlichen Personen des Steuerjahres bearbeitet. Veränderungen gegenüber einem anderen Jahr können zu einem Teil auch aufgrund des unterschiedlichen Bearbeitungsstandes entstehen.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -26486,7 +26486,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-11-27T12:26:58",
+		"aktualisierungsdatum": "2026-12-21T09:34:03",
 		"id": 6909
 	},
 	{
@@ -26500,7 +26500,7 @@
 		],
 		"title": "Summe des Ertrags aus Einkommens- und Vermögenssteuer von Zugezogenen und Weggezogenen",
 		"subtitle": "in Franken, Basel-Stadt",
-		"lesehilfe": "Für jedes betrachtete Jahr liegt ein positiver Saldo des Steuerertrags von Zuzügern und Wegzügern vor. 2022 beträgt er 1,4 Mio. Franken. Bei der Einkommenssteuer ergibt sich ein Plus von rund 1,4 Mio. Franken, bei der Vermögenssteuer ein Plus von 90 000 Franken. Von Zuzügern liegen für das Steuerjahr 2022 rund 4 800 Veranlagungen vor, von Wegzügern des Vorjahres 4 600 Veranlagungen.",
+		"lesehilfe": "Bis zum Jahr 2022  liegt für jedes betrachtete Jahr ein positiver Saldo des Steuerertrags von Zuzügern und Wegzügern vor. 2023 ergibt sich ein negativer Saldo von 0,9 Mio. Franken. Bei der Einkommenssteuer ergibt sich ein Plus von rund 0,1 Mio. Franken, bei der Vermögenssteuer ein Minus von rund 1,0 Mio. Franken. Von Zuzügern liegen für das Steuerjahr 2023 rund 4 600 Veranlagungen vor, von Wegzügern des Vorjahres 4 200 Veranlagungen.",
 		"erlaeuterungen": "Die Untersuchung des Wanderungseffekts folgt einer eigenen Methodik. Sie wird dadurch erschwert, dass seit der Steuerharmonisierung 2002 der Wohnsitz am 31. Dezember für die Steuerpflicht entscheidend ist. Für Wegzüger liegen daher keine Daten zum Wegzugsjahr vor, sondern nur jene des Vorjahres. Bei Zugezogenen und ganzjährig Niedergelassenen wurden hingegen die Daten des jeweiligen Steuerjahres verwendet. Für einen Zuzug gilt der Zeitpunkt, wenn eine Niederlassungbewilligung erteilt wird, da ausländische Personen ohne Niederlassungsbewilligung meist quellenbesteuert werden. Quellensteuerpflichtige werden nur berücksichtigt, wenn sie nachträglich ordentlich veranlagt werden, etwa bei Einkommen über 120 000 Franken.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -26526,7 +26526,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-12-04T08:36:29",
+		"aktualisierungsdatum": "2026-12-21T09:34:13",
 		"id": 6910
 	},
 	{
@@ -26539,8 +26539,8 @@
 			9331
 		],
 		"title": "Quellensteuerertrag nach Status",
-		"subtitle": "in Franken, Basel-Stadt, 2014 und 2023",
-		"lesehilfe": "Die bedeutendsten Erträge aus Quellenbesteuerung stammen aus Erwerbseinkommen (ohne Grenzgänger); 2023 sind dies rund 397 Mio. Franken. Dies entspricht einem Anstieg von ca. 53% gegenüber 2014. Der Ertrag der Grenzgänger aus Deutschland u. a. (einschliesslich einige wenige aus anderen Staaten) beträgt 2023 insgesamt 87 Mio. Franken. Die meisten Grenzgänger aus Frankreich zahlen keine direkte Quellensteuer in Basel-Stadt. Für sie gibt es einen sog. Fiskalausgleich, den es aus Frankreich für sie gibt. Insgesamt beträgt der Quellensteuerertrag 2023 rund 546 Mio. Franken und liegt damit ähnlich hoch wie im Jahr zuvor. Gegenüber 2014 ist er um 43% gestiegen.",
+		"subtitle": "in Franken, Basel-Stadt, 2016 und 2025",
+		"lesehilfe": "Die bedeutendsten Erträge aus Quellenbesteuerung stammen aus Erwerbseinkommen (ohne Grenzgänger); 2025 sind dies rund 400 Mio. Franken. Dies entspricht einem Anstieg von ca. 43% gegenüber 2014. Der Ertrag der Grenzgänger aus Deutschland u. a. (einschliesslich einige wenige aus anderen Staaten) beträgt 2025 insgesamt 95 Mio. Franken. Die meisten Grenzgänger aus Frankreich zahlen keine direkte Quellensteuer in Basel-Stadt. Für sie gibt es einen sog. Fiskalausgleich aus Frankreich. Insgesamt beträgt der Quellensteuerertrag 2025 rund 566 Mio. Franken und liegt damit um ca. 4% höher als im Jahr zuvor. Gegenüber 2016 ist er um 40% gestiegen.",
 		"erlaeuterungen": "Grundlage der Auswertungen sind die Quellensteuerdaten Basel-Stadt. Ausländische Personen ohne Niederlassungsbewilligung mit Wohnsitz im Kanton unterliegen einem Steuerabzug auf Einkommen aus unselbstständiger Erwerbstätigkeit. Daneben gibt es weitere Fälle, wo Quellensteuer entrichtet werden muss (zum Beispiel bei Kapitalabfindungen). Bei Einkommen über 120 000 Franken erfolgt eine nachträgliche ordentliche Veranlagung, wodurch Doppelzählungen entstehen. 2022 betraf dies rund 7 100 Fälle (ca. 6% der 119 000 ordentlichen Veranlagungen), die sowohl in den Auswertungen der ordentlichen Veranlagungen als auch in jenen zur Quellensteuer enthalten sind. Die Quellensteuerauswertungen beinhalten auch den Anteil, der an den Bund fliesst, im Steuerjahr 2023 rund 110 Mio. Franken.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -26566,7 +26566,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-10-10T09:02:39",
+		"aktualisierungsdatum": "2026-12-21T09:34:16",
 		"id": 6912
 	},
 	{
@@ -28904,7 +28904,7 @@
 		],
 		"title": "Gewinn-, Kapital- und Grundstücksteuer",
 		"subtitle": "in Franken, Basel-Stadt",
-		"lesehilfe": "Der Steuerertrag aus Gewinn-, Kapital- und Grundstücksteuer beträgt 2021 bei den rund 12 700 Veranlagungen zusammen 623 Mio. Franken. Die bedeutendste Steuerart, die Gewinnsteuer, trägt 503  Mio. dazu bei. Die Kapitalsteuer beträgt  rund 91 Mio. Franken, die Grundstücksteuer 29 Mio. Franken.",
+		"lesehilfe": "Der Steuerertrag aus Gewinn-, Kapital- und Grundstücksteuer beträgt 2022 bei den rund 13 000 Veranlagungen zusammen 770 Mio. Franken, 11% mehr als im Jahr 2013. Die bedeutendste Steuerart, die Gewinnsteuer, trägt 646  Mio. dazu bei. Die Kapitalsteuer beträgt  rund 95 Mio. Franken, die Grundstücksteuer 30 Mio. Franken.",
 		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von juristischen Personen.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -28930,7 +28930,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-10-10T09:02:42",
+		"aktualisierungsdatum": "2026-12-21T09:34:18",
 		"id": 6981
 	},
 	{
@@ -28943,8 +28943,8 @@
 			9334
 		],
 		"title": "Steuerertrag juristischer Personen nach Stufen der Gesamtsteuer",
-		"subtitle": "in Franken, Basel-Stadt, 2021",
-		"lesehilfe": "Im Jahr 2021 gibt es insgesamt rund 12 700 Veranlagungen von juristischen Personen im Kanton Basel-Stadt. Rund 1 100 (9%) von ihnen müssen keine Gewinn-, Kapital- oder Grundstücksteuer bezahlen. Bei der grossen Mehrheit (rund 9 100 Veranlagungen bzw. 71%) liegt der Steuerbetrag zwischen 1 und 4 999 Franken. Ihr Ertrag beläuft sich insgesamt auf 6,5 Mio. Franken. In der obersten Kategorie – mit einem Steuerbetrag von über 1 Mio. Franken pro Veranlagung – gibt es 50 Veranlagungen. Ihr Ertrag beträgt rund 623 Mio. Franken (81% des gesamten Steuerertrags der juristischen Personen).",
+		"subtitle": "in Franken, Basel-Stadt, 2022",
+		"lesehilfe": "Im Jahr 2022 gibt es insgesamt rund 13 000 Veranlagungen von juristischen Personen im Kanton Basel-Stadt. 1 100 (9%) von ihnen müssen keine Gewinn-, Kapital- oder Grundstücksteuer bezahlen. Bei der grossen Mehrheit (9 200 Veranlagungen bzw. 71%) liegt der Steuerbetrag zwischen 1 und 4 999 Franken. Ihr Ertrag beläuft sich insgesamt auf 6,7 Mio. Franken. In der obersten Kategorie – mit einem Steuerbetrag von über 1 Mio. Franken pro Veranlagung – gibt es 50 Veranlagungen. Ihr Ertrag beträgt 643 Mio. Franken (83% des gesamten Steuerertrags der juristischen Personen).",
 		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von juristischen Personen.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -28970,7 +28970,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-10-10T09:02:43",
+		"aktualisierungsdatum": "2026-12-21T09:34:19",
 		"id": 6982
 	},
 	{
@@ -28983,8 +28983,8 @@
 			9335
 		],
 		"title": "Steuerertrag juristischer Personen nach Stufen des steuersatzbestimmenden Gewinns",
-		"subtitle": "in Franken, Basel-Stadt, 2021",
-		"lesehilfe": "Mehr als die Hälfte (rund 55%) der juristischen Personen weist 2021 einen steuersatzbestimmenden Gewinn von 0 Franken auf. Juristische Personen, die keine Gewinnsteuer entrichten müssen, zahlen in der Regel als Alternativsteuer die Grundstücksteuer. Von dieser Gruppe stammen insgesamt 27 Mio. Franken, dies sind 4% des Gesamtertrags. Am anderen Ende tragen insgesamt 682 Veranlagungen von juristischen Personen (5%) mit einem satzbestimmenden Gewinn von über 1 Mio. Franken einen Steuerbetrag von zusammen 564 Mio. Franken bei (90% der gesamten Steuer der juristischen Personen).",
+		"subtitle": "in Franken, Basel-Stadt, 2022",
+		"lesehilfe": "Mehr als die Hälfte (rund 56%) der juristischen Personen weist 2022 einen steuersatzbestimmenden Gewinn von 0 Franken auf. Juristische Personen, die keine Gewinnsteuer entrichten müssen, zahlen in der Regel als Alternativsteuer die Grundstücksteuer. Von dieser Gruppe stammen insgesamt 34 Mio. Franken, dies sind 4% des Gesamtertrags. Am anderen Ende tragen insgesamt rund 700 Veranlagungen von juristischen Personen (6% von allen) mit einem satzbestimmenden Gewinn von über 1 Mio. Franken einen Steuerbetrag von zusammen 703 Mio. Franken bei (91% der gesamten Steuer der juristischen Personen).",
 		"erlaeuterungen": "Grundlage der Auswertungen sind die Veranlagungen von juristischen Personen.",
 		"quellenangabe": [
 			"Steuerstatistik Basel-Stadt"
@@ -29010,7 +29010,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-10-10T09:02:44",
+		"aktualisierungsdatum": "2026-12-21T09:34:20",
 		"id": 6983
 	},
 	{
@@ -38589,7 +38589,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-15T10:57:25",
+		"aktualisierungsdatum": "2026-12-21T09:33:54",
 		"id": 8995
 	},
 	{
@@ -38760,7 +38760,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-15T10:57:26",
+		"aktualisierungsdatum": "2026-12-21T09:33:55",
 		"id": 9022
 	},
 	{
@@ -38798,7 +38798,7 @@
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-15T10:57:27",
+		"aktualisierungsdatum": "2026-12-21T09:33:56",
 		"id": 9023
 	},
 	{
