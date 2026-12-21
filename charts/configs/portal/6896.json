@@ -47,7 +47,7 @@
         ]
       ],
       "pointStart": 0,
-      "name": "Übriges",
+      "name": "Einkommens- und Vermögenssteuern (NP)",
       "turboThreshold": 0
     },
     {
@@ -97,7 +97,7 @@
         ]
       ],
       "pointStart": 0,
-      "name": "Finanzertrag",
+      "name": "Gewinn- und Kapitalsteuern (JP)",
       "turboThreshold": 0
     },
     {
@@ -147,7 +147,7 @@
         ]
       ],
       "pointStart": 0,
-      "name": "Transferertrag",
+      "name": "Entgelte",
       "turboThreshold": 0
     },
     {
@@ -197,7 +197,7 @@
         ]
       ],
       "pointStart": 0,
-      "name": "Entgelte",
+      "name": "Transferertrag",
       "turboThreshold": 0
     },
     {
@@ -247,7 +247,7 @@
         ]
       ],
       "pointStart": 0,
-      "name": "Gewinn- und Kapitalsteuern (JP)",
+      "name": "Finanzertrag",
       "turboThreshold": 0
     },
     {
@@ -297,7 +297,7 @@
         ]
       ],
       "pointStart": 0,
-      "name": "Einkommens- und Vermögenssteuern (NP)",
+      "name": "Übriges",
       "turboThreshold": 0
     },
     {
