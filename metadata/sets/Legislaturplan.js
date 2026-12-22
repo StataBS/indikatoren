@@ -470,7 +470,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-12-16T01:01:18",
+		"aktualisierungsdatum": "2026-12-22T03:10:33",
 		"id": 6150
 	},
 	{
