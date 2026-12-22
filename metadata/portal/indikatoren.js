@@ -26086,7 +26086,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-21T09:33:57",
+		"aktualisierungsdatum": "2026-12-21T11:40:32",
 		"id": 6896
 	},
 	{
@@ -26100,7 +26100,7 @@ var indikatoren = [
 		],
 		"title": "Entwicklung des Ertrags aus Steuern",
 		"subtitle": "in Franken, Basel-Stadt",
-		"lesehilfe": "Grössere Schwankungen liegen vor allem bei der Gewinnsteuer der juristischen Personen vor, zwischen 2014 und 2022 ist dieser Wert nominal um 19% gestiegen. Bei den natürlichen Personen ist der Ertrag aus Einkommenssteuer von 2014 bis 2023 um 11% gestiegen, der Ertrag aus Vermögenssteuer ist um rund 8% gesunken. Der Ertrag aus Quellenbesteuerung (2024) stieg seit 2015 im Zehnjahresvergleich um 34%.",
+		"lesehilfe": "Grössere Schwankungen liegen vor allem bei der Gewinnsteuer der juristischen Personen vor, zwischen 2014 und 2022 ist dieser Wert nominal um 19% gestiegen. Bei den natürlichen Personen ist der Ertrag aus Einkommenssteuer von 2014 bis 2023 um 11% gestiegen, der Ertrag aus Vermögenssteuer ist um rund 8% gesunken. Der Ertrag aus Quellenbesteuerung (2025) stieg seit 2016  im Zehnjahresvergleich um 40%.",
 		"erlaeuterungen": "Bei der Steuerstatistik Basel-Stadt liegen Veranlagungsdaten zugrunde, die auf ein bestimmtes Steuerjahr bezogen sind – unabhängig davon, in welchem Jahr die Steuer verbucht oder bezahlt worden ist. Zum Zeitpunkt des Exports der Steuerdaten für statistische Zwecke sind in der Regel mindestens rund 98% der Veranlagungen von natürlichen Personen des Steuerjahres bearbeitet. Veränderungen gegenüber dem Vorjahr können zu einem Teil auch aufgrund des unterschiedlichen Bearbeitungsstandes entstehen. Das jeweils neuste zur Verfügung stehende Jahr unterscheidet sich je nach Steuerart.",
 		"quellenangabe": [
 			"Jahresbericht des Kantons Basel-Stadt"
@@ -26126,7 +26126,7 @@ var indikatoren = [
 		"printformat": "",
 		"visibleInPortal": true,
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2026-12-21T09:33:58",
+		"aktualisierungsdatum": "2026-12-21T11:26:36",
 		"id": 6897
 	},
 	{
