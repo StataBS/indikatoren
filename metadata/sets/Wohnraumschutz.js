@@ -8,7 +8,7 @@ var indikatorensetData = [
 		"children": [],
 		"title": "Schweizer Mietpreisindizes im Vergleich",
 		"subtitle": "indexiert (Basis Mai 2000 = 100)",
-		"lesehilfe": "Der Mietpreisindex von Basel-Stadt liegt bei 139 Punkten, die Nettomieten sind damit von Mai 2000 bis Mai 2025 um 39 Prozent gestiegen.",
+		"lesehilfe": "Der Mietpreisindex von Basel-Stadt liegt bei 139,8 Punkten, die Nettomieten sind damit von Mai 2000 bis Mai 2026 um rund 40 Prozent gestiegen.",
 		"erlaeuterungen": "Indexstand im Mai des jeweiligen Jahres, Referenzzeitpunkt ist Mai des Jahres 2000. Die Indizes unterscheiden sich methodisch, bezüglich Stichprobengrösse und Erhebungsvorgehen. Die unterschiedlichen zeitlichen Entwicklungen sind daher mit Vorsicht zu interpretieren.",
 		"quellenangabe": [
 			"Statistisches Amt Basel-Stadt, Mietpreiserhebung",
@@ -36,7 +36,7 @@ var indikatorensetData = [
 		"darstellungsart": "Diagramm",
 		"printformat": "",
 		"datenInChartIntegriert": false,
-		"aktualisierungsdatum": "2025-07-10T08:04:15",
+		"aktualisierungsdatum": "2026-12-22T03:10:32",
 		"id": 22288
 	},
 	{
